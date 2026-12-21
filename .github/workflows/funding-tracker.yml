@@ -16,9 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
@@ -41,7 +41,25 @@ jobs:
       - name: Build the site data
         run: node build.js
 
+      - name: Anything to review?
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain db/companies db/tracker/pending db/tracker/approved)" ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Nothing new, so just save the run log
+        if: steps.changes.outputs.found == 'false'
+        run: |
+          git config user.name "funding-tracker"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add db/tracker/seen.json db/tracker/runs.json
+          git diff --cached --quiet || (git commit -m "Funding tracker run log" && git push)
+
       - name: Write the PR description
+        if: steps.changes.outputs.found == 'true'
         id: report
         working-directory: tools/tracker
         run: |
@@ -52,6 +70,7 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       - name: Open or update the pull request
+        if: steps.changes.outputs.found == 'true'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: tracker/daily
