@@ -1,0 +1,16 @@
+[
+ {
+  "at": "2026-12-21T14:24:38.714Z",
+  "mode": "rules",
+  "model": "rules",
+  "items": 187,
+  "matched": 0,
+  "read": 0,
+  "proposed": 0,
+  "not_a_round": 0,
+  "errors": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 34
+ }
+]
