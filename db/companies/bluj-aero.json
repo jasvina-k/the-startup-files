@@ -1,0 +1,63 @@
+{
+ "founded": 2022,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Maruthi Amardeep Sri Vatsavaya",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Utham Kumar Dharmapuri",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "BluJ Aero is developing long-range vertical take-off and landing aircraft powered by hydrogen-electric propulsion, starting with cargo. It plans to earn from selling or operating these aircraft for regional freight transport.",
+ "milestones": [
+  {
+   "date": "2022-05",
+   "text": "Founded by Maruthi Amardeep Sri Vatsavaya and Utham Kumar Dharmapuri",
+   "src": "ent",
+   "label": "reported"
+  },
+  {
+   "date": "2023-06",
+   "text": "Raised $2.25 million seed round led by Endiya Partners and Ideaspring Capital with Rainmatter Foundation",
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023-06",
+   "round": "Seed",
+   "amount": "$2.25 million",
+   "lead": [
+    "Endiya Partners",
+    "Ideaspring Capital"
+   ],
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Foundation participated in BluJ's $2.25 million seed round in 2023.",
+  "src": "ent",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "BluJ is one of the most capital-hungry bets in the climate portfolio, building hydrogen aircraft from scratch. The open question is whether it can fund prototypes through to regulatory certification, which can take many years.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Climate",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  },
+  "ent": {
+   "title": "BluJ Aerospace Secures $2.25 Million In Seed Funding",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/bluj-aerospace-secures-225-million-in-seed-funding/454841",
+   "date": "2023-06-27"
+  }
+ }
+}

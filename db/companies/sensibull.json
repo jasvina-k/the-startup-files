@@ -1,0 +1,95 @@
+{
+ "founded": 2017,
+ "hq": "Bengaluru",
+ "label": "reported",
+ "founders": [
+  {
+   "name": "Abid Hassan",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Balajee Ramachandran",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Sidharth Reddy",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Sensibull is an options trading platform that gives retail traders strategy builders, analytics and education to make options trading safer. It earns from brokers and platform partners rather than only from individual users, and since 2023 Zerodha has paid for its users' access.",
+ "milestones": [
+  {
+   "date": "2017",
+   "text": "Founded in Bengaluru.",
+   "src": "sensibull-inc42-profile"
+  },
+  {
+   "date": "2018-08",
+   "text": "Raised a seed round of about $356,000 from Rainmatter Capital.",
+   "src": "sensibull-inc42-profile"
+  },
+  {
+   "date": "2023-07",
+   "text": "Announced that Sensibull would be free for all Zerodha users, with Zerodha paying for it.",
+   "src": "sensibull-linkedin-2023"
+  },
+  {
+   "date": "FY25",
+   "text": "Revenue fell to ₹28.4 crore from ₹39.8 crore in FY24, while staying marginally profitable.",
+   "src": "sensibull-inc42-fin"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2018-08",
+   "round": "Seed",
+   "amount": "$355,690",
+   "lead": [
+    "Rainmatter Capital"
+   ],
+   "src": "sensibull-inc42-profile",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Capital funded Sensibull's seed round in August 2018, and Zerodha later began paying for Sensibull access for all Zerodha users.",
+  "src": "sensibull-inc42-profile",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹28.4 crore",
+  "profit": "profit of about ₹48 lakh",
+  "src": "sensibull-inc42-fin",
+  "label": "reported"
+ },
+ "view": "Sensibull is a rare small fintech that is profitable, partly because its biggest distribution partner also became its paying customer. The open question is how dependent it is on Zerodha and on options volumes, which regulators have been trying to cool.",
+ "sources": {
+  "rainmatter-portfolio": {
+   "title": "Rainmatter by Zerodha portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/portfolio",
+   "date": "2026-12"
+  },
+  "sensibull-inc42-profile": {
+   "title": "Sensibull: Funding, Revenue and Investors",
+   "publisher": "Inc42 Datalabs",
+   "url": "https://inc42.com/company/sensibull/",
+   "date": "2026"
+  },
+  "sensibull-inc42-fin": {
+   "title": "Sensibull Financials",
+   "publisher": "Inc42 Datalabs",
+   "url": "https://inc42.com/company/sensibull/financials/",
+   "date": "2026"
+  },
+  "sensibull-linkedin-2023": {
+   "title": "Post by Abid Hassan on Sensibull being free for Zerodha users",
+   "publisher": "LinkedIn",
+   "url": "https://www.linkedin.com/posts/abidhassan_this-is-the-biggest-and-the-most-exciting-activity-7089243948375822336-n9fO",
+   "date": "2023-07-24"
+  }
+ },
+ "name": "Sensibull",
+ "vehicle": "Rainmatter"
+}

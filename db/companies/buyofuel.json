@@ -1,0 +1,74 @@
+{
+ "founded": 2020,
+ "hq": "Coimbatore",
+ "founders": [
+  {
+   "name": "Kishan Karunakaran",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Buyofuel is an online B2B marketplace for trading biofuels and related commodities, where sellers list products and buyers compare listings or request quotes. It earns a margin on completed transactions.",
+ "milestones": [
+  {
+   "date": "2020-05",
+   "text": "Buyofuel established in Coimbatore.",
+   "src": "tbi",
+   "label": "reported"
+  },
+  {
+   "date": "2021-11",
+   "text": "Raised a ₹1.6 crore seed round led by Inflection Point Ventures.",
+   "src": "tbi",
+   "label": "reported"
+  },
+  {
+   "date": "2022-11",
+   "text": "Raised ₹11.5 crore pre-Series A from Inflection Point Ventures, Gruhas Proptech, Venture Catalysts and others.",
+   "src": "tbi",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2021-11",
+   "round": "Seed",
+   "amount": "₹1.6 crore",
+   "lead": [
+    "Inflection Point Ventures"
+   ],
+   "src": "tbi",
+   "label": "reported"
+  },
+  {
+   "date": "2022-11",
+   "round": "Pre-Series A",
+   "amount": "₹11.5 crore",
+   "lead": [
+    "Inflection Point Ventures"
+   ],
+   "src": "tbi",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Gruhas Proptech invested in Buyofuel's ₹11.5 crore pre-Series A round in late 2022.",
+  "src": "tbi",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY22",
+  "revenue": "₹61 lakh",
+  "profit": null,
+  "src": "tbi",
+  "label": "reported"
+ },
+ "view": "Buyofuel is trying to organise a fragmented biofuel trade into a single marketplace as industries look for cleaner fuels. The open question is whether a thin transaction margin can build a large business.",
+ "sources": {
+  "tbi": {
+   "title": "Coimbatore startup Buyofuel, an online marketplace for biofuel",
+   "publisher": "The Better India",
+   "url": "https://thebetterindia.com/310119/coimbatore-kishan-karunakaran-founded-startup-buyofuel-online-marketplace-for-biofuel",
+   "date": "2023-02-04"
+  }
+ }
+}

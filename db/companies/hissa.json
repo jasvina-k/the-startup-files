@@ -1,0 +1,76 @@
+{
+ "founded": 2019,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Satish Mugulavalli",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Srinivas Katta",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Hissa, built by Rulezero, is an ESOP and cap table platform that manages company ownership data, automates share issuance and ESOP grants, and tracks cap tables for Indian startups. It also runs the Hissa Fund, a SEBI Category II AIF that gives employees cash for vested equity before an IPO.",
+ "milestones": [
+  {
+   "date": "2019",
+   "text": "Rulezero founded in Bengaluru by Satish Mugulavalli and Srinivas Katta",
+   "src": "inc42_2021",
+   "label": "reported"
+  },
+  {
+   "date": "2021-10",
+   "text": "Raised a $2.5 million seed round from The Treasury, Valiant Capital employees, YourNest Venture Capital, Blume Founders Fund and others",
+   "src": "inc42_2021",
+   "label": "reported"
+  },
+  {
+   "date": "2026",
+   "text": "Says it manages $3.5 billion in ESOP grants for 200 plus companies and has $35 million committed to the Hissa Fund",
+   "src": "hissa",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2021-10",
+   "round": "Seed",
+   "amount": "$2.5 million",
+   "lead": [
+    "The Treasury",
+    "YourNest Venture Capital",
+    "Blume Founders Fund"
+   ],
+   "src": "inc42_2021",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter lists Hissa in its fintech portfolio as a legal and fintech startup that helps private companies digitise and manage their equity holdings.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Hissa sits on a growing problem, since Indian startup employees hold large amounts of ESOPs with long waits for liquidity, and it has moved from software into a fund that buys that equity. The open question is whether mixing a software business with a secondary fund creates conflicts, and how much liquidity demand exists outside a few hot companies.",
+ "sources": {
+  "inc42_2021": {
+   "title": "Equity Management Startup Rulezero Secures Funds From Valiant Capital, Blume Founders Fund",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/?p=266024",
+   "date": "2021-10-09"
+  },
+  "hissa": {
+   "title": "Hissa homepage",
+   "publisher": "Hissa",
+   "url": "https://www.hissa.com/",
+   "date": "2026"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/portfolio",
+   "date": "2026"
+  }
+ }
+}

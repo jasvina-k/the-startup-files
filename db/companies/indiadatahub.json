@@ -1,0 +1,47 @@
+{
+ "founded": 2019,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Ashutosh Datar",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "IndiaDataHub aggregates, curates and visualises Indian economic and financial data. It sells a B2B platform with API access, an Excel plugin and dashboards, a consumer subscription for its regular analysis, and an annual Data Book.",
+ "milestones": [
+  {
+   "date": "2019",
+   "text": "Started as a hobby project by former IIFL economist Ashutosh Datar",
+   "src": "zc2022",
+   "label": "verified"
+  },
+  {
+   "date": "2020",
+   "text": "Released its first Data Book, which led the founders to see a business in licensing data",
+   "src": "zc2022",
+   "label": "verified"
+  },
+  {
+   "date": "2022-08",
+   "text": "Featured by Rainmatter on Zerodha's Z-Connect; team of eight to nine people",
+   "src": "zc2022",
+   "label": "verified"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Rainmatter featured IndiaDataHub and its co-founder Ashutosh Datar in a 2022 Z-Connect interview in its Rainmatter series.",
+  "src": "zc2022",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "IndiaDataHub works on a real gap, since Indian economic data is scattered across ministries and regulators and hard to use. The open question is how large a market exists for paid macro data among Indian corporates and analysts.",
+ "sources": {
+  "zc2022": {
+   "title": "Organizing economic and financial data with Ashutosh Datar",
+   "publisher": "Zerodha Z-Connect",
+   "url": "https://zerodha.com/z-connect/?p=328860",
+   "date": "2022-08-02"
+  }
+ }
+}

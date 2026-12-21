@@ -1,0 +1,78 @@
+{
+ "founded": 2020,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Atulya Bhat",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Raghav Nagarajan",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Koustav Dey",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Jodo runs fee collection and management for schools, colleges and coaching centres, and lets parents pay education fees in instalments through its lending partners. It also offers a UPI collection product for businesses.",
+ "milestones": [
+  {
+   "date": "2020",
+   "text": "Founded in Bengaluru by three former venture investors",
+   "src": "jodo",
+   "label": "verified"
+  },
+  {
+   "date": "2022-08",
+   "text": "Raised $15 million Series A led by Tiger Global, with Elevation Capital and Matrix Partners India; said it collected fees for over 700 institutes",
+   "src": "ent2022",
+   "label": "reported"
+  },
+  {
+   "date": "2026",
+   "text": "Says it serves 5,000 plus institutes and has processed over ₹30,000 crore in fees",
+   "src": "jodo",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-08",
+   "round": "Series A",
+   "amount": "$15 million",
+   "lead": [
+    "Tiger Global"
+   ],
+   "src": "ent2022",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter lists Jodo in its fintech portfolio as a company serving middle income urban households with financial products.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Jodo targets a large, recurring spend in private school fees and sits between parents, institutes and lenders. The open question is whether fee collection software plus instalment credit can grow profitably, given that lending margins depend on partner costs and repayment behaviour.",
+ "sources": {
+  "ent2022": {
+   "title": "Jodo Raises $15 Million In Series A Funding",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/en-in/news-and-trends/jodo-raises-15-million-in-series-a-funding/432998",
+   "date": "2022-08-09"
+  },
+  "jodo": {
+   "title": "About Jodo",
+   "publisher": "Jodo",
+   "url": "https://jodo.in/about-us",
+   "date": "2026"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/portfolio",
+   "date": "2026"
+  }
+ }
+}

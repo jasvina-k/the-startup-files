@@ -1,0 +1,66 @@
+{
+ "founded": 2024,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Subham Kumar Boundia",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Alok Maurya",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Saurabh Maheshwari",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Superleap builds an AI-native CRM for enterprise revenue teams, pitched as a faster-to-deploy alternative to legacy CRMs, with a unified data layer, AI agents, voice bots and messaging integrations.",
+ "milestones": [
+  {
+   "date": "2024",
+   "text": "Superleap founded by three former Unacademy executives.",
+   "src": "inc42",
+   "label": "reported"
+  },
+  {
+   "date": "2026-08",
+   "text": "Raised about ₹36 crore pre-Series A led by Peak XV's Surge, saying it grew 10x over the past year.",
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-08",
+   "round": "Pre-Series A",
+   "amount": "About ₹36 crore",
+   "lead": [
+    "Peak XV Partners' Surge"
+   ],
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Gruhas lists Superleap in its portfolio.",
+  "src": "gruhas",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Superleap is betting that AI agents let a new CRM displace entrenched incumbents in enterprise sales teams. The open question is whether large customers will migrate core sales data to a young vendor.",
+ "sources": {
+  "inc42": {
+   "title": "AI-Native CRM Startup Superleap Bags ₹36 Cr Led By Peak XV's Surge",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/ai-native-crm-startup-superleap-bags-₹36-cr-led-by-peak-xvs-surge/",
+   "date": "2026-08-04"
+  },
+  "gruhas": {
+   "title": "Portfolio Companies",
+   "publisher": "Gruhas",
+   "url": "https://gruhas.com/portfolio-companies",
+   "date": "2026"
+  }
+ }
+}

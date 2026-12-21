@@ -1,0 +1,72 @@
+{
+ "founded": null,
+ "hq": "Ahmedabad",
+ "founders": [
+  {
+   "name": "Abhilash Maurya",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Arnav Biswas",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Piyush Verma",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Naxatra Labs designs and manufactures radial and axial flux electric motors for EV two wheelers, three wheelers and industrial uses. It builds custom drivetrains for OEMs to their speed and torque specs.",
+ "milestones": [
+  {
+   "date": "2020-03",
+   "text": "Team starts building a spraying drone, which leads it to develop its own axial flux motors.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2025-01",
+   "text": "Rainmatter introduces Naxatra; it has filed five patents and is setting up an assembly line in Ahmedabad.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2025-12",
+   "text": "Raises $3 million pre Series A led by Rainmatter, with angels including Mohit Tandon and Vijay Shekhar Sharma.",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-12",
+   "round": "Pre Series A",
+   "amount": "$3 million",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter backed Naxatra Labs in January 2025 and led its $3 million pre Series A in December 2025.",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Naxatra is building motors in India, a part EV makers largely import, and is targeting 50,000 motors a month. The open question is whether it can win volume OEM contracts against cheap Chinese supply.",
+ "sources": {
+  "zc": {
+   "title": "Introducing Naxatra Labs",
+   "publisher": "Z-Connect by Zerodha (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-naxatra-labs",
+   "date": "2025-01-21"
+  },
+  "entrackr": {
+   "title": "Naxatra Labs raises $3 Mn pre-Series A led by Rainmatter",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/naxatra-labs-raises-3-mn-pre-series-a-led-by-rainmatter-10940472",
+   "date": "2025-12-23"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "founded": null,
+ "hq": "Faridabad",
+ "founders": [
+  {
+   "name": "Arpit Dhupar",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "Dharaksha Ecosolutions grows compostable mycelium packaging from crop residue such as paddy straw at its Faridabad facility. It sells packaging to brands and plans a hub and spoke licensing model with manufacturing partners.",
+ "milestones": [
+  {
+   "date": "2021",
+   "text": "Wins the National Bio Entrepreneurship Competition (NBEC 2021).",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2024",
+   "text": "Gets an all shark deal on Shark Tank India Season 3.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2024-09",
+   "text": "Raises a ₹24.8 crore seed round led by Avaana Capital, with Nithin Kamath participating.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2025",
+   "text": "Named a NASSCOM Emerge 50 winner.",
+   "src": "site",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-09",
+   "round": "Seed",
+   "amount": "₹24.8 crore",
+   "lead": [
+    "Avaana Capital"
+   ],
+   "src": "site",
+   "label": "verified"
+  }
+ ],
+ "kamath": {
+  "text": "Nithin Kamath of Zerodha took part in Dharaksha's ₹24.8 crore seed round led by Avaana Capital.",
+  "src": "site",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Dharaksha attacks two problems at once, stubble burning and plastic packaging, with a single material. The open question is whether mycelium packaging can match thermocol on price and volume for mainstream brands.",
+ "sources": {
+  "site": {
+   "title": "About Dharaksha",
+   "publisher": "Dharaksha Ecosolutions",
+   "url": "https://dharaksha.com/about/",
+   "date": "2026-11"
+  }
+ }
+}

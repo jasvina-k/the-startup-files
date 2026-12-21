@@ -1,0 +1,47 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Advait Bansode",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Mars Computers offers cloud-based virtual workstations so creators and developers can use high-performance computing without buying powerful hardware. Its pricing model was not described in the sources reviewed.",
+ "milestones": [
+  {
+   "date": "2024-09",
+   "text": "Mars was named in WTFund's first cohort, which came with non-equity grants of up to ₹20 lakh.",
+   "src": "mil",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Mars was part of the first cohort of Nikhil Kamath's WTFund, which gives non-equity grants of up to ₹20 lakh.",
+  "src": "mil",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Renting compute by the hour fits users who only need serious power for AI or design work some of the time. The open question is whether a small startup can compete on price with large cloud providers and Indian cloud PC rivals.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "mil": {
+   "title": "Nikhil Kamath unveils the first cohort of innovators under 25",
+   "publisher": "MediaInfoline",
+   "url": "https://www.mediainfoline.com/brand/nikhil-kamath-unveils-the-first-cohort-of-innovators-under-25",
+   "date": "2024-09-06"
+  },
+  "aim": {
+   "title": "WTF is Nikhil Kamath Doing with Young Entrepreneurs?",
+   "publisher": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/wtf-is-nikhil-kamath-doing-with-young-entrepreneurs/",
+   "date": "2024-11-22"
+  }
+ }
+}

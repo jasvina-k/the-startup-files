@@ -1,0 +1,56 @@
+{
+ "founded": 2021,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Basan Patil",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Alt Co. makes plant-based dairy alternatives, starting with oat milk, sold through retail stores and online.",
+ "milestones": [
+  {
+   "date": "2021",
+   "text": "Alt Co. founded in Bengaluru.",
+   "src": "veg",
+   "label": "reported"
+  },
+  {
+   "date": "2022-06",
+   "text": "Closed a $1 million round led by undisclosed investors from Singapore, the Middle East and India, to add products such as ice cream and yogurt.",
+   "src": "veg",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-06",
+   "round": "Undisclosed",
+   "amount": "$1 million",
+   "lead": null,
+   "src": "veg",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Gruhas lists Alt Co. in its portfolio.",
+  "src": "gruhas",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Alt Co. is betting that Indian consumers will pay a premium for oat-based dairy alternatives. The open question is whether plant milk can move beyond a niche urban audience in a country with cheap, abundant dairy.",
+ "sources": {
+  "veg": {
+   "title": "Plant-based dairy brand Alt Co. raises $1M in India",
+   "publisher": "vegconomist",
+   "url": "https://vegconomist.com/investments-finance/plant-based-dairy-alt-co-india/",
+   "date": "2022-06"
+  },
+  "gruhas": {
+   "title": "Portfolio Companies",
+   "publisher": "Gruhas",
+   "url": "https://gruhas.com/portfolio-companies",
+   "date": "2026"
+  }
+ }
+}

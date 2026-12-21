@@ -1,0 +1,63 @@
+{
+ "founded": 2016,
+ "hq": "Chennai",
+ "founders": [
+  {
+   "name": "Vishranth Suresh",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Awanish Raj",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "AssetPlus is an app-based platform that helps mutual fund distributors digitise their business, find new customers and manage client portfolios, while investors use it to plan and track mutual fund investments. Registered distributors get a free subscription and the platform earns from the investment business transacted through it.",
+ "milestones": [
+  {
+   "date": "2016",
+   "text": "Founded in Chennai by Vishranth Suresh and Awanish Raj",
+   "src": "inc42_2022",
+   "label": "reported"
+  },
+  {
+   "date": "2022-05",
+   "text": "Raised $3.6 million Series A led by Bhupinder Singh of InCred and Nithin Kamath of Rainmatter",
+   "src": "inc42_2022",
+   "label": "reported"
+  },
+  {
+   "date": "2022-05",
+   "text": "Reported over 1,500 distributors and more than 225,000 investors on the platform",
+   "src": "inc42_2022",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-05",
+   "round": "Series A",
+   "amount": "$3.6 million",
+   "lead": [
+    "Bhupinder Singh (InCred)",
+    "Nithin Kamath (Rainmatter)"
+   ],
+   "src": "inc42_2022",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nithin Kamath, through Rainmatter, co-led AssetPlus's $3.6 million Series A in May 2022.",
+  "src": "inc42_2022",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "AssetPlus is a bet that human distributors, not pure do-it-yourself apps, will keep bringing most new Indians into mutual funds, and that they need software to do it. The open question is how a distributor platform earns enough per partner as direct plans and zero-commission apps squeeze the economics of distribution.",
+ "sources": {
+  "inc42_2022": {
+   "title": "Wealth Management Startup AssetPlus Secures Investment To Help Customers Manage Investments Better",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/wealth-management-startup-assetplus-secures-investment-to-help-customers-manage-investments-better/",
+   "date": "2022-05-11"
+  }
+ }
+}

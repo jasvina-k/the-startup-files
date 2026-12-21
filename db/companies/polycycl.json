@@ -1,0 +1,58 @@
+{
+ "founded": 2016,
+ "hq": "Chandigarh",
+ "founders": [
+  {
+   "name": "Amit Tandon",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "PolyCycl runs a continuous chemical recycling platform that turns low grade plastic waste into liquid hydrocarbon oils that petrochemical firms refine into new plastics. It earns mainly by licensing its technology.",
+ "milestones": [
+  {
+   "date": "2016",
+   "text": "Founded by Amit Tandon.",
+   "src": "bt",
+   "label": "reported"
+  },
+  {
+   "date": "2025",
+   "text": "Launches its Generation VI platform after extended continuous runs.",
+   "src": "bt",
+   "label": "reported"
+  },
+  {
+   "date": "2026-01",
+   "text": "Rainmatter makes a Series A investment as the company enters its commercial phase.",
+   "src": "bt",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-01",
+   "round": "Series A",
+   "amount": null,
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "bt",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter made an undisclosed Series A investment in PolyCycl in January 2026.",
+  "src": "bt",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "PolyCycl spent about a decade on research before going commercial, which is typical for chemical recycling. The open question is whether petrochemical partners will license the process at scale, a step many chemical recyclers worldwide have struggled with.",
+ "sources": {
+  "bt": {
+   "title": "PolyCycl's long bet on plastic recycling enters commercial phase with Rainmatter backing",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/polycycls-long-bet-on-plastic-recycling-enters-commercial-phase-with-rainmatter-backing-511920-2026-01-20",
+   "date": "2026-01-20"
+  }
+ }
+}

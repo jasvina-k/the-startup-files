@@ -1,0 +1,62 @@
+# Runs the funding tracker every morning and opens a pull request with what it found.
+# Merging the pull request is the human approval. Nothing is published without it.
+name: Funding tracker
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 8:00 AM IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        working-directory: tools/tracker
+        run: npm ci
+
+      - name: Find new rounds
+        working-directory: tools/tracker
+        env:
+          # Optional. Without a key the tracker runs in free rules mode and nothing is auto-approved.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TRACKER_MODEL: ${{ vars.TRACKER_MODEL }}
+        run: node run.mjs
+
+      - name: Apply only the rounds that pass every check
+        working-directory: tools/tracker
+        run: node review.mjs approve-checked
+
+      - name: Build the site data
+        run: node build.js
+
+      - name: Write the PR description
+        id: report
+        working-directory: tools/tracker
+        run: |
+          {
+            echo 'body<<EOF'
+            node review.mjs report
+            echo 'EOF'
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Open or update the pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: tracker/daily
+          title: "Funding tracker: new rounds to review"
+          commit-message: "Funding tracker run"
+          body: ${{ steps.report.outputs.body }}
+          labels: funding-tracker
+          delete-branch: true

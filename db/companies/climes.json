@@ -1,0 +1,64 @@
+{
+ "founded": 2021,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Anirudh Gupta",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Siddhanth Jayaram",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Climes lets consumers neutralise their carbon footprint through integrations in services like flights, deliveries and events. It partners with consumer brands that want to go climate-friendly and channels money into climate projects.",
+ "milestones": [
+  {
+   "date": "2021",
+   "text": "Founded by Anirudh Gupta and Siddhanth Jayaram",
+   "src": "ent",
+   "label": "reported"
+  },
+  {
+   "date": "2022-07",
+   "text": "Raised $1.2 million first round from Sequoia Capital India, Kalaari Capital, Nithin Kamath and Avaana Capital",
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-07",
+   "round": "First round",
+   "amount": "$1.2 million",
+   "lead": [
+    "Sequoia Capital India",
+    "Kalaari Capital",
+    "Avaana Capital"
+   ],
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nithin Kamath (Zerodha, Rainmatter) took part in Climes' $1.2 million first round in July 2022.",
+  "src": "ent",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Climes is betting that carbon neutralisation can be built into everyday purchases so consumers barely notice. The open question is how much demand holds up as scrutiny of carbon credit quality grows.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Climate",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  },
+  "ent": {
+   "title": "Environment Services Provider Climes Raises $1.2 Million Funding",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/environment-services-provider-climes-raises-12-million/430813",
+   "date": "2022-07-05"
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "founded": 2018,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Sudeep Kulkarni",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Game Theory runs recreational sports play and coaching, adding tech such as real-time scorekeeping, video highlights, player stats and on-court matchmaking. It used its 2023 funding to build skill-based matchmaking and coaching products.",
+ "milestones": [
+  {
+   "date": "2018",
+   "text": "Founded by Sudeep Kulkarni",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2020",
+   "text": "Raised a $500,000 angel round from Techstars and others",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2023-10",
+   "text": "Raised $2 million pre-Series A from Rainmatter, Rohan Bopanna, WEH Ventures and others",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2020",
+   "round": "Angel",
+   "amount": "$500,000",
+   "lead": [
+    "Techstars"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2023-10",
+   "round": "Pre-Series A",
+   "amount": "$2 million",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nithin Kamath's Rainmatter invested in Game Theory's $2 million pre-Series A round in October 2023.",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Game Theory is a bet that urban Indians will pay regularly to play organised recreational sport. The open question is whether tech features can make court bookings sticky enough to grow beyond a few cities.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "entrackr": {
+   "title": "Game Theory raises $2 Mn in a pre-Series A round",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/2023/10/game-theory-raises-2-mn-in-a-pre-series-a-round/",
+   "date": "2023-10-17"
+  }
+ }
+}

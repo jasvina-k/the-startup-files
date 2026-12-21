@@ -1,0 +1,58 @@
+{
+ "founded": 2005,
+ "hq": "Hyderabad",
+ "founders": [
+  {
+   "name": "Rana Daggubati",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Spirit Media began as a VFX and production company and has grown into a content and brand business with an in-house marketing agency, celebrity management, a media and tech incubator, and investments in IP. It earns from content production, brand services and talent management.",
+ "milestones": [
+  {
+   "date": "2005",
+   "text": "Started as a VFX and production company.",
+   "src": "prn",
+   "label": "reported"
+  },
+  {
+   "date": "2023-03",
+   "text": "Received an undisclosed investment from Gruhas to scale its IP-led model across TV, film and digital.",
+   "src": "prn",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023-03",
+   "round": "Undisclosed",
+   "amount": null,
+   "lead": [
+    "Gruhas"
+   ],
+   "src": "prn",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Gruhas, led by Nikhil Kamath and Abhijeet Pai, invested an undisclosed amount in Spirit Media in March 2023.",
+  "src": "prn",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Spirit Media pairs a star founder's reach with owned IP and services, a model that can earn from the same story in several formats. The open question is how much of its value depends on Rana Daggubati himself.",
+ "sources": {
+  "gruhas": {
+   "title": "Gruhas Portfolio",
+   "publisher": "Gruhas",
+   "url": "https://www.gruhas.com/portfolio",
+   "date": "2026"
+  },
+  "prn": {
+   "title": "Rana Daggubati's Spirit Media gains financial boost from Gruhas for innovative content ecosystem",
+   "publisher": "PR Newswire",
+   "url": "https://www.prnewswire.com/in/news-releases/rana-daggubatis-spirit-media-gains-financial-boost-from-gruhas-for-innovative-content-ecosystem-301772914.html",
+   "date": "2023-03-15"
+  }
+ }
+}

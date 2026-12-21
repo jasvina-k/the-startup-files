@@ -1,0 +1,86 @@
+{
+ "founded": null,
+ "hq": "Jaipur",
+ "founders": [
+  {
+   "name": "Raksheet Jain",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Divyansh Mangal",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Aignosis uses a laptop webcam and a short video to screen children aged 16 months to nine years for autism and developmental risk, producing a report that says whether a clinical assessment is needed. It sells through a clinic-in-clinic model with paediatricians and through partnerships with government, pharma and schools.",
+ "milestones": [
+  {
+   "date": "2024",
+   "text": "Raised its first round from investors including Rajneesh Bhandari and Amit Jain.",
+   "src": "dhn",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "text": "Ai.gnosis was named in WTFund's second cohort, with grants of up to ₹20 lakh.",
+   "src": "st",
+   "label": "reported"
+  },
+  {
+   "date": "2026-10",
+   "text": "Raised a ₹4 crore seed round led by Antler and Nikhil Kamath, having completed over 8,000 screenings across more than 20 Rajasthan government health centres.",
+   "src": "dhn",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024",
+   "round": "Angel",
+   "amount": null,
+   "lead": [
+    "Rajneesh Bhandari",
+    "Amit Jain"
+   ],
+   "src": "dhn",
+   "label": "reported"
+  },
+  {
+   "date": "2026-10",
+   "round": "Seed",
+   "amount": "₹4 crore",
+   "lead": [
+    "Antler",
+    "Nikhil Kamath"
+   ],
+   "src": "dhn",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Ai.gnosis was in WTFund's second cohort, and Nikhil Kamath later co-led its ₹4 crore seed round with Antler.",
+  "src": "dhn",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Ai.gnosis is a rare case where Kamath moved from a WTFund grant to co-leading an equity round, which signals conviction. The open question is whether webcam screening holds up clinically at scale and whether public health buyers will pay for it.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "st": {
+   "title": "Nikhil Kamath Announces the Second Cohort of WTFund: Meet the 22 Trailblazing Entrepreneurs",
+   "publisher": "StartupTalky",
+   "url": "https://startuptalky.com/news/nikhil-kamath-announces-second-cohort-wtfund/",
+   "date": "2025-02-13"
+  },
+  "dhn": {
+   "title": "Aignosis Raises INR 4 Cr in Seed Round Led by Antler, Nikhil Kamath",
+   "publisher": "Digital Health News",
+   "url": "https://www.digitalhealthnews.com/jaipur-based-aignosis-raises-inr-4-cr-in-seed-round-led-by-antler-nikhil-kamath-others",
+   "date": "2026-10-01"
+  }
+ }
+}

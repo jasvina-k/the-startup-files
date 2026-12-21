@@ -1,0 +1,64 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Shoaib Merchant",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Mecha builds the Comet, a small open-source-driven deployable computer for developers and enterprises building connected devices. It sells the device through preorders.",
+ "milestones": [
+  {
+   "date": "2022",
+   "text": "Took a pre-seed angel investment from a longtime customer and mentor of the founder.",
+   "src": "blog",
+   "label": "verified"
+  },
+  {
+   "date": "2024-03",
+   "text": "Raised a bridge round.",
+   "src": "blog",
+   "label": "verified"
+  },
+  {
+   "date": "2025-06",
+   "text": "Closed its first institutional round, led by Rainmatter with Sunicon Ventures.",
+   "src": "blog",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-06",
+   "round": "Institutional seed",
+   "amount": "Undisclosed",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "blog",
+   "label": "verified"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led Mecha's first institutional round, and Mecha says people at Rainmatter and Zerodha were among the first to preorder the Comet.",
+  "src": "blog",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Mecha is a rare Indian consumer and developer hardware bet built around an open-source handheld computer. The open question is execution, getting the Comet from preorders into volume production.",
+ "sources": {
+  "blog": {
+   "title": "Behind the curtains, meet Mecha (Part 4/4)",
+   "publisher": "Mecha",
+   "url": "https://mecha.so/blog/behind-the-curtains-meet-mecha-oct-1-4-part-4-4",
+   "date": "2025-10-04"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio: Other",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/other/",
+   "date": "2026"
+  }
+ }
+}

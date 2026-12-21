@@ -1,0 +1,83 @@
+{
+ "founded": 2021,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Apurwa Masook",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Rounak Agrawal",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Sudarshan Samal",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "SpaceFields, incubated at IISc Bangalore, develops solid-fuelled rocket propulsion systems for defence and aerospace uses such as UAVs, rockets and spacecraft. It has won four contracts through the defence ministry's iDEX programme.",
+ "milestones": [
+  {
+   "date": "2021",
+   "text": "SpaceFields founded in Bengaluru.",
+   "src": "inc42",
+   "label": "reported"
+  },
+  {
+   "date": "2024",
+   "text": "Raised a $1.3 million seed round from Jamwant Ventures, HVB 88 Angels and others.",
+   "src": "inc42",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "text": "Raised a $5 million (about ₹42 crore) pre-Series A led by Globaz Technologies, with Rainmatter participating.",
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024",
+   "round": "Seed",
+   "amount": "$1.3 million",
+   "lead": [
+    "Jamwant Ventures",
+    "HVB 88 Angels"
+   ],
+   "src": "inc42",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "round": "Pre-Series A",
+   "amount": "$5 million (about ₹42 crore)",
+   "lead": [
+    "Globaz Technologies"
+   ],
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter participated in SpaceFields' $5 million pre-Series A in September 2025.",
+  "src": "inc42",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "SpaceFields is a deeptech bet on indigenous solid propulsion, with early defence contracts as validation. The open question is whether it can move from R&D contracts to scaled manufacturing revenue.",
+ "sources": {
+  "inc42": {
+   "title": "SpaceFields Bags $5 Mn To Develop Rocket Propulsion Systems",
+   "publisher": "Inc42",
+   "url": "https://www.inc42.com/news/spacefields-bags-5-mn-to-develop-rocket-propulsion-systems",
+   "date": "2025-09-19"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio: Other",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/other/",
+   "date": "2026"
+  }
+ }
+}

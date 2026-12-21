@@ -1,0 +1,68 @@
+{
+ "founded": 2025,
+ "hq": "San Francisco",
+ "founders": [
+  {
+   "name": "Sridipto Ghosh",
+   "role": "Co-founder, CEO"
+  },
+  {
+   "name": "Sirsha Chakraborty",
+   "role": "Co-founder, CTO"
+  }
+ ],
+ "summary": "antimattr is building Project Mnemosyne, a smart ring paired with earphones that isolate the wearer's voice so they can talk to AI agents, take notes and make calls even in noisy places. Its revenue model has not been disclosed.",
+ "milestones": [
+  {
+   "date": "2025",
+   "text": "Founded by Sridipto Ghosh and Sirsha Chakraborty.",
+   "src": "ndtv",
+   "label": "reported"
+  },
+  {
+   "date": "2026",
+   "text": "Selected for Y Combinator's accelerator programme.",
+   "src": "ndtv",
+   "label": "reported"
+  },
+  {
+   "date": "2026-11",
+   "text": "Said it would open a public beta programme in December.",
+   "src": "ndtv",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025",
+   "round": "Grant",
+   "amount": "₹20 lakh",
+   "lead": [
+    "WTFund"
+   ],
+   "src": "ndtv",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "antimattr received a ₹20 lakh equity-free grant from Nikhil Kamath's WTFund, alongside ₹25 lakh put in by its founders.",
+  "src": "ndtv",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Getting from a WTFund grant to Y Combinator in about a year is fast progress for a hardware startup. The open question is whether a niche voice wearable can win users while large device makers push their own AI hardware.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "ndtv": {
+   "title": "How Deeptech Startup Antimattr Is Revolutionising Voice AI With Noise-Proof Wearables",
+   "publisher": "NDTV Profit",
+   "url": "https://www.ndtvprofit.com/business/how-deeptech-startup-antimattr-is-revolutionising-voice-ai-with-noise-proof-wearables-12311892",
+   "date": "2026-11-11"
+  }
+ }
+}

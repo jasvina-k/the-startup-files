@@ -1,0 +1,36 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [],
+ "summary": "Prava offers a checkout and payments API for AI apps and agents, letting users pay with their own Visa or Mastercard after a single passkey tap. It sells the integration to developers of AI shopping apps.",
+ "milestones": [
+  {
+   "date": "2025",
+   "text": "Selected for WTFund's C1/25 grant cohort.",
+   "src": "wtfund",
+   "label": "verified"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Prava received a grant from Nikhil Kamath's WTFund as part of its C1/25 cohort.",
+  "src": "wtfund",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "If AI agents begin shopping for people, someone has to handle the payment step, and Prava is betting early on that layer. The open question is how much of that layer card networks and large AI platforms will build themselves.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "site": {
+   "title": "Prava Payments: Checkout and Payments API for AI Agents",
+   "publisher": "Prava",
+   "url": "https://www.prava.space/",
+   "date": "2026"
+  }
+ }
+}

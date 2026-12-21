@@ -1,0 +1,52 @@
+{
+ "founded": 2016,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Siddharth Hegde",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Tijori is a stock research and analytics platform for investors that also supplies stock analysis inside Zerodha's Kite app. It charges subscriptions of about ₹500 a month for retail users and up to ₹5,000 for institutions such as mutual funds and insurers.",
+ "milestones": [
+  {
+   "date": "2016",
+   "text": "Launched in Bengaluru",
+   "src": "ent2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-11",
+   "text": "Zerodha invested $5 million to fund AI tools such as earnings call summaries and filing alerts",
+   "src": "ent2025",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-11",
+   "round": "Strategic",
+   "amount": "$5 million",
+   "lead": [
+    "Zerodha"
+   ],
+   "src": "ent2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Zerodha invested $5 million in Tijori in November 2025, deepening a partnership in which Tijori already provides stock analysis on Kite.",
+  "src": "ent2025",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Tijori is unusual in that its investor is also a major distribution partner, which lowers its customer cost but creates concentration. The open question is whether its shift toward institutional clients, about 70 percent of the roadmap, can build revenue that does not depend on Zerodha.",
+ "sources": {
+  "ent2025": {
+   "title": "Zerodha Invests USD 5 Mn in Tijori Finance",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/zerodha-invests-usd-5-mn-in-tijori-finance/500188",
+   "date": "2025-11-28"
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "name": "Sarla Aviation",
+ "vehicle": "NKSquared",
+ "founded": "2023",
+ "founded_src": "sarla-wiki",
+ "founded_label": "reported",
+ "hq": "Bengaluru",
+ "hq_src": "sarla-techcrunch-2025",
+ "hq_label": "reported",
+ "founders": [
+  {
+   "name": "Adrian Schmidt",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Rakesh Gaonkar",
+   "role": "Co-founder and CTO"
+  },
+  {
+   "name": "Shivam Chauhan",
+   "role": "Co-founder"
+  }
+ ],
+ "founders_src": "sarla-techcrunch-2025",
+ "founders_label": "reported",
+ "summary": "Sarla Aviation is developing electric vertical take off and landing (eVTOL) air taxis for Indian cities, starting with airport transfers in Bengaluru. It is pre revenue and plans to earn from passenger fares that it says will be close to premium cab prices.",
+ "milestones": [
+  {
+   "date": "2023-10",
+   "text": "Founded in Bengaluru by former Lilium staff Adrian Schmidt and Rakesh Gaonkar; named after Sarla Thakral, India's first woman pilot.",
+   "src": "sarla-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2025-01",
+   "text": "Raised $10 million Series A1 led by Accel and Nikhil Kamath.",
+   "src": "sarla-evtol-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-01",
+   "text": "Unveiled full scale static prototype Shunya at the Bharat Mobility Global Expo in New Delhi.",
+   "src": "sarla-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2025-11",
+   "text": "Announced a ₹1,300 crore, 500 acre manufacturing campus in Anantapur, Andhra Pradesh.",
+   "src": "sarla-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2025-12",
+   "text": "Began ground tests of a half scale demonstrator, SYLLA SYL-X1, in Bengaluru.",
+   "src": "sarla-wiki",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024",
+   "round": "Seed",
+   "amount": "about $1.7 million",
+   "lead": [
+    "Accel"
+   ],
+   "src": "sarla-techcrunch-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-01",
+   "round": "Series A1",
+   "amount": "$10 million",
+   "lead": [
+    "Accel",
+    "Nikhil Kamath; angels incl. Binny Bansal",
+    "Sriharsha Majety"
+   ],
+   "src": "sarla-evtol-2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nikhil Kamath co-led Sarla's $10 million Series A1 with Accel in January 2025.",
+  "src": "sarla-evtol-2025",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Sarla is the most speculative bet in this group: a hardware company aiming for a certified passenger aircraft with only about $13 million raised so far. The open question is certification and capital, since global eVTOL makers have needed far larger sums and longer timelines than a 2028 launch implies.",
+ "sources": {
+  "sarla-wiki": {
+   "title": "Sarla Aviation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sarla_Aviation",
+   "date": "2026-11-25"
+  },
+  "sarla-techcrunch-2025": {
+   "title": "Accel doubles down on Sarla Aviation's ambition to develop electric air taxis in India",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2025/01/14/accel-doubles-down-on-sarla-aviations-ambition-to-develop-electric-air-taxis-in-india/",
+   "date": "2025-01-14"
+  },
+  "sarla-evtol-2025": {
+   "title": "Sarla Aviation Raises USD10 Million from Accel, Nikhil Kamath, Pioneer Founders via Series A1 Funding Round",
+   "publisher": "eVTOL Insights",
+   "url": "https://evtolinsights.com/sarla-aviation-raises-usd10-million-from-accel-nikhil-kamath-pioneer-founders-via-series-a1-funding-round/",
+   "date": "2025-01-16"
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "founded": 2019,
+ "hq": "Mumbai",
+ "founders": [
+  {
+   "name": "Dhruv Taneja",
+   "role": "Founder and Global CEO"
+  }
+ ],
+ "summary": "MatchLog runs a container reuse platform that matches import and export bookings so containers can be reused on land instead of travelling empty to depots. Its products include STinder for street turns, MiSTY for swaps across shipping lines and TES for visibility and approvals.",
+ "milestones": [
+  {
+   "date": "2019",
+   "text": "Founded to cut empty container trips between ports, depots and factories.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2022-01",
+   "text": "Raises $3 million pre Series A from Blue Ashva Capital, Rainmatter Climate and Capital A.",
+   "src": "fpj",
+   "label": "reported"
+  },
+  {
+   "date": "2024-04",
+   "text": "Raises $1.5 million pre Series A led by Motion Ventures and July Ventures.",
+   "src": "outlook",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-01",
+   "round": "Pre Series A",
+   "amount": "$3 million",
+   "lead": [
+    "Blue Ashva Capital",
+    "Rainmatter",
+    "Capital A"
+   ],
+   "src": "fpj",
+   "label": "reported"
+  },
+  {
+   "date": "2024-04",
+   "round": "Pre Series A",
+   "amount": "$1.5 million",
+   "lead": [
+    "Motion Ventures",
+    "July Ventures"
+   ],
+   "src": "outlook",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Climate invested in MatchLog's $3 million round in January 2022.",
+  "src": "fpj",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "MatchLog targets a costly inefficiency, empty container runs, where fuel savings and carbon cuts line up. The open question is whether shipping lines will share enough booking data to make matching work at port scale.",
+ "sources": {
+  "site": {
+   "title": "MatchLog home page",
+   "publisher": "MatchLog",
+   "url": "https://matchlog.delivery/",
+   "date": "2026"
+  },
+  "fpj": {
+   "title": "Container logistics startup MatchLog raises $3 mn from Blue Ashva Capital, Rainmatter Climate, others",
+   "publisher": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/container-logistics-startup-matchlog-raises-3-mn-from-blue-ashva-capital-rainmatter-climate-others",
+   "date": "2022-01-19"
+  },
+  "outlook": {
+   "title": "MatchLog Solutions raises $1.5 million in pre-series funding led by Motion Ventures and July Ventures",
+   "publisher": "Outlook Business",
+   "url": "https://www.outlookbusiness.com/corporate/matchlog-solutions-raises-15-million-in-pre-series-funding-led-by-motion-ventures-and-july-ventures",
+   "date": "2024-04-26"
+  }
+ }
+}

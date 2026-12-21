@@ -1,0 +1,47 @@
+{
+ "founded": null,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Ruchir Kanakia",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "OneAssure helps individuals and families compare, buy, manage and claim health and life insurance, operating through its IRDAI-licensed broking arm Prost Insurance Brokers.",
+ "milestones": [
+  {
+   "date": "2024-07",
+   "text": "Holds a direct broker licence (life and general) valid from July 2024 to July 2027",
+   "src": "oa_llm",
+   "label": "verified"
+  },
+  {
+   "date": "2026",
+   "text": "Says it has protected over 5 lakh people and resolved over 10,000 claim disputes",
+   "src": "oa_about",
+   "label": "verified"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "OneAssure lists Rainmatter, alongside Capitalmind and UpSparks, among the firms that back and advise it.",
+  "src": "oa_about",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "OneAssure sells help with claims as much as with buying, which targets the biggest frustration in Indian health insurance. The open question is whether an advice-led broker can scale profitably on commissions without drifting toward pushing whatever pays most.",
+ "sources": {
+  "oa_about": {
+   "title": "About OneAssure",
+   "publisher": "OneAssure",
+   "url": "https://oneassure.in/about-us",
+   "date": "2026"
+  },
+  "oa_llm": {
+   "title": "OneAssure company information",
+   "publisher": "OneAssure",
+   "url": "https://www.oneassure.in/llm-info",
+   "date": "2026"
+  }
+ }
+}

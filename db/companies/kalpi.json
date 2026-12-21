@@ -1,0 +1,52 @@
+{
+ "founded": 2025,
+ "hq": "Hyderabad",
+ "founders": [
+  {
+   "name": "Ashwar Gupta",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Kalpi is a rule-based investing platform where users build, backtest and run data-driven strategies across stocks, ETFs and mutual funds without coding, executing trades through their broker. It runs Kalpi.ai for retail investors and KalpiQuant for portfolio managers, AIFs, advisors and brokers.",
+ "milestones": [
+  {
+   "date": "2025",
+   "text": "Founded in Hyderabad by Ashwar Gupta, a former quantitative researcher",
+   "src": "ob2026",
+   "label": "reported"
+  },
+  {
+   "date": "2026-05",
+   "text": "Raised ₹3.75 crore seed funding from Rainmatter Capital",
+   "src": "ob2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-05",
+   "round": "Seed",
+   "amount": "₹3.75 crore",
+   "lead": [
+    "Rainmatter Capital"
+   ],
+   "src": "ob2026",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Capital funded Kalpi's ₹3.75 crore seed round in May 2026.",
+  "src": "ob2026",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Kalpi brings quant tools once limited to funds to retail investors, and its broker integrations fit neatly with Zerodha's ecosystem of investing apps. The open question is whether retail users stick with rule-based strategies through bad patches, and how the company will charge for them.",
+ "sources": {
+  "ob2026": {
+   "title": "Kalpi raises ₹3.75 Cr to bring quant investing tools to everyday investors",
+   "publisher": "Outlook Business",
+   "url": "https://www.outlookbusiness.com/corporate/kalpi-raises-375-cr-to-bring-quant-investing-tools-to-everyday-investors",
+   "date": "2026-05-19"
+  }
+ }
+}

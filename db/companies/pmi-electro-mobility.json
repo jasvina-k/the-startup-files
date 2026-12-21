@@ -1,0 +1,122 @@
+{
+ "name": "PMI Electro Mobility",
+ "vehicle": "Gruhas + NKSquared",
+ "founded": "2017",
+ "founded_src": "pmi-care-2026",
+ "founded_label": "reported",
+ "hq": "Dharuhera, Haryana",
+ "hq_src": "pmi-care-2026",
+ "hq_label": "reported",
+ "founders": [
+  {
+   "name": "Satish Kumar Jain",
+   "role": "Founder and Managing Director"
+  },
+  {
+   "name": "Aanchal Jain",
+   "role": "CEO"
+  }
+ ],
+ "founders_src": "pmi-inc42-2026",
+ "founders_label": "reported",
+ "summary": "PMI Electro Mobility makes 7, 9 and 12 metre electric buses, including school buses, from a plant in Haryana. It earns from selling buses outright and from running buses for transport agencies under gross cost contracts, where it is paid per kilometre.",
+ "milestones": [
+  {
+   "date": "2017",
+   "text": "Company incorporated.",
+   "src": "pmi-care-2026",
+   "label": "reported"
+  },
+  {
+   "date": "2023",
+   "text": "First outside funding from Piramal Alternative Funds through convertible securities.",
+   "src": "pmi-vcc-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "text": "Raised ₹250 crore by preferential allotment from Authum Investment, Gruhas, Antique Securities and family offices.",
+   "src": "pmi-bs-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2026-03",
+   "text": "Signed a deal with KKR for up to $310 million, with KKR taking a minority stake in PMI and a majority in fleet arm Allfleet.",
+   "src": "pmi-inc42-2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023",
+   "round": "Structured / convertible",
+   "amount": "₹250 crore (per VCCEdge data)",
+   "lead": [
+    "Piramal Alternative Funds"
+   ],
+   "src": "pmi-vcc-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "round": "Private equity round 2",
+   "amount": "₹250 crore",
+   "lead": [
+    "Authum Investment & Infrastructure",
+    "with Gruhas",
+    "Antique Securities"
+   ],
+   "src": "pmi-bs-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2026-03",
+   "round": "Strategic investment",
+   "amount": "up to $310 million",
+   "lead": [
+    "KKR"
+   ],
+   "src": "pmi-inc42-2026",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nikhil Kamath backed Gruhas joined the ₹250 crore round led by Authum Investment in February 2025.",
+  "src": "pmi-vcc-2025",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹744.81 crore (total operating income)",
+  "profit": "profit after tax of ₹50.82 crore",
+  "src": "pmi-care-2026",
+  "label": "reported"
+ },
+ "view": "PMI is a profitable manufacturer riding government led electric bus tenders, and the later KKR deal suggests Gruhas came in at an early point in its institutional story. The open question is working capital and payment risk, because a large share of its order book is tied to state transport contracts.",
+ "sources": {
+  "pmi-bs-2025": {
+   "title": "PMI Electro Mobility secures ₹250 crore funding for strategic EV growth",
+   "publisher": "Business Standard",
+   "url": "https://www.business-standard.com/industry/news/pmi-electro-mobility-secures-rs-250-crore-funding-for-strategic-ev-growth-125021400807_1.html",
+   "date": "2025-02-16"
+  },
+  "pmi-vcc-2025": {
+   "title": "Authum, Nikhil Kamath's Gruhas hop on electric bus maker PMI Electro",
+   "publisher": "VCCircle",
+   "url": "https://www.vccircle.com/authumnikhil-kamath-s-gruhas-hop-on-electric-bus-maker-pmi-electro",
+   "date": "2025-02-14"
+  },
+  "pmi-inc42-2026": {
+   "title": "KKR To Invest $310 Mn In PMI Electro Mobility, Allfleet To Scale Its E-Bus Platform",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/kkr-to-invest-310-mn-in-pmi-electro-mobility-allfleet-to-scale-its-e-bus-platform/",
+   "date": "2026-03-18"
+  },
+  "pmi-care-2026": {
+   "title": "PMI Electro Mobility Solutions Private Limited, rating rationale",
+   "publisher": "CARE Ratings",
+   "url": "https://www.careratings.com/upload/CompanyFiles/PR/202604150403_PMI_Electro_Mobility_Solutions_Private_Limited.pdf",
+   "date": "2026-04-08"
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "founded": 2019,
+ "hq": "Kolkata",
+ "founders": [
+  {
+   "name": "Agni Mitra",
+   "role": "Founder"
+  },
+  {
+   "name": "Avijit Rajak",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Sourav Dey",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Amwoodo makes bamboo-based alternatives to single-use plastic items such as combs, toothbrushes, razors and compostable bags. It sells these products online and through B2B partnerships.",
+ "milestones": [
+  {
+   "date": "2019",
+   "text": "Founded in Kolkata by Agni Mitra, Avijit Rajak and Sourav Dey",
+   "src": "isn",
+   "label": "reported"
+  },
+  {
+   "date": "2024-04",
+   "text": "Raised $1 million from Rainmatter",
+   "src": "isn",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "text": "Raised $4 million pre-Series A led by Rainmatter with Adventz Group, Thinkuvate and Caspian",
+   "src": "stalky",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-04",
+   "round": "Undisclosed",
+   "amount": "$1 million",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "isn",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "round": "Pre-Series A",
+   "amount": "$4 million",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "stalky",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter invested $1 million in Amwoodo in 2024 and led its $4 million pre-Series A in 2025.",
+  "src": "stalky",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Amwoodo is trying to build a domestic bamboo products industry close to India's bamboo-rich northeast, replacing imports. The open question is whether bamboo goods can compete on price with plastic at large volumes.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Climate",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  },
+  "zc": {
+   "title": "Introducing Amwoodo",
+   "publisher": "Z-Connect by Zerodha",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-amwoodo",
+   "date": "2024-04-15"
+  },
+  "isn": {
+   "title": "Bamboo products maker Amwoodo raises $1M in funding from Zerodha-backed Rainmatter",
+   "publisher": "Indian Startup News",
+   "url": "https://indianstartupnews.com/funding/bamboo-products-maker-amwoodo-raises-usd-1m-in-funding-from-zerodha-backed-rainmatter-4489536",
+   "date": "2024-04-17"
+  },
+  "stalky": {
+   "title": "Kolkata-based Sustainable Startup Amwoodo raises $4 million to Scale its Online Business and Manufacturing Expansion",
+   "publisher": "StartupTalky",
+   "url": "https://startuptalky.com/news/amwoodo-raises-4-million",
+   "date": "2025-09-23"
+  }
+ }
+}

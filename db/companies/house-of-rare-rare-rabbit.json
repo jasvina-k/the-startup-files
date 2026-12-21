@@ -1,0 +1,108 @@
+{
+ "name": "House of Rare (Rare Rabbit)",
+ "vehicle": "Gruhas + NKSquared",
+ "founded": "2015",
+ "founded_src": "rare-indiatoday-2024",
+ "founded_label": "reported",
+ "hq": "Bengaluru",
+ "hq_src": "rare-indiatoday-2024",
+ "hq_label": "reported",
+ "founders": [
+  {
+   "name": "Manish Poddar",
+   "role": "Co-founder, creative director for Rare Rabbit"
+  },
+  {
+   "name": "Akshika Poddar",
+   "role": "Co-founder, oversees Rareism"
+  }
+ ],
+ "founders_src": "rare-indiatoday-2024",
+ "founders_label": "reported",
+ "summary": "House of Rare, owned by Radhamani Textiles, sells premium menswear under Rare Rabbit, womenswear under Rareism and childrenswear under Rare Ones. It makes money from product sales through its own stores and online channels.",
+ "milestones": [
+  {
+   "date": "2015",
+   "text": "Rare Rabbit launched under The House of Rare, after the founders' earlier business manufacturing apparel for global brands such as Zara.",
+   "src": "rare-indiatoday-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2024-05",
+   "text": "A91 Partners reported to lead a ₹500 crore first institutional round, with Ravi Modi's family office and Nikhil Kamath joining, at an estimated valuation of ₹2,200 crore.",
+   "src": "rare-indiatoday-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2024-06",
+   "text": "First tranche of ₹150 crore received from A91 Partners, NKSquared, Gruhas, Ravi Modi's family trust and Vedant Modi.",
+   "src": "rare-entrepreneur-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "text": "Raised a further ₹50 crore from A91 Partners at a reported valuation of $279 million.",
+   "src": "rare-entrepreneur-2025",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-06",
+   "round": "First institutional round (tranche 1)",
+   "amount": "₹150 crore",
+   "lead": [
+    "A91 Partners",
+    "with NKSquared",
+    "Gruhas",
+    "Ravi Modi family trust",
+    "Vedant Modi"
+   ],
+   "src": "rare-entrepreneur-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "round": "Follow on",
+   "amount": "₹50 crore",
+   "lead": [
+    "A91 Partners"
+   ],
+   "src": "rare-entrepreneur-2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nikhil Kamath linked NKSquared and Gruhas invested alongside A91 Partners in the ₹150 crore round that closed in June 2024.",
+  "src": "rare-entrepreneur-2025",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY24",
+  "revenue": "₹637 crore (operating revenue)",
+  "profit": "profit of ₹75 crore",
+  "src": "rare-entrackr-2025",
+  "label": "reported"
+ },
+ "view": "Rare Rabbit is unusual among Indian fashion brands because it was profitable before taking institutional money, so the Kamath bet is on scale rather than survival. The open question is whether a premium, store heavy apparel brand can keep growing fast while holding margins as it adds women's and kids' lines.",
+ "sources": {
+  "rare-indiatoday-2024": {
+   "title": "Nikhil Kamath joins in ₹500 crore investment for Rare Rabbit: Report",
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/business/story/nikhil-kamath-joins-in-rs-500-crore-investment-for-rare-rabbit-report-2541331-2024-05-20",
+   "date": "2024-05-20"
+  },
+  "rare-entrepreneur-2025": {
+   "title": "Rare Rabbit Secures INR 50 Cr Investment from A91 Partners at USD 279 Mn Valuation",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/rare-rabbit-secures-inr-50-cr-investment-from-a91-partners/487220",
+   "date": "2025-02-18"
+  },
+  "rare-entrackr-2025": {
+   "title": "Rare Rabbit nears ₹650 Cr revenue in FY24, profit surges 2.3X",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/fintrackr/rare-rabbit-nears-rs-650-cr-revenue-in-fy24-profit-surges-23x-8735589",
+   "date": "2025-02-19"
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Vikram Pai",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Rohan Verma",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "ReferRush is a referral and affiliate platform for Indian D2C brands, with referral links, WhatsApp automation, UPI payouts and an Instagram creator tool, available as a Shopify app. It charges brands through paid plans, and its customers include Frido and Kica Active.",
+ "milestones": [
+  {
+   "date": "2025-02",
+   "text": "ReferRush was named in WTFund's second cohort, with grants of up to ₹20 lakh.",
+   "src": "st",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "ReferRush was part of the second cohort of Nikhil Kamath's WTFund, which gives grants of up to ₹20 lakh with mentorship.",
+  "src": "st",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "ReferRush handles India-specific details such as UPI payouts and TDS that global referral tools do not. The open question is whether it can grow beyond a small D2C niche where many tools compete for the same Shopify brands.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "st": {
+   "title": "Nikhil Kamath Announces the Second Cohort of WTFund: Meet the 22 Trailblazing Entrepreneurs",
+   "publisher": "StartupTalky",
+   "url": "https://startuptalky.com/news/nikhil-kamath-announces-second-cohort-wtfund/",
+   "date": "2025-02-13"
+  },
+  "site": {
+   "title": "ReferRush",
+   "publisher": "ReferRush",
+   "url": "https://www.referrush.com/",
+   "date": "2026"
+  }
+ }
+}

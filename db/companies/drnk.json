@@ -1,0 +1,63 @@
+{
+ "founded": 2023,
+ "hq": "Mumbai",
+ "founders": [
+  {
+   "name": "Aryan Gandhi",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Raj Thakkar",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "DRNK is a Mumbai cafe brand serving coffee drinks, protein lattes and comfort food aimed at Gen Z, with outlets in Bandra and Andheri West. It earns from food and beverage sales in its cafes, at about ₹2,000 for two.",
+ "milestones": [
+  {
+   "date": "2023",
+   "text": "Launched by Aryan Gandhi and Raj Thakkar, aged 19 and 21.",
+   "src": "timeout",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "text": "Named in WTFund's second cohort.",
+   "src": "st",
+   "label": "reported"
+  },
+  {
+   "date": "2026-07",
+   "text": "Its Andheri West outlet, DRNK APT, was reviewed by Time Out Mumbai.",
+   "src": "timeout",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "DRNK was part of the second cohort of Nikhil Kamath's WTFund, which gives grants of up to ₹20 lakh with mentorship.",
+  "src": "st",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "DRNK uses a third-space cafe format to build a brand with young Mumbai customers. The open question is whether the format can expand beyond a few outlets profitably, given high Mumbai rents.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "st": {
+   "title": "Nikhil Kamath Announces the Second Cohort of WTFund: Meet the 22 Trailblazing Entrepreneurs",
+   "publisher": "StartupTalky",
+   "url": "https://startuptalky.com/news/nikhil-kamath-announces-second-cohort-wtfund/",
+   "date": "2025-02-13"
+  },
+  "timeout": {
+   "title": "DRNK Apartment",
+   "publisher": "Time Out Mumbai",
+   "url": "https://www.timeout.com/mumbai/restaurants/drnk-apartment",
+   "date": "2026-07-23"
+  }
+ }
+}

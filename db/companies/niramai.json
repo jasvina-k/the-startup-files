@@ -1,0 +1,116 @@
+{
+ "name": "Niramai",
+ "vehicle": "Rainmatter",
+ "founded": 2016,
+ "founded_src": "niramai-ys-2022",
+ "hq": "Bengaluru",
+ "hq_src": "niramai-ys-2022",
+ "founders": [
+  {
+   "name": "Geetha Manjunath",
+   "role": "Co-founder, CEO and CTO"
+  },
+  {
+   "name": "Nidhi Mathur",
+   "role": "Co-founder"
+  }
+ ],
+ "founders_src": "niramai-ys-2022",
+ "summary": "Niramai Health Analytix has built Thermalytix, an AI system that reads thermal images to screen for early breast cancer without contact or radiation. It sells the screening test and devices to hospitals and diagnostic centres, positioning it as a cheaper, portable alternative to mammography.",
+ "summary_src": [
+  "niramai-bio-2019",
+  "niramai-ys-2022"
+ ],
+ "milestones": [
+  {
+   "date": "2016-07",
+   "text": "Co-founded by Dr Geetha Manjunath and Nidhi Mathur in Bengaluru.",
+   "src": "niramai-ys-2022",
+   "label": "reported"
+  },
+  {
+   "date": "2017-04",
+   "text": "Raises a $1 million seed round.",
+   "src": "niramai-bio-2019",
+   "label": "reported"
+  },
+  {
+   "date": "2019-02",
+   "text": "Raises a $6 million Series A led by Dream Incubator.",
+   "src": "niramai-bio-2019",
+   "label": "reported"
+  },
+  {
+   "date": "2022-03",
+   "text": "Receives US FDA clearance for its SMILE-100 System.",
+   "src": "niramai-ys-2022",
+   "label": "reported"
+  },
+  {
+   "date": "2025-06",
+   "text": "Publicly thanks Rainmatter by Zerodha for backing Thermalytix.",
+   "src": "niramai-li-2025",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2017-04",
+   "round": "Seed",
+   "amount": "$1 million",
+   "lead": [
+    "not stated on source"
+   ],
+   "src": "niramai-bio-2019",
+   "label": "reported"
+  },
+  {
+   "date": "2019-02",
+   "round": "Series A",
+   "amount": "$6 million",
+   "lead": [
+    "Dream Incubator",
+    "with BEENEXT",
+    "pi Ventures",
+    "Ankur Capital",
+    "Axilor Ventures",
+    "Binny Bansal"
+   ],
+   "src": "niramai-bio-2019",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "PitchBook lists Rainmatter Capital among Niramai's investors and Niramai thanked Rainmatter by Zerodha in June 2025, but the size and date of any Rainmatter investment were not found.",
+  "src": "niramai-pitchbook",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Niramai is a deep tech health bet where the product could make breast cancer screening reachable in places with no mammography, which fits Rainmatter's interest in health access. The open question is commercial scale, since the company has raised only about $7 million over many years and medical adoption is slow.",
+ "sources": {
+  "niramai-bio-2019": {
+   "title": "NIRAMAI raises $6M in Series A funding",
+   "publisher": "BioSpectrum India",
+   "url": "https://www.biospectrumindia.com/news/20/12918/niramai-raises-6m-in-series-a-funding.html",
+   "date": "2019-02-25"
+  },
+  "niramai-ys-2022": {
+   "title": "Niramai received US FDA clearance for SMILE-100 System",
+   "publisher": "YourStory (HerStory)",
+   "url": "https://yourstory.com/herstory/2022/03/niramai-received-us-fda-clearance-medical-device-smile-system",
+   "date": "2022-03"
+  },
+  "niramai-pitchbook": {
+   "title": "Niramai 2026 Company Profile: Valuation, Funding & Investors",
+   "publisher": "PitchBook",
+   "url": "https://pitchbook.com/profiles/company/180170-65",
+   "date": "2026-12-02"
+  },
+  "niramai-li-2025": {
+   "title": "Post by Niramai Health Analytix",
+   "publisher": "LinkedIn (Niramai)",
+   "url": "https://www.linkedin.com/posts/niramai-health-analytix_thermalytix-breast-cancer-activity-7342922704477396994-SSzo",
+   "date": "2025-06-23"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "founded": 2020,
+ "hq": "Mumbai",
+ "founders": [
+  {
+   "name": "Vikash Singh",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Fitpage is an online platform that publishes fitness and wellness content and offers personalised training plans and coaching. It runs science-backed coaching programs and running events.",
+ "milestones": [
+  {
+   "date": "2020",
+   "text": "Founded in Mumbai",
+   "src": "tracxn",
+   "label": "reported"
+  },
+  {
+   "date": "2024-09",
+   "text": "Raised funds from Rainmatter",
+   "src": "bb",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-09",
+   "round": "Undisclosed",
+   "amount": null,
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "bb",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Fitpage raised funds from Rainmatter in September 2024.",
+  "src": "bb",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Fitpage is a bet that free fitness education can be turned into paid coaching and events. The open question is how well a content audience converts into paying customers.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "tracxn": {
+   "title": "Fitpage company profile",
+   "publisher": "Tracxn",
+   "url": "https://tracxn.com/d/companies/fitpage/__Xi34bQ2869HKiDszQc2nw69GkNZgvDekm0KEwjA_gv8",
+   "date": "2026-10"
+  },
+  "bb": {
+   "title": "GameChanger Law advises Fitpage on raising funds from Rainmatter",
+   "publisher": "Bar and Bench",
+   "url": "https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advises-fitpage-on-raising-funds-from-rainmatter",
+   "date": "2024-09-30"
+  }
+ }
+}

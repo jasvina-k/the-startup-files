@@ -1,0 +1,52 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Shaili Chopra",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Gytree is a women's health platform that uses technology to give women a health dashboard, access to experts and personalised care journeys from menstruation to menopause. It offers products and services for women's health needs.",
+ "milestones": [
+  {
+   "date": "2023-01",
+   "text": "Announced its first fundraise, led by Kiran Mazumdar-Shaw with Rainmatter among investors",
+   "src": "stp",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023-01",
+   "round": "First round",
+   "amount": null,
+   "lead": [
+    "Kiran Mazumdar-Shaw"
+   ],
+   "src": "stp",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Investments took part in Gytree's first funding round in January 2023.",
+  "src": "stp",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Gytree builds on the audience its founder built at SheThePeople to sell women's health services. The open question is whether community reach translates into repeat paid care.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "stp": {
+   "title": "Kiran Mazumdar Shaw Leads Investment In Gytree.com, Women's Health Platform Founded by Shaili Chopra",
+   "publisher": "SheThePeople",
+   "url": "https://www.shethepeople.tv/announcements/kiran-mazumdar-shaw-gytree-shaili-chopra",
+   "date": "2023-01-11"
+  }
+ }
+}

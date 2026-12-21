@@ -1,0 +1,79 @@
+{
+ "founded": 2017,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Suruchi Rao",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Shanta Rao",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Kamar Suhail Basha",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Ossus makes green hydrogen on site from the organic content of industrial wastewater using its OB HydraCel reactor, instead of electrolysers and pure water. It sells to heavy industry such as steel, chemicals and oil and gas, with Tata Steel as its first customer.",
+ "milestones": [
+  {
+   "date": "2017",
+   "text": "Ossus is founded.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2021",
+   "text": "Rainmatter makes its first investment.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2024-11",
+   "text": "Installed capacity reaches nearly 2,000 kg of hydrogen a day across three Indian states, including a plant at Jamshedpur.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2024-12",
+   "text": "Rainmatter says it has invested again to double down on Ossus.",
+   "src": "zc",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": null,
+   "round": "Pre Series A",
+   "amount": "$2.4 million",
+   "lead": [
+    "Gruhas",
+    "Rainmatter"
+   ],
+   "src": "iam",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Gruhas and Rainmatter Climate co led Ossus's $2.4 million pre Series A, and Rainmatter added a further investment in 2024.",
+  "src": "iam",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Ossus offers hydrogen that treats wastewater at the same time, and it quoted $1.4 per kg at its Jamshedpur project, far below typical green hydrogen costs. The open question is whether that cost holds across many industrial sites with different effluent.",
+ "sources": {
+  "zc": {
+   "title": "Introducing Ossus",
+   "publisher": "Z-Connect by Zerodha (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-ossus",
+   "date": "2024-12-05"
+  },
+  "iam": {
+   "title": "Green Energy Startup Ossus Raises Pre-Series A Round Worth $2.4 Mn",
+   "publisher": "IAMRenew",
+   "url": "https://www.iamrenew.com/green-energy/products-green-energy/green-energy-startup-ossus-raises-pre-series-a-round-worth-2-4-mn/amp/",
+   "date": null
+  }
+ }
+}

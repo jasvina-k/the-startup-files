@@ -1,0 +1,57 @@
+{
+ "founded": null,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Sunit Gautam",
+   "role": "Co-founder, CEO"
+  },
+  {
+   "name": "Somesh Lund",
+   "role": "Co-founder, COO"
+  }
+ ],
+ "summary": "Modus AI builds a graph intelligence engine that financial institutions use for credit underwriting, fraud and mule account investigations, anti money laundering and compliance reviews. It sells to banks and lenders through demos, without public pricing.",
+ "milestones": [
+  {
+   "date": "2025-02",
+   "text": "Modus AI was named in WTFund's second cohort, with grants of up to ₹20 lakh.",
+   "src": "st",
+   "label": "reported"
+  },
+  {
+   "date": "2026",
+   "text": "Lists Inuka Capital, Matrix Partners India's DeVC and a MeitY SAMRIDH grant among its backers.",
+   "src": "site",
+   "label": "verified"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Modus AI lists WTFund among its investors and says it received the WTFund grant.",
+  "src": "site",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "The founders combine Goldman Sachs fraud strategy and forensic investigation experience, which matters when selling to cautious banks. The open question is how long enterprise sales cycles will be in a market where incumbents already sell fraud tools.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "st": {
+   "title": "Nikhil Kamath Announces the Second Cohort of WTFund: Meet the 22 Trailblazing Entrepreneurs",
+   "publisher": "StartupTalky",
+   "url": "https://startuptalky.com/news/nikhil-kamath-announces-second-cohort-wtfund/",
+   "date": "2025-02-13"
+  },
+  "site": {
+   "title": "Modus AI",
+   "publisher": "Modus AI Private Limited",
+   "url": "https://www.modussecure.com/",
+   "date": "2026"
+  }
+ }
+}

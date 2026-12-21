@@ -1,0 +1,114 @@
+{
+ "name": "Infra.Market",
+ "vehicle": "NKSquared",
+ "founded": "2016",
+ "founded_src": "infra-etb2b-2025",
+ "founded_label": "reported",
+ "hq": "Thane",
+ "hq_src": "infra-isn-2024",
+ "hq_label": "reported",
+ "founders": [
+  {
+   "name": "Aaditya Sharda",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Souvik Sengupta",
+   "role": "Co-founder"
+  }
+ ],
+ "founders_src": "infra-etb2b-2025",
+ "founders_label": "reported",
+ "summary": "Infra.Market runs a marketplace and supply business for construction materials, connecting manufacturers with developers, contractors and architects. It also makes its own products, with about 250 manufacturing units across 55 cities, and earns from selling those materials.",
+ "milestones": [
+  {
+   "date": "2016",
+   "text": "Founded by Aaditya Sharda and Souvik Sengupta.",
+   "src": "infra-etb2b-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2021-09",
+   "text": "Acquired ready mix concrete maker RDC Concrete for $90 million.",
+   "src": "infra-isn-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2024-05",
+   "text": "Sold a 7% stake in RDC Concrete for about ₹166 crore in a deal led by Nikhil Kamath.",
+   "src": "infra-isn-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "text": "Raised ₹732 crore ($83 million) led by Silverline Homes and NKSquared at a valuation of around $2.7 billion.",
+   "src": "infra-etb2b-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2026-11",
+   "text": "Shalimar Paints' board approved a merger with its promoter Infra.Market, in a deal reported as ₹19,839 crore, giving Infra.Market a listing route, subject to approvals.",
+   "src": "infra-etretail-2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-05",
+   "round": "Subsidiary stake sale (RDC Concrete, 7%)",
+   "amount": "about ₹166 crore ($20 million)",
+   "lead": [
+    "Nikhil Kamath"
+   ],
+   "src": "infra-isn-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "round": "Equity round",
+   "amount": "₹732 crore ($83 million)",
+   "lead": [
+    "Silverline Homes",
+    "NKSquared (₹200 crore); Tiger Global (₹176 crore)",
+    "Accel",
+    "Evolvence India",
+    "Nexus Ventures"
+   ],
+   "src": "infra-etb2b-2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "NKSquared put ₹200 crore into Infra.Market's September 2025 equity round, after Nikhil Kamath led a ₹166 crore purchase of a 7% stake in its subsidiary RDC Concrete in May 2024.",
+  "src": "infra-etb2b-2025",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY24",
+  "revenue": "₹14,530 crore",
+  "profit": "profit after tax of ₹378 crore",
+  "src": "infra-etb2b-2025",
+  "label": "reported"
+ },
+ "view": "Infra.Market is one of the largest and rare profitable B2B startups in India, so the Kamath money is closer to a late stage, pre listing bet than venture risk. The open question is how public investors will value a low margin materials distributor and manufacturer once the Shalimar Paints merger route is complete.",
+ "sources": {
+  "infra-etb2b-2025": {
+   "title": "IPO-bound Infra.Market raises $83 mn from promoters, Nikhil Kamath",
+   "publisher": "ETB2B (Economic Times)",
+   "url": "https://b2b.economictimes.indiatimes.com/news/entrepreneur/inframarket-secures-83-million-funding-as-ipo-plans-take-shape/123997588",
+   "date": "2025-09-19"
+  },
+  "infra-isn-2024": {
+   "title": "Zerodha's Nikhil Kamath, others buys a minority stake in Infra.Market subsidiary for ₹166 crore",
+   "publisher": "Indian Startup News",
+   "url": "https://indianstartupnews.com/funding/zerodha-nikhil-kamath-others-buys-a-minority-stake-in-infra-market-subsidiary-for-rs-166-crore-4732769",
+   "date": "2024-05-31"
+  },
+  "infra-etretail-2026": {
+   "title": "Shalimar Paints to merge with promoter Infra.Market in ₹19,839-cr deal; Tiger Global, Accel, Nexus among investors",
+   "publisher": "ET Retail",
+   "url": "https://retail.economictimes.indiatimes.com/news/home-and-decor/paints/shalimar-paints-to-merge-with-promoter-infra-market-in-rs-19839-cr-deal-tiger-global-accel-nexus-among-investors/136119350",
+   "date": "2026-11-24"
+  }
+ }
+}

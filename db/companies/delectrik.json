@@ -1,0 +1,70 @@
+{
+ "founded": 2016,
+ "hq": "Gurugram",
+ "founders": [
+  {
+   "name": "Vishal Mittal",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "Delectrik builds vanadium redox flow batteries for long duration storage of renewable power, manufacturing the batteries and processing its own electrolyte. It sells storage systems to utilities and project developers such as NTPC.",
+ "milestones": [
+  {
+   "date": "2016",
+   "text": "Founded by Vishal Mittal to build vanadium redox flow batteries for renewable energy storage.",
+   "src": "esn",
+   "label": "reported"
+  },
+  {
+   "date": "2026-02",
+   "text": "Rainmatter announces an investment, noting deployments across 9 countries and India's first MWh scale redox flow battery, a 3 MWh system at NTPC NETRA.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2026-09",
+   "text": "Founder discusses a 100 MWh NTPC project award and a target of a gigawatt hour order book.",
+   "src": "esn",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-02",
+   "round": "Undisclosed",
+   "amount": null,
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "zc",
+   "label": "verified"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter announced an investment in Delectrik in February 2026, citing India's need for 4 to 12 hour grid storage.",
+  "src": "zc",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Delectrik is one of the few Indian makers of non lithium grid batteries, and it has deployed systems at MWh scale with little outside capital. The open question is whether flow batteries can win on cost against fast falling lithium prices as utility projects scale up.",
+ "sources": {
+  "zc": {
+   "title": "Introducing Delectrik",
+   "publisher": "Z-Connect by Zerodha (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-delectrik",
+   "date": "2026-02-27"
+  },
+  "esn": {
+   "title": "India flow battery player Delectrik talks 100MWh NTPC project award, targets gigawatt-hour order book",
+   "publisher": "Energy-Storage.News",
+   "url": "https://www.energy-storage.news/india-flow-battery-player-delectrik-talks-100mwh-ntpc-project-award-targets-gigawatt-hour-order-book/",
+   "date": "2026-09-21"
+  },
+  "tracxn": {
+   "title": "Delectrik company profile",
+   "publisher": "Tracxn",
+   "url": "https://tracxn.com/d/companies/delectrik/__Krg4aqphOi0DzJ-d9BV_Dtc-N110QEK2vBMIWyrJdGQ",
+   "date": "2026-11"
+  }
+ }
+}

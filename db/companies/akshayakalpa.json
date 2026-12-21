@@ -1,0 +1,95 @@
+{
+ "founded": 2010,
+ "hq": "Tiptur, Karnataka",
+ "founders": [
+  {
+   "name": "Shashi Kumar",
+   "role": "Founder and CEO, a trained veterinarian"
+  }
+ ],
+ "summary": "Akshayakalpa is a certified organic dairy that sources milk from farmer clusters it trains and certifies, and sells milk, curd, ghee and other dairy products. It makes money mostly from subscription based direct-to-consumer sales through its app and quick-commerce platforms in Bengaluru, Hyderabad and Chennai, with milk about 65% of sales.",
+ "milestones": [
+  {
+   "date": "2010",
+   "text": "Founded in Tiptur, Karnataka.",
+   "src": "akshayakalpa-arc-2026",
+   "label": "reported"
+  },
+  {
+   "date": "2022-09",
+   "text": "British International Investment and the Rainmatter Foundation invested alongside existing investor Venture Dairy.",
+   "src": "akshayakalpa-bii-2022",
+   "label": "verified"
+  },
+  {
+   "date": "2026-01",
+   "text": "Raised a Series D led by Temasek-backed ABC Impact, with Rainmatter putting in ₹21 crore.",
+   "src": "akshayakalpa-arc-2026",
+   "label": "reported"
+  },
+  {
+   "date": "2026-03",
+   "text": "Reported expecting ₹600 crore revenue in FY26 and planning expansion to Pune and Mumbai.",
+   "src": "akshayakalpa-arc-2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-09",
+   "round": "Investment (amount not stated by investor)",
+   "amount": "not disclosed on source",
+   "lead": [
+    "British International Investment",
+    "Rainmatter Foundation",
+    "Venture Dairy"
+   ],
+   "src": "akshayakalpa-bii-2022",
+   "label": "verified"
+  },
+  {
+   "date": "2026-01",
+   "round": "Series D",
+   "amount": "₹350 crore (as reported by The Arc)",
+   "lead": [
+    "ABC Impact (₹101 crore); also Rainmatter (₹21 crore)",
+    "Asha Ventures",
+    "Catamaran Ventures",
+    "Waterfield Fund",
+    "Pratithi Growth Fund",
+    "A91"
+   ],
+   "src": "akshayakalpa-arc-2026",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "The Rainmatter Foundation invested in 2022 alongside British International Investment, and Rainmatter put ₹21 crore into the January 2026 Series D.",
+  "src": "akshayakalpa-bii-2022",
+  "label": "verified"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹395 crore",
+  "profit": "around breakeven at company level",
+  "src": "akshayakalpa-arc-2026",
+  "label": "reported"
+ },
+ "view": "Akshayakalpa is a rare farm-to-doorstep model where the company controls quality by training and certifying its own farmer network, which is hard for rivals to copy quickly. The open question is whether that tightly managed supply chain can scale to new cities without diluting the organic promise or margins.",
+ "sources": {
+  "akshayakalpa-arc-2026": {
+   "title": "Premium dairy: Akshayakalpa adds new markets as revenue grows 52%",
+   "publisher": "The Arc",
+   "url": "https://www.thearcweb.com/article/premium-dairy-akshayakalpa-adds-new-markets-as-revenue-grows-52-cDqtCVF2yQFofJYN",
+   "date": "2026-03-26"
+  },
+  "akshayakalpa-bii-2022": {
+   "title": "We're investing in Indian dairy company Akshayakalpa Organic",
+   "publisher": "British International Investment",
+   "url": "https://www.bii.co.uk/en/news-insight/news/were-investing-in-indian-dairy-company-akshayakalpa-organic/",
+   "date": "2022-09-08"
+  }
+ },
+ "name": "Akshayakalpa",
+ "vehicle": "Rainmatter"
+}

@@ -1,0 +1,74 @@
+{
+ "no": 1,
+ "slug": "issue-1",
+ "status": "draft",
+ "date": null,
+ "title": "The insurance advisor that keeps a third of what it earns",
+ "dek": "Issue 1 looks at Ditto's profit margin and the rounds raised since August. It also asks why a data centre builder took ₹200 crore from Nikhil Kamath.",
+ "intro": "This is the first issue of The Startup Files newsletter. Each week starts with one number worth understanding and ends with a puzzle. In between are the funding rounds we tracked and one company explained in full. Every figure links to where we found it.",
+ "blocks": [
+  {
+   "kind": "number",
+   "label": "The number",
+   "title": "₹31.6 crore",
+   "paras": [
+    "That is what Ditto made as profit after tax in FY25, on revenue of ₹97.1 crore. About 33 paise of every rupee it brought in was left over as profit (our arithmetic). Revenue grew 85.7% in the same year.",
+    "Ditto gives free advice on health and term life insurance and helps people with their claims. The customer pays it nothing. It is registered with IRDAI as a corporate agent, so insurers pay it a commission on each policy it sells, and again when that policy is renewed.",
+    "It started in 2021 as a sister brand of the Finshots newsletter, and Rainmatter led its seed round in March 2023. Our reading is that the newsletter does much of the work a sales team would do elsewhere, because readers who already trust the brand cost far less to win than customers found through ads.",
+    "The question we would ask next is whether the advice first approach survives growth, in a business better known for selling hard."
+   ],
+   "link": { "href": "/companies/ditto", "text": "Open the Ditto file" },
+   "sources": [
+    { "publisher": "Inc42 Datalabs", "title": "Ditto Insurance financials", "url": "https://inc42.com/company/ditto-insurance/financials/" },
+    { "publisher": "Inc42 Datalabs", "title": "Ditto Insurance company profile", "url": "https://inc42.com/company/ditto-insurance/" },
+    { "publisher": "Ditto", "title": "About us", "url": "https://joinditto.in/about-us/" }
+   ]
+  },
+  {
+   "kind": "raised",
+   "label": "Who raised",
+   "title": "Eight rounds, August to October 2026",
+   "paras": ["Rounds raised by companies we track, newest first. Amounts are as reported in the press."],
+   "items": [
+    { "id": "rotoris", "name": "Rotoris", "when": "Oct 2026", "amount": "₹70 crore", "text": "Series A led by Blume Ventures. A Gurugram watch brand that makes limited, numbered watches and sells them by invitation.", "src": { "publisher": "StartupTalky", "url": "https://startuptalky.com/news/rotoris-raises-70-cr-series-a-blume/" } },
+    { "id": "ai-gnosis", "name": "AIGnosis", "when": "Oct 2026", "amount": "₹4 crore", "text": "Seed round from Antler and Nikhil Kamath. Based in Jaipur, it screens children for autism risk using a laptop webcam and a short video.", "src": { "publisher": "Digital Health News", "url": "https://www.digitalhealthnews.com/jaipur-based-aignosis-raises-inr-4-cr-in-seed-round-led-by-antler-nikhil-kamath-others" } },
+    { "id": "ultrahuman", "name": "Ultrahuman", "when": "Sep 2026", "amount": "$70 million", "text": "From Qualcomm Ventures, with Labcorp, Alpha Wave, Blume, Nexus and Alteria. The Bengaluru maker of smart rings and other health wearables.", "src": { "publisher": "Entrackr", "url": "https://entrackr.com/news/ultrahuman-raises-70-mn-from-qualcomm-alpha-wave-nexus-and-others-12489004" } },
+    { "id": "galaxeye", "name": "GalaxEye", "when": "Sep 2026", "amount": "₹63.84 crore", "text": "Government support from the Technology Development Board's RDI Fund, as optionally convertible debentures rather than equity. It builds satellites that combine radar and optical imaging, so they can see through cloud and at night.", "src": { "publisher": "BW Disrupt", "url": "https://www.bwdisrupt.com/article/galaxeye-secures-rs-63-84-cr-support-under-rdi-fund-625662" } },
+    { "id": "ctrls", "name": "CtrlS", "when": "Aug 2026", "amount": "₹250 crore", "text": "₹200 crore from Nikhil Kamath and ₹50 crore from Sreeram Reddy Vanga. A Hyderabad data centre operator, explained below.", "src": { "publisher": "ET Entrepreneur", "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/ctrls-datacenters-raises-250-crore-from-nikhil-kamath-sreeram-vanga/133351551" } },
+    { "id": "matel", "name": "Matel", "when": "Aug 2026", "amount": "₹130 crore", "text": "Series B from UC Impower. A Pune company that designs and makes electric motors and powertrains for EVs of every size.", "src": { "publisher": "Entrepreneur India", "url": "https://india.entrepreneur.com/?p=98330" } },
+    { "id": "superleap", "name": "Superleap", "when": "Aug 2026", "amount": "About ₹36 crore", "text": "Pre Series A led by Peak XV's Surge. A Bengaluru team building sales software for large companies, with AI agents built in.", "src": { "publisher": "Inc42", "url": "https://inc42.com/buzz/ai-native-crm-startup-superleap-bags-₹36-cr-led-by-peak-xvs-surge/" } },
+    { "id": "carbonstrong", "name": "CarbonStrong", "when": "Aug 2026", "amount": "₹12.5 crore", "text": "Seed round from IAN Angel Fund and Rainmatter. It turns industrial waste into a binder that can replace up to half the cement in concrete.", "src": { "publisher": "Indian Startup Times", "url": "https://indianstartuptimes.com/investment/carbonstrong-raises-rs-12-5-crore-to-scale-low-carbon-cement-alternative" } }
+   ]
+  },
+  {
+   "kind": "file",
+   "label": "One file, explained",
+   "title": "Why a data centre builder took ₹200 crore from one person",
+   "paras": [
+    "CtrlS builds and runs large data centres. It rents out the space, power and network connections that big companies and cloud providers need to run their servers. It says it now runs 19 data centres across nine markets, with more than 370 MW of capacity. Sridhar Pinnapureddy founded it in Hyderabad in 2007.",
+    "In June 2026 it raised ₹7,000 crore at a valuation of $4.8 billion. CPP Investments put ₹4,000 crore into CtrlS for an 8.2% stake and committed another ₹3,000 crore to a joint venture.",
+    "Two months later Nikhil Kamath committed ₹200 crore and Sreeram Reddy Vanga ₹50 crore. Reports name Kamath personally, not one of his funds.",
+    "Set against the June round, Kamath's cheque is small, under 3% of it (our arithmetic). Our reading is that it is a bet on India's demand for AI and cloud computing more than a bet on a young company. The harder question is what comes after this money, since every new data centre needs a very large amount of capital and a steady supply of power."
+   ],
+   "link": { "href": "/companies/ctrls", "text": "Open the CtrlS file" },
+   "sources": [
+    { "publisher": "Mint", "title": "CtrlS raises ₹7,000 crore at a $4.8 billion valuation", "url": "https://www.livemint.com/companies/news/ctrls-raises-rs7000-crore-4-8-billion-valuation-ai-data-centre-expansion-11781687498706.html" },
+    { "publisher": "ET Entrepreneur", "title": "CtrlS Datacenters raises ₹250 crore from Nikhil Kamath and Sreeram Vanga", "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/ctrls-datacenters-raises-250-crore-from-nikhil-kamath-sreeram-vanga/133351551" },
+    { "publisher": "CtrlS", "title": "About us", "url": "https://www.ctrls.com/about-us/" }
+   ]
+  },
+  {
+   "kind": "puzzle",
+   "label": "Name the startup",
+   "title": "Which company is this?",
+   "paras": [
+    "Its first cup cost ₹5.",
+    "The first outlet opened in November 2009 in Bengaluru's Gandhi Bazaar.",
+    "It had 115 outlets when it raised a ₹10 crore pre Series A in 2021.",
+    "A Nikhil Kamath linked fund is among its later investors."
+   ],
+   "link": { "href": "/play/quick", "text": "Check your answer in the quick cases" }
+  }
+ ],
+ "outro": "A note on labels. Figures we describe as reported come from press coverage or data providers and have not been checked against company filings. Where a number or an opinion is our own, we say so."
+}

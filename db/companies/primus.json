@@ -1,0 +1,64 @@
+{
+ "founded": null,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Adarsh Narahari",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Primus Senior Living is building an eldercare platform that combines senior-friendly homes with on-site healthcare, ambulance services, wellness and social engagement, for elders inside and outside its communities. It earns from selling homes in its communities and from care services.",
+ "milestones": [
+  {
+   "date": "2024",
+   "text": "Its bootstrapped Bengaluru community had 163 homes and 330 elders when General Catalyst agreed to incubate a full-stack care service there.",
+   "src": "gc",
+   "label": "reported"
+  },
+  {
+   "date": "2024-10",
+   "text": "Raised a $20 million seed round led by General Catalyst, with Nikhil Kamath and Gruhas, and announced plans for 3,500 homes across six cities.",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-10",
+   "round": "Seed",
+   "amount": "$20 million",
+   "lead": [
+    "General Catalyst"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nikhil Kamath and Gruhas took part in Primus Senior Living's $20 million seed round led by General Catalyst.",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "India's population is ageing quickly, and Primus is pairing real estate with ongoing care, a model with recurring revenue beyond the home sale. The open question is whether it can run care services well across several cities, which is much harder than building homes.",
+ "sources": {
+  "gruhas": {
+   "title": "Gruhas Portfolio",
+   "publisher": "Gruhas",
+   "url": "https://www.gruhas.com/portfolio",
+   "date": "2026"
+  },
+  "entrackr": {
+   "title": "Primus Senior Living raises $20 Mn in seed funding led by General Catalyst",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/2024/10/primus-senior-living-raises-20-mn-in-seed-funding-led-by-general-catalyst",
+   "date": "2024-10-16"
+  },
+  "gc": {
+   "title": "Our investment in Primus Senior Living",
+   "publisher": "General Catalyst",
+   "url": "https://generalcatalyst.com/stories/our-investment-in-primus-senior-living",
+   "date": "2024-10-16"
+  }
+ }
+}

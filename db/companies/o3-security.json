@@ -1,0 +1,62 @@
+{
+ "founded": 2025,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Rohit Kumar",
+   "role": "Founder"
+  }
+ ],
+ "summary": "O3 Security sells a platform that protects the software supply chain, from source code and build pipelines through to running systems, and ranks which vulnerability alerts actually matter. It targets enterprises, including those shipping AI-generated code.",
+ "milestones": [
+  {
+   "date": "2025",
+   "text": "Founded in Bengaluru.",
+   "src": "tracxn",
+   "label": "reported"
+  },
+  {
+   "date": "2025-12",
+   "text": "Received grant prize money, its only recorded funding round.",
+   "src": "tracxn",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-12",
+   "round": "Grant",
+   "amount": null,
+   "lead": null,
+   "src": "tracxn",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "O3 Security received a grant from Nikhil Kamath's WTFund as part of its C1/25 cohort.",
+  "src": "wtfund",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "O3 is selling to the alert fatigue that security teams feel, an argument that gets stronger as more code is written by AI. The open question is whether a very young company can win enterprise security budgets against established vendors.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "tracxn": {
+   "title": "O3 Security 2026 Company Profile",
+   "publisher": "Tracxn",
+   "url": "https://tracxn.com/d/companies/o3-security/__dtI23udOM0GbkiwHzYBASyy0lNRm8_6Afvd4-T7f4Y4",
+   "date": "2026"
+  },
+  "site": {
+   "title": "O3 Security: Secure Your Entire Software Supply Chain",
+   "publisher": "O3 Security",
+   "url": "https://o3.security/",
+   "date": "2026"
+  }
+ }
+}

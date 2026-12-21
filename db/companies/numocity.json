@@ -1,0 +1,72 @@
+{
+ "founded": 2018,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Ravikiran Annaswamy",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Siddharth Sreenivasan",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Muralidhar Somisetty",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Numocity sells software for EV charging networks, covering charge management, roaming, fleets, load management and service operations. Its customers are charge point operators, fleets, utilities and carmakers such as Audi India and KIA India, across more than 26 countries.",
+ "milestones": [
+  {
+   "date": "2018-12",
+   "text": "Founded in Bengaluru as a SaaS company for electric mobility infrastructure.",
+   "src": "inc42",
+   "label": "reported"
+  },
+  {
+   "date": "2020-01",
+   "text": "Raises an undisclosed round from Ideaspring Capital, Rebright Partners and ABB Technology Ventures.",
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2020-01",
+   "round": "Seed",
+   "amount": null,
+   "lead": [
+    "Ideaspring Capital"
+   ],
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter lists Numocity in its climate portfolio.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Numocity has partnerships with large carmakers and works across many countries, so its software is already in real use. The open question is how much of the fast moving EV charging software market it can hold as competition from global platforms grows.",
+ "sources": {
+  "inc42": {
+   "title": "EV Solutions Startup Numocity Raises Funds From Ideaspring Capital And Others",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/?p=188482",
+   "date": "2020-01-14"
+  },
+  "site": {
+   "title": "Numocity home page",
+   "publisher": "Numocity",
+   "url": "https://www.numocity.com/",
+   "date": "2026-10"
+  },
+  "rm": {
+   "title": "Rainmatter climate portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  }
+ }
+}

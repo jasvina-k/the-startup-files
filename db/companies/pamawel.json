@@ -1,0 +1,42 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [],
+ "summary": "Pamawel, registered as Pamawel LLP, is developing plant-based, non-steroidal pain relief for menstrual cramps. Its website still says the product is coming soon, so it has no disclosed revenue model yet.",
+ "milestones": [
+  {
+   "date": "2024-09",
+   "text": "Pamawel was named in WTFund's first cohort, which came with non-equity grants of up to ₹20 lakh.",
+   "src": "mil",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Pamawel was part of the first cohort of Nikhil Kamath's WTFund, which gives non-equity grants of up to ₹20 lakh.",
+  "src": "mil",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "A non-steroidal, plant-based option targets a large and underserved need, as period pain is often handled with off-the-shelf painkillers. The open question is whether the product can prove it works clinically and reach the market, since it has not launched publicly.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "mil": {
+   "title": "Nikhil Kamath unveils the first cohort of innovators under 25",
+   "publisher": "MediaInfoline",
+   "url": "https://www.mediainfoline.com/brand/nikhil-kamath-unveils-the-first-cohort-of-innovators-under-25",
+   "date": "2024-09-06"
+  },
+  "site": {
+   "title": "Pamawel",
+   "publisher": "Pamawel LLP",
+   "url": "https://www.pamawel.com/",
+   "date": "2024"
+  }
+ }
+}

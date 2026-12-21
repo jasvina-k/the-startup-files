@@ -1,0 +1,69 @@
+{
+ "founded": null,
+ "hq": "Chandigarh",
+ "founders": [
+  {
+   "name": "Tanmaya Gulati",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Ria Khurana",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "RNT Health Insights builds AI tools that help gastroenterologists spot early gastric and oesophageal cancers in real time during standard endoscopy. It also sells ReportGI, software that generates endoscopy reports automatically.",
+ "milestones": [
+  {
+   "date": "2024",
+   "text": "Received two US FDA Breakthrough Device Designations, for early gastric cancer and early oesophageal cancer detection.",
+   "src": "bio",
+   "label": "reported"
+  },
+  {
+   "date": "2024-09",
+   "text": "Named in WTFund's first cohort.",
+   "src": "mil",
+   "label": "reported"
+  },
+  {
+   "date": "2025-03",
+   "text": "Made ReportGI, its automated endoscopy report software, available.",
+   "src": "bio",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "RNT Health Insights credits Nikhil Kamath's WTFund with a grant, and the company was part of the fund's first cohort.",
+  "src": "bio",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Two FDA Breakthrough designations give RNT more regulatory credibility than most grant-stage healthtech companies. The open question is how long Indian and US approvals will take and whether hospitals will pay for AI on top of their existing endoscopy systems.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "mil": {
+   "title": "Nikhil Kamath unveils the first cohort of innovators under 25",
+   "publisher": "MediaInfoline",
+   "url": "https://www.mediainfoline.com/brand/nikhil-kamath-unveils-the-first-cohort-of-innovators-under-25",
+   "date": "2024-09-06"
+  },
+  "aim": {
+   "title": "WTF is Nikhil Kamath Doing with Young Entrepreneurs?",
+   "publisher": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/wtf-is-nikhil-kamath-doing-with-young-entrepreneurs/",
+   "date": "2024-11-22"
+  },
+  "bio": {
+   "title": "It's important for healthcare startups in India to recognise the price sensitiveness of the market",
+   "publisher": "BioSpectrum India",
+   "url": "https://biospectrumindia.com/views/102/25895/its-important-for-healthcare-startups-in-india-to-recognise-the-price-sensitiveness-of-the-market.html",
+   "date": "2025-03-31"
+  }
+ }
+}

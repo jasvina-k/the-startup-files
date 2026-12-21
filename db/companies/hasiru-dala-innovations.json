@@ -1,0 +1,78 @@
+{
+ "founded": 2015,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Shekar Prabhakar",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Nalini Shekar",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Marwan Abubaker",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Hasiru Dala Innovations collects, segregates and processes waste for apartments, businesses and events, working with waste pickers who run their own teams as waste entrepreneurs. It also turns wet waste into compressed biogas and manure through a joint venture with Carbon Masters.",
+ "milestones": [
+  {
+   "date": "2015",
+   "text": "Starts operating in waste management in Bengaluru.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2022",
+   "text": "Wins the FICCI Circular Economy Award.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2024-05",
+   "text": "Rainmatter announces funding; the company says it has diverted over 100,000 tonnes of waste from landfills.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2025-04",
+   "text": "Raises ₹6 crore pre Series A led by Rainmatter, with Next Bharat Ventures.",
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-04",
+   "round": "Pre Series A",
+   "amount": "₹6 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter backed Hasiru Dala Innovations in 2024 and led its ₹6 crore pre Series A in April 2025.",
+  "src": "ent",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Hasiru Dala is one of the few waste firms built around formalising waste pickers' work, and it holds fair trade status. The open question is whether that social model can expand beyond Bengaluru while keeping margins in a low price business.",
+ "sources": {
+  "zc": {
+   "title": "Introducing Hasiru Dala Innovations",
+   "publisher": "Z-Connect by Zerodha (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-hasiru-dala-innovations",
+   "date": "2024-05-07"
+  },
+  "ent": {
+   "title": "Hasiru Dala Innovations Secures Pre-Series A Funding from Rainmatter and Next Bharat Ventures",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/hasiru-dala-innovations-secures-pre-series-a-funding-from/489356",
+   "date": "2025-04-01"
+  }
+ }
+}

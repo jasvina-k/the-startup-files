@@ -1,0 +1,90 @@
+{
+ "founded": 2020,
+ "hq": "Mumbai",
+ "founders": [
+  {
+   "name": "Rajat Jadhav",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Rahul Krishnan",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Harsh Singh",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Mohit Yadav",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Ranveer Singh",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Bold Care is a men's sexual wellness brand selling treatments for premature ejaculation and erectile dysfunction plus condoms and lubricants, and it has added a women's line called Bloom. It sells through its own website, marketplaces and quick-commerce apps.",
+ "milestones": [
+  {
+   "date": "2020",
+   "text": "Founded in Mumbai",
+   "src": "entrackr2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "text": "Raised $5 million co-led by Rainmatter, with Gruhas Collective Consumer Fund participating",
+   "src": "entrackr2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "text": "Rainmatter wrote publicly about backing Bold Care and Allo Health",
+   "src": "zc2025",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-02",
+   "round": "Series A",
+   "amount": "$5 million",
+   "lead": [
+    "Rainmatter",
+    "Mithun Sacheti",
+    "Siddhartha Sacheti",
+    "Dhanani family",
+    "AVT Group"
+   ],
+   "src": "entrackr2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter co-led Bold Care's $5 million round in February 2025, and Gruhas Collective Consumer Fund also took part.",
+  "src": "entrackr2025",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY24",
+  "revenue": "₹32.9 crore",
+  "profit": "loss of ₹19.3 crore",
+  "src": "entrackr2025",
+  "label": "reported"
+ },
+ "view": "Bold Care is backed by both Rainmatter and Gruhas and uses celebrity marketing to normalise a category many men avoid discussing. The open question is profitability, since FY24 losses of ₹19.3 crore were more than half of revenue and growth was slow that year.",
+ "sources": {
+  "entrackr2025": {
+   "title": "Men's sexual health brand Bold Care raises $5 Mn",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/mens-sexual-health-brand-bold-care-raises-5-mn-8709845",
+   "date": "2025-02-11"
+  },
+  "zc2025": {
+   "title": "Investing in better conversations around sexual health",
+   "publisher": "Zerodha Z-Connect (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/investing-in-better-conversations-around-sexual-health",
+   "date": "2025-09-04"
+  }
+ }
+}

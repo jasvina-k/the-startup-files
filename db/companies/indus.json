@@ -1,0 +1,58 @@
+{
+ "founded": null,
+ "hq": "Auckland",
+ "founders": [
+  {
+   "name": "Jai Goradia",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Indus is a New Zealand fintech that lets overseas investors, particularly Indian expatriates, invest in Indian mutual funds and equities without an Indian bank account. It earns mainly through a flat 1 percent foreign exchange fee on converting money into rupees.",
+ "milestones": [
+  {
+   "date": "2025",
+   "text": "Joined Creative HQ's Fintech Lab and reached over 6,000 users and $1 million raised in under a year",
+   "src": "chq2025",
+   "label": "reported"
+  },
+  {
+   "date": "2026-02",
+   "text": "Raised an undisclosed seed round led by Rainmatter",
+   "src": "preqin",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-02",
+   "round": "Seed",
+   "amount": null,
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "preqin",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led Indus's seed round in February 2026.",
+  "src": "preqin",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Indus targets the Indian diaspora, which wants exposure to India's market but faces bank account and tax friction, and is expanding from New Zealand to Australia with the UAE and US planned. The open question is how well a flat currency fee scales across several regulators.",
+ "sources": {
+  "chq2025": {
+   "title": "Connecting global economies and making investing more accessible for Kiwis",
+   "publisher": "Creative HQ",
+   "url": "https://creativehq.co.nz/stories/startup-stories-indus/",
+   "date": "2025-11-28"
+  },
+  "preqin": {
+   "title": "Indus Limited profile",
+   "publisher": "Preqin",
+   "url": "https://www.preqin.com/data/profile/asset/indus-limited/758851",
+   "date": "2026"
+  }
+ }
+}

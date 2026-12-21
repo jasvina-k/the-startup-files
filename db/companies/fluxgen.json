@@ -1,0 +1,70 @@
+{
+ "founded": 2019,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Ganesh Shankar",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "FluxGen uses AI and IoT to monitor and cut water use at industrial sites, offering real time monitoring and predictive analytics. It sells its water intelligence platform to industrial customers as a B2B service.",
+ "milestones": [
+  {
+   "date": "2019",
+   "text": "FluxGen starts operations; it is legally registered in 2021.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2022",
+   "text": "Partners with Cisco on smart city projects and signs a strategic partnership with Tata Steel.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2023",
+   "text": "Raises its first VC seed round, crosses 100 customers and wins NASSCOM Emerge 50.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2025-03",
+   "text": "Raises ₹28 crore pre Series A led by IAN Alpha Fund, with Rainmatter participating.",
+   "src": "dealroom",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-03",
+   "round": "Pre Series A",
+   "amount": "₹28 crore",
+   "lead": [
+    "IAN Alpha Fund"
+   ],
+   "src": "dealroom",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter participated in FluxGen's ₹28 crore pre Series A round in 2025.",
+  "src": "dealroom",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "FluxGen sells to factories where water is becoming a business risk, and it has over 100 customers. The open question is whether water monitoring becomes a must have budget line or stays a sustainability nice to have.",
+ "sources": {
+  "site": {
+   "title": "About FluxGen",
+   "publisher": "FluxGen",
+   "url": "https://fluxgen.com/about",
+   "date": "2026"
+  },
+  "dealroom": {
+   "title": "FluxGen Secures ₹28 Crore Funding Round",
+   "publisher": "Dealroom.co",
+   "url": "https://app.dealroom.co/news/feed/fluxgen-secures-28-crore-funding-round",
+   "date": "2025-03"
+  }
+ }
+}

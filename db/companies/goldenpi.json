@@ -1,0 +1,68 @@
+{
+ "founded": 2017,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Abhijit Roy",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Samir Baran Pratihar",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "GoldenPi runs an online platform for retail investors to buy bonds and debentures, with its subsidiary GoldenPi Securities operating as a SEBI-licensed debt broker. In 2026 Oxyzo, the lending arm of OfBusiness, agreed to acquire it.",
+ "milestones": [
+  {
+   "date": "2017",
+   "text": "Founded by Abhijit Roy and Samir Pratihar",
+   "src": "hrnxt2020",
+   "label": "reported"
+  },
+  {
+   "date": "2020-06",
+   "text": "Raised ₹3.5 crore from Rainmatter Capital",
+   "src": "hrnxt2020",
+   "label": "reported"
+  },
+  {
+   "date": "2026-05",
+   "text": "Oxyzo agreed to acquire GoldenPi in a share swap worth about ₹42.4 crore; GoldenPi claimed over 16 lakh users who had invested more than ₹6,000 crore",
+   "src": "inc42_2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2020-06",
+   "round": "Seed",
+   "amount": "₹3.5 crore",
+   "lead": [
+    "Rainmatter Capital"
+   ],
+   "src": "hrnxt2020",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter invested ₹3.5 crore in 2020 and was set to receive Oxyzo shares worth about ₹7.3 crore when Oxyzo agreed to buy GoldenPi in 2026.",
+  "src": "inc42_2026",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "GoldenPi showed that retail demand for bonds exists, and its sale to a profitable lender gives the platform a balance sheet and product pipeline it lacked alone. The open question is whether online bond distribution stays independent or becomes a feature of larger lending and broking groups.",
+ "sources": {
+  "hrnxt2020": {
+   "title": "GoldenPi raises ₹3.5 Cr funding from Rainmatter Capital",
+   "publisher": "HRNxt",
+   "url": "https://hrnxt.com/news/investment/goldenpi-raises-rs3-5-cr-funding-from-rainmatter-capital/21011/2020/06/19",
+   "date": "2020-06-19"
+  },
+  "inc42_2026": {
+   "title": "Oxyzo To Buy Debt Investment Platform GoldenPi For ₹42 Cr",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/oxyzo-to-buy-debt-investment-platform-goldenpi-for-₹42-cr/",
+   "date": "2026-05-19"
+  }
+ }
+}

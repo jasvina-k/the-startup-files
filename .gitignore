@@ -1,0 +1,4 @@
+.netlify
+dist
+tools/tracker/node_modules
+.DS_Store

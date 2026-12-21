@@ -1,0 +1,137 @@
+{
+ "founded": 2017,
+ "hq": "Chennai",
+ "founders": [
+  {
+   "name": "Srinath Ravichandran",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Moin SPM",
+   "role": "Co-founder and COO"
+  }
+ ],
+ "summary": "Agnikul Cosmos is an IIT Madras incubated company that designs and builds small, customisable launch vehicles, led by its Agnibaan rocket, using 3D printed engines. It aims to earn revenue by selling launches to satellite customers who need payloads of roughly 30 kg to 300 kg put into orbit.",
+ "milestones": [
+  {
+   "date": "2017",
+   "text": "Company founded, according to Caplight's profile.",
+   "src": "agnikul-caplight",
+   "label": "reported"
+  },
+  {
+   "date": "2021-05",
+   "text": "Raised an $11 million Series A with Mayfield India among the leads.",
+   "src": "agnikul-caplight",
+   "label": "reported"
+  },
+  {
+   "date": "2023-10",
+   "text": "Raised a Series B of about $26.7 million.",
+   "src": "agnikul-caplight",
+   "label": "reported"
+  },
+  {
+   "date": "2024-05",
+   "text": "Launched Agnibaan SOrTeD from its own private launch pad, Dhanush, at Sriharikota, the first rocket with a single piece 3D printed engine.",
+   "src": "agnikul-pib-2024",
+   "label": "verified"
+  },
+  {
+   "date": "2025-11",
+   "text": "Raised ₹150 crore at a reported $500 million valuation.",
+   "src": "agnikul-hindu-2025",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2021-05",
+   "round": "Series A",
+   "amount": "$11 million",
+   "lead": [
+    "Mayfield India (lead)",
+    "with pi Ventures",
+    "Speciale Invest",
+    "others"
+   ],
+   "src": "agnikul-caplight",
+   "label": "reported"
+  },
+  {
+   "date": "2023-10",
+   "round": "Series B",
+   "amount": "$26.7 million",
+   "lead": [
+    "Celesta Capital",
+    "Rocketship.vc",
+    "Artha Select Fund",
+    "others"
+   ],
+   "src": "agnikul-caplight",
+   "label": "reported"
+  },
+  {
+   "date": "2025-11",
+   "round": "Series C",
+   "amount": "₹150 crore ($17 million) at $500 million valuation",
+   "lead": [
+    "Advenza Global",
+    "Atharva Green Ecotech",
+    "HDFC Bank",
+    "Artha Select Fund",
+    "Prathithi Ventures",
+    "100X.VC"
+   ],
+   "src": "agnikul-hindu-2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nithin Kamath publicly described Agnikul as part of the Rainmatter by Zerodha portfolio in August 2024; the size and timing of Rainmatter's cheque were not found in the sources opened.",
+  "src": "agnikul-kamath-li-2024",
+  "label": "verified"
+ },
+ "financials": {
+  "fy": "FY24",
+  "revenue": "₹9 crore",
+  "profit": "loss of nearly ₹43 crore",
+  "src": "agnikul-entrackr-2025",
+  "label": "reported"
+ },
+ "view": "Agnikul has proved it can fly a 3D printed semi-cryogenic engine, which could cut the cost and lead time of building small rockets. The open question is when it will complete a commercial orbital launch and turn a lab success into recurring launch revenue.",
+ "sources": {
+  "agnikul-caplight": {
+   "title": "Agnikul Cosmos Valuation & Funding History",
+   "publisher": "Caplight",
+   "url": "https://www.caplight.com/company/agnikul",
+   "date": "2026"
+  },
+  "agnikul-pib-2024": {
+   "title": "Agnikul launches World's First Rocket with Fully 3D Printed Engine",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2022161",
+   "date": "2024-05-30"
+  },
+  "agnikul-hindu-2025": {
+   "title": "Space startup Agnikul Cosmos raises ₹150 crore in fresh funding round at $500 million valuation",
+   "publisher": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/space-startup-agnikul-raises-150-crore-to-fund-reusable-rockets/article70310628.ece",
+   "date": "2025-11-22"
+  },
+  "agnikul-entrackr-2025": {
+   "title": "Exclusive: Agnikul raises ₹60 Cr in Series new round",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/exclusive/exclusive-agnikul-raises-rs-60-cr-in-series-new-round-10635844",
+   "date": "2025-11-07"
+  },
+  "agnikul-kamath-li-2024": {
+   "title": "Post by Nithin Kamath on National Space Day",
+   "publisher": "LinkedIn (Nithin Kamath)",
+   "url": "https://www.linkedin.com/posts/nithin-kamath-81136242_today-is-the-first-national-space-day-activity-7232684955896586240-ItmH",
+   "date": "2024-08-23"
+  }
+ },
+ "name": "Agnikul Cosmos",
+ "vehicle": "Rainmatter"
+}

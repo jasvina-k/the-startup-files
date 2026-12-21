@@ -1,0 +1,41 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Priyadharshini Mani",
+   "role": "Founder"
+  }
+ ],
+ "summary": "JSP Enviro sells BEADS, a bio electrochemical anaerobic digester that treats organic industrial wastewater with microbes instead of power hungry aeration. Its first customers are textile and dyeing units in Tamil Nadu.",
+ "milestones": [
+  {
+   "date": "2025-09",
+   "text": "Announces the BEADS system after deployments in Erode and Perundurai, with plans to expand into food, pharma and chemicals.",
+   "src": "chem",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Rainmatter lists JSP Enviro in its climate portfolio, describing it as attempting to make secondary water treatment affordable and efficient.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "JSP Enviro targets textile clusters where effluent treatment is a costly legal requirement, and it claims payback in three to four years. The open question is whether an IIT Madras incubated technology can move from a few plants to wide industrial adoption.",
+ "sources": {
+  "chem": {
+   "title": "IIT-M Startup JSP Enviro Unveils Organic Wastewater Treatment Technology",
+   "publisher": "Chem In Digest",
+   "url": "https://chemindigest.com/iit-m-startup-jsp-enviro-launches-wastewater-technology/",
+   "date": "2025-09-11"
+  },
+  "rm": {
+   "title": "Rainmatter climate portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "founded": null,
+ "hq": "Mumbai",
+ "founders": [
+  {
+   "name": "Parag Kasliwal",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Deepesh Bhargava",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Anupreet Choudhary",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Hemant Jain",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": null,
+ "milestones": [
+  {
+   "date": "2022-04",
+   "text": "Raised seed funding from Rainmatter and Udaan co-founder Sujeet Kumar",
+   "src": "mint2022",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-04",
+   "round": "Seed",
+   "amount": null,
+   "lead": [
+    "Rainmatter",
+    "Sujeet Kumar"
+   ],
+   "src": "mint2022",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter backed BeyondIRR's seed round in April 2022 alongside Udaan co-founder Sujeet Kumar.",
+  "src": "mint2022",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "BeyondIRR is a B2B wealth tech business that helps wealth firms, independent advisors, RIAs and mutual fund distributors give their clients a better advisory experience, a segment that grows as more Indian savings move into market products. The open question is how it stands apart from the many analytics and reporting tools already chasing the same advisors.",
+ "sources": {
+  "mint2022": {
+   "title": "BeyondIRR raises seed funding from Zerodha's Rainmatter, Sujeet Kumar",
+   "publisher": "Mint",
+   "url": "https://www.livemint.com/companies/start-ups/beyondirr-raises-seed-funding-from-zerodha-s-rainmatter-sujeet-kumar-11649416212208.html",
+   "date": "2022-04-08"
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "name": "Amaha",
+ "vehicle": "Rainmatter",
+ "founded": 2016,
+ "founded_src": "amaha-dealroom-2026",
+ "hq": "Mumbai",
+ "hq_src": "amaha-entrackr-2024",
+ "founders": [
+  {
+   "name": "Amit Malik",
+   "role": "Founder and CEO"
+  },
+  {
+   "name": "Neha Kirpal",
+   "role": "Co-founder"
+  }
+ ],
+ "founders_src": "amaha-mhi",
+ "summary": "Amaha, formerly InnerHour, is a mental health provider that treats conditions such as anxiety, depression, ADHD and OCD through online and in-person therapy and psychiatry plus self-help apps. It earns from paid therapy and psychiatry sessions, its in-person centres and an employee well-being programme sold to companies.",
+ "summary_src": [
+  "amaha-entrackr-2024",
+  "amaha-dealroom-2026"
+ ],
+ "milestones": [
+  {
+   "date": "2016",
+   "text": "Founded as InnerHour.",
+   "src": "amaha-dealroom-2026",
+   "label": "reported"
+  },
+  {
+   "date": "2024-01",
+   "text": "Raises $4.4 million from Fireside Ventures in an extended Series A; FY23 revenue had risen 3.3x to ₹12.76 crore.",
+   "src": "amaha-entrackr-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2026-03",
+   "text": "Raises ₹50 crore in an extended Series A led by Fireside Ventures at about ₹300 crore valuation, nearly double its January 2024 valuation.",
+   "src": "amaha-dealroom-2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-01",
+   "round": "Series A (extended)",
+   "amount": "$4.4 million (₹36.44 crore)",
+   "lead": [
+    "Fireside Ventures"
+   ],
+   "src": "amaha-entrackr-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2026-03",
+   "round": "Series A (extended)",
+   "amount": "₹50 crore (about $5.9 million)",
+   "lead": [
+    "Fireside Ventures",
+    "with Shreyas Shibulal",
+    "Lightbox"
+   ],
+   "src": "amaha-dealroom-2026",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "A mental health investment database lists Rainmatter among Amaha's investors, but the round and date of its investment were not found in an opened source.",
+  "src": "amaha-mhi",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹27.57 crore",
+  "profit": "loss of ₹29.80 crore",
+  "src": "amaha-dealroom-2026",
+  "label": "reported"
+ },
+ "view": "Amaha is betting that mental health care in India can be run as a clinical business with its own therapists, psychiatrists and physical centres rather than as a pure app. The open question is the path to profitability, since losses still exceeded revenue in FY25 and the newer plan to build hospitals is capital heavy.",
+ "sources": {
+  "amaha-entrackr-2024": {
+   "title": "Exclusive: Mental health startup Amaha raises $4.4 Mn in Series A",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/2024/01/exclusive-mental-health-startup-amaha-raises-4-4-mn-in-series-a/",
+   "date": "2024-01-09"
+  },
+  "amaha-dealroom-2026": {
+   "title": "Mental health startup Amaha raises $6M at 2X valuation, reaches $36M",
+   "publisher": "Dealroom.co",
+   "url": "https://app.dealroom.co/news/feed/mental-health-startup-amaha-raises-6m-at-2x-valuation-reaches-36m",
+   "date": "2026-03"
+  },
+  "amaha-mhi": {
+   "title": "Amaha: funding, last round & investors",
+   "publisher": "Mental Health Investors",
+   "url": "https://mentalhealthinvestors.com/startups/amaha/",
+   "date": "2026-12-02"
+  }
+ }
+}

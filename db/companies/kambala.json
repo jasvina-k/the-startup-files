@@ -1,0 +1,36 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [],
+ "summary": "Kambala Solutions builds trading technology for brokers and financial institutions, including the Noren order management system, real-time market data in Excel, FIX connectivity and a low-latency strategy platform. It says 30 financial institutions use its products.",
+ "milestones": [
+  {
+   "date": "2026",
+   "text": "Says it is trusted by 30 financial institutions and handles more than 4.5 million trades a day",
+   "src": "kambala",
+   "label": "verified"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Rainmatter lists Kambala in its fintech portfolio as a platform supporting trading in equity, currency and commodity markets.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Kambala is a back-end bet on the trading infrastructure smaller brokers use, a natural fit for a fund created by India's largest broker. The open question is how a vendor serving many brokers grows when the biggest players build their own stacks.",
+ "sources": {
+  "kambala": {
+   "title": "Kambala Solutions homepage",
+   "publisher": "Kambala Solutions",
+   "url": "https://www.kambala.co.in/",
+   "date": "2026"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/portfolio",
+   "date": "2026"
+  }
+ }
+}

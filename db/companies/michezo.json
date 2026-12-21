@@ -1,0 +1,72 @@
+{
+ "founded": 2019,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Maharishi (Rishi) Sridhar",
+   "role": "Founder and CEO"
+  },
+  {
+   "name": "Deepak Nataraj Ramamurthi",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Alok Agarwal",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Michezo Sports designs, builds and maintains federation-grade sports facilities such as tracks, turfs and courts on a turnkey basis. It earns from project contracts with schools, universities, clubs and real estate developers, and is adding equipment distribution.",
+ "milestones": [
+  {
+   "date": "2019",
+   "text": "Founded by Rishi Sridhar with co-founders Deepak Nataraj Ramamurthi and Alok Agarwal",
+   "src": "asc",
+   "label": "reported"
+  },
+  {
+   "date": "2025-10",
+   "text": "Raised $2.5 million pre-Series A led by Centre Court Capital with Rainmatter, after completing over 350 projects for 175 plus clients",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-10",
+   "round": "Pre-Series A",
+   "amount": "$2.5 million",
+   "lead": [
+    "Centre Court Capital"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter participated in Michezo's $2.5 million pre-Series A round in October 2025.",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Michezo is a services business riding demand for better sports infrastructure in India. The open question is whether project-based revenue can scale smoothly, especially if it moves into public-private partnerships with state governments.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "entrackr": {
+   "title": "Michezo Sports raises $2.5 Mn in pre-Series A funding",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/michezo-sports-raises-25-mn-in-pre-series-a-funding-10589927",
+   "date": "2025-10-24"
+  },
+  "asc": {
+   "title": "Michezo Sports raises $2.5M funding",
+   "publisher": "The Ascendants",
+   "url": "https://ascendants.in/business-stories/michezo-sports-raises-2-5m-funding/",
+   "date": "2025-10-24"
+  }
+ }
+}

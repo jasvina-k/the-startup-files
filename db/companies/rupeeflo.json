@@ -1,0 +1,66 @@
+{
+ "founded": 2024,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Dharmendra Maurya",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Ashish Jha",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Manav Bharambe",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Rupeeflo lets NRIs open NRE and NRO accounts digitally and invest in Indian stocks, mutual funds and index funds without paperwork, starting with users in the US and UK.",
+ "milestones": [
+  {
+   "date": "2024",
+   "text": "Founded by Dharmendra Maurya, Ashish Jha and Manav Bharambe",
+   "src": "entrackr2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-02",
+   "text": "Raised $1 million pre-seed led by Piper Serica Angel Fund",
+   "src": "entrackr2025",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-02",
+   "round": "Pre-seed",
+   "amount": "$1 million",
+   "lead": [
+    "Piper Serica Angel Fund"
+   ],
+   "src": "entrackr2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter lists Rupeeflo in its fintech portfolio under NRI banking and wealth management.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Rupeeflo targets a large, wealthy diaspora that finds Indian banking and investing paperwork painful from abroad. The open question is differentiation, since banks and large brokers also court NRIs and the product depends on bank partners.",
+ "sources": {
+  "entrackr2025": {
+   "title": "Rupeeflo raises $1 Mn from Piper Serica",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/rupeeflo-raises-1-mn-from-piper-serica-8706125",
+   "date": "2025-02-10"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/portfolio",
+   "date": "2026"
+  }
+ }
+}

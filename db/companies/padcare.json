@@ -1,0 +1,52 @@
+{
+ "founded": 2018,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Ajinkya Dhariya",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "PadCare Labs collects and recycles used sanitary waste with patented technology for enterprise, manufacturing and residential clients. It also sells Rebirth, a line of stationery and paper products made from the recycled material.",
+ "milestones": [
+  {
+   "date": "2018",
+   "text": "Founded by Ajinkya Dhariya.",
+   "src": "ent",
+   "label": "reported"
+  },
+  {
+   "date": "2026-02",
+   "text": "Raises $3 million pre Series A, equity and debt, led by Rainmatter; it operates in 24 cities and reports being PAT positive for two years.",
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-02",
+   "round": "Pre Series A",
+   "amount": "$3 million",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led PadCare's $3 million pre Series A in February 2026.",
+  "src": "ent",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "PadCare reports profits and 26 per cent EBITDA margins in a category most cities ignore, sanitary waste. The open question is whether it can reach its 2,000 tonne a year capacity target by March 2027 and keep margins as it scales.",
+ "sources": {
+  "ent": {
+   "title": "Rainmatter Leads USD 3 Mn Pre-Series A Funding for PadCare Labs",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/rainmatter-leads-usd-3-mn-pre-series-a-funding-for-padcare/502613",
+   "date": "2026-02-11"
+  }
+ }
+}

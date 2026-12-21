@@ -1,0 +1,89 @@
+{
+ "founded": 2012,
+ "hq": "Pune",
+ "founders": [
+  {
+   "name": "Satyajit Hange",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Ajinkya Hange",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Two Brothers Organic Farms sells organic farm products such as ghee, rice, jaggery, flours, spices, grains and pulses, sourced from its own farm and a network of farmers. It earns revenue by selling these products directly to consumers in India and abroad, including the US, Canada, Australia and the Middle East.",
+ "milestones": [
+  {
+   "date": "2012",
+   "text": "Brand started by brothers Satyajit and Ajinkya Hange.",
+   "src": "two-brothers-organic-farms-li-2024",
+   "label": "verified"
+  },
+  {
+   "date": "2024-06",
+   "text": "Closed a $7 million Series A led by Rainmatter, raised without investment bankers.",
+   "src": "two-brothers-organic-farms-li-2024",
+   "label": "verified"
+  },
+  {
+   "date": "2025-10",
+   "text": "Raised ₹110 crore from 360 ONE Asset, Rainmatter and the Narotam Sekhsaria family office.",
+   "src": "two-brothers-organic-farms-et-2025",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-06",
+   "round": "Series A",
+   "amount": "$7 million (about ₹58 crore)",
+   "lead": [
+    "Rainmatter; angels incl. Nithin Kamath",
+    "Nikhil Kamath",
+    "Raju Chekuri"
+   ],
+   "src": "two-brothers-organic-farms-li-2024",
+   "label": "verified"
+  },
+  {
+   "date": "2025-10",
+   "round": "Series B",
+   "amount": "₹110 crore",
+   "lead": [
+    "360 ONE Asset; also Rainmatter",
+    "Narotam Sekhsaria family office"
+   ],
+   "src": "two-brothers-organic-farms-et-2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led the June 2024 Series A, with Nithin and Nikhil Kamath also investing personally, and Rainmatter returned in the October 2025 round.",
+  "src": "two-brothers-organic-farms-li-2024",
+  "label": "verified"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹108 crore",
+  "profit": null,
+  "src": "two-brothers-organic-farms-et-2025",
+  "label": "reported"
+ },
+ "view": "The brand sells a founder story of regenerative farming directly to a loyal, partly overseas customer base, which gives it pricing power uncommon in staples. The open question is whether it can keep quality and the farmer network intact while scaling manufacturing and exports.",
+ "sources": {
+  "two-brothers-organic-farms-li-2024": {
+   "title": "Mega Announcement: Series A Funding from Rainmatter",
+   "publisher": "LinkedIn (Satyajit Hange)",
+   "url": "https://www.linkedin.com/posts/satyajit-hange-930b186_mega-announcement-we-two-brothers-organic-activity-7211942760218595329-k73R",
+   "date": "2024-06-27"
+  },
+  "two-brothers-organic-farms-et-2025": {
+   "title": "D2C brand Two Brothers Organic Farms raises 110 crore from 360 One Asset, others",
+   "publisher": "The Economic Times",
+   "url": "https://m.economictimes.com/tech/funding/d2c-brand-two-brothers-farms-raises-rs-110-crore-from-rainmatter-others/articleshow/124531739.cms",
+   "date": "2025-10-14"
+  }
+ },
+ "name": "Two Brothers Organic Farms",
+ "vehicle": "Rainmatter"
+}

@@ -1,0 +1,59 @@
+{
+ "founded": null,
+ "hq": "Gurugram",
+ "founders": [
+  {
+   "name": "Shyatto Raha",
+   "role": "Founder and director, InnoCirc Ventures (operator of MyHealthcare)"
+  }
+ ],
+ "summary": "MyHealthcare is a health tech platform that provides integrated health solutions, EMR systems and white-labelled care management apps for hospitals, clinics and patients. It earns by selling this software and digital services to healthcare providers.",
+ "milestones": [
+  {
+   "date": "2018-07",
+   "text": "Raised $2 million Series A led by Hunch Ventures and angel Ajay Nanavati",
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2018-07",
+   "round": "Series A",
+   "amount": "$2 million",
+   "lead": [
+    "Hunch Ventures",
+    "Ajay Nanavati"
+   ],
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter lists MyHealthcare in its health portfolio.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "MyHealthcare sells the digital plumbing that hospitals need to run patient apps and records. The open question is how it stands out in a crowded hospital software market.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "inc42": {
+   "title": "InnoCirc-Backed MyHealthcare Raises $2Mn Series A Funding, To Invest In AI, ML",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/innocirc-backed-myhealthcare-raises-2mn-funding-plans-to-add-ai-ml-technologies/",
+   "date": "2018-07-31"
+  },
+  "dh": {
+   "title": "MyHealthcare raises Series A funding",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/business/myhealthcare-raises-series-684701.html",
+   "date": "2018-07-31"
+  }
+ }
+}

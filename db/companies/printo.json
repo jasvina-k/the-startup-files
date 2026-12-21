@@ -1,0 +1,36 @@
+{
+ "founded": null,
+ "hq": "Bengaluru",
+ "founders": [],
+ "summary": "Printo runs a chain of print and merchandise stores and an online service selling business cards, packaging, banners, personalised gifts and photo prints to businesses and consumers. It also owns Canvera, a wedding album design and production business.",
+ "milestones": [
+  {
+   "date": "2026",
+   "text": "Operates 28 retail stores across Bengaluru, Chennai, Gurugram, Hyderabad, New Delhi and Pune, and says it has served over 1 million customers.",
+   "src": "about",
+   "label": "verified"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Printo is listed in the portfolio of Gruhas, the investment firm co-founded by Nikhil Kamath and Abhijeet Pai.",
+  "src": "gruhas",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Printo is one of the older and more operational bets in the Gruhas portfolio, a physical store network with a production backbone. The open question is how far it can grow margins as online-only print and merchandise players compete on price.",
+ "sources": {
+  "gruhas": {
+   "title": "Gruhas Portfolio",
+   "publisher": "Gruhas",
+   "url": "https://www.gruhas.com/portfolio",
+   "date": "2026"
+  },
+  "about": {
+   "title": "About Printo",
+   "publisher": "Printo",
+   "url": "https://printo.in/about",
+   "date": "2026"
+  }
+ }
+}

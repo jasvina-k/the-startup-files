@@ -1,0 +1,45 @@
+{
+ "founded": 2021,
+ "hq": "Brahmavara, Udupi",
+ "founders": [
+  {
+   "name": "Farish Anfal",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Calvin Aranha",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": null,
+ "milestones": [
+  {
+   "date": "2021",
+   "text": "Founded by two mechatronics engineers after starting as a student project at MITE, building AI controlled hydroponic farms.",
+   "src": "vfd",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Rainmatter lists Krop AI (kropai.com) in its climate portfolio.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Krop AI's public material shows indoor hydroponic and strawberry farm products, while Rainmatter describes it as agri sourcing for enterprises, which suggests the business has shifted. The open question is which model it now earns from and how large it is.",
+ "sources": {
+  "vfd": {
+   "title": "Techpreneurs integrated AI into hydroponic farms through their start-up",
+   "publisher": "Vertical Farm Daily",
+   "url": "https://verticalfarmdaily.com/article/9642630/techpreneurs-integrated-ai-into-hydroponic-farms-through-their-start-up",
+   "date": "2024-07-08"
+  },
+  "rm": {
+   "title": "Rainmatter climate portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  }
+ }
+}

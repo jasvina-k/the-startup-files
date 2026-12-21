@@ -1,0 +1,183 @@
+{
+ "name": "Ultrahuman",
+ "vehicle": "Rainmatter",
+ "founded": 2019,
+ "founded_src": "ultrahuman-wiki",
+ "hq": "Bengaluru",
+ "hq_src": "ultrahuman-wiki",
+ "founders": [
+  {
+   "name": "Mohit Kumar",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Vatsal Singhal",
+   "role": "Co-founder"
+  }
+ ],
+ "founders_src": "ultrahuman-wiki",
+ "summary": "Ultrahuman designs and sells health wearables, chiefly the Ring Air and Ring PRO smart rings and the M1 continuous glucose monitor, plus a home air monitor and blood testing service. It earns from hardware sales and a growing base of paid software add-ons and subscriptions layered on its devices.",
+ "summary_src": [
+  "ultrahuman-wiki",
+  "ultrahuman-pr-fy25"
+ ],
+ "milestones": [
+  {
+   "date": "2021-01",
+   "text": "Launches its app at CES.",
+   "src": "ultrahuman-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2021-06",
+   "text": "Launches the Ultrahuman M1 continuous glucose monitor.",
+   "src": "ultrahuman-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2022-04",
+   "text": "Acquires LazyCo, a wearables company that had developed an AI-powered smart ring.",
+   "src": "ultrahuman-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2024-03",
+   "text": "Closes a $35 million Series B of $25 million equity plus debt.",
+   "src": "ultrahuman-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "text": "Reports FY25 revenue from operations of $64 million and net profit of $8.2 million, up from $12 million revenue in FY24.",
+   "src": "ultrahuman-pr-fy25",
+   "label": "verified"
+  },
+  {
+   "date": "2026-09",
+   "text": "Raises $70 million led by Qualcomm Ventures at a post-money valuation of around $363 million, months after redesigning its ring to re-enter the US after a patent dispute with Oura.",
+   "src": "ultrahuman-entrackr-2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2021-08",
+   "round": "Series A",
+   "amount": "$17.5 million",
+   "lead": [
+    "not stated on source"
+   ],
+   "src": "ultrahuman-wiki",
+   "label": "reported"
+  },
+  {
+   "date": "2022-05",
+   "round": "Series A (angel participation)",
+   "amount": "not disclosed; over $25 million raised to date",
+   "lead": [
+    "Angels including Nithin Kamath via Rainmatter",
+    "Balaji Srinivasan",
+    "Groww",
+    "Razorpay founders"
+   ],
+   "src": "ultrahuman-nasdaq-2022",
+   "label": "verified"
+  },
+  {
+   "date": "2024-03",
+   "round": "Series B",
+   "amount": "$35 million (equity plus debt)",
+   "lead": [
+    "Blume Ventures",
+    "Steadview Capital",
+    "Nexus Venture Partners",
+    "Alpha Wave Incubation",
+    "Deepinder Goyal"
+   ],
+   "src": "ultrahuman-cnbc-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2026-03",
+   "round": "Series C",
+   "amount": "about ₹400 crore ($48 million)",
+   "lead": [
+    "not disclosed"
+   ],
+   "src": "ultrahuman-bw-2026",
+   "label": "reported"
+  },
+  {
+   "date": "2026-09",
+   "round": "Growth",
+   "amount": "$70 million",
+   "lead": [
+    "Qualcomm Ventures",
+    "with Labcorp",
+    "Alpha Wave",
+    "Blume",
+    "Nexus",
+    "Alteria"
+   ],
+   "src": "ultrahuman-entrackr-2026",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nithin Kamath invested via Rainmatter as part of Ultrahuman's Series A in 2022, and Rainmatter Capital is named among its equity investors in 2026 coverage.",
+  "src": "ultrahuman-nasdaq-2022",
+  "label": "verified"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹565 crore ($64 million revenue from operations)",
+  "profit": "profit after tax of ₹73 crore ($8.2 million net profit)",
+  "src": "ultrahuman-entrackr-2026",
+  "label": "verified"
+ },
+ "view": "Ultrahuman is one of the few Indian consumer hardware startups that is both global and profitable, and its push into subscriptions could make revenue less dependent on one-off ring sales. The open question is how well it competes in the US against a larger rival that has already won a patent fight against it.",
+ "sources": {
+  "ultrahuman-wiki": {
+   "title": "Ultrahuman",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ultrahuman",
+   "date": "2026-11-26"
+  },
+  "ultrahuman-pr-fy25": {
+   "title": "Ultrahuman Delivers Record FY25 Profits as Subscription Engine Accelerates",
+   "publisher": "Ultrahuman",
+   "url": "https://cyborg.ultrahuman.com/press-releases/ultrahuman-delivers-record-fy25-profits-as-subscription-engine-accelerates",
+   "date": "2025-09-22"
+  },
+  "ultrahuman-nasdaq-2022": {
+   "title": "Funding update: Marquee tech founders and investors join Ultrahuman's Series A",
+   "publisher": "Nasdaq (press release)",
+   "url": "https://www.nasdaq.com/press-release/funding-update:-marquee-tech-founders-and-investors-join-ultrahumans-series-a-2022-05",
+   "date": "2022-05-12"
+  },
+  "ultrahuman-cnbc-2024": {
+   "title": "Zomato founder invests in Ultrahuman, a healthtech startup that just raised $35 million",
+   "publisher": "CNBC TV18",
+   "url": "https://www.cnbctv18.com/startup/ultrahuman-heath-tech-startup-series-b-funding-round-zomato-founder-deepinder-goyal-blume-ventures-19323171.htm",
+   "date": "2024-03-21"
+  },
+  "ultrahuman-bw-2026": {
+   "title": "Ultrahuman Raises ₹400 Cr Series C To Expand Global Wearables Business",
+   "publisher": "BW Disrupt",
+   "url": "https://www.bwdisrupt.com/article/ultrahuman-raises-rs-400-cr-series-c-to-expand-global-wearables-business-598408",
+   "date": "2026-03-20"
+  },
+  "ultrahuman-entrackr-2026": {
+   "title": "Ultrahuman raises $70 Mn from Qualcomm, Alpha Wave, Nexus and others",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/news/ultrahuman-raises-70-mn-from-qualcomm-alpha-wave-nexus-and-others-12489004",
+   "date": "2026-09-03"
+  },
+  "ultrahuman-rm-health": {
+   "title": "Rainmatter portfolio: health",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health/",
+   "date": "2026-12-02"
+  }
+ }
+}

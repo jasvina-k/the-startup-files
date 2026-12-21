@@ -1,0 +1,98 @@
+{
+ "feeds": [
+  {
+   "name": "Inc42",
+   "url": "https://inc42.com/feed/"
+  },
+  {
+   "name": "YourStory",
+   "url": "https://yourstory.com/feed"
+  },
+  {
+   "name": "Economic Times Tech Funding",
+   "url": "https://economictimes.indiatimes.com/tech/funding/rssfeeds/78570540.cms"
+  }
+ ],
+ "googleNews": {
+  "enabled": true,
+  "namesPerQuery": 8,
+  "window": "when:7d",
+  "pauseMs": 1200
+ },
+ "fundingWords": "\\b(funding|series [a-f]\\d?\\b|pre-series [a-f]|seed round|seed funding|pre-seed|angel round|bridge round|investment round|led by|(?:raises?|raised|raising|secures?|secured|bags?|bagged|mops up|gets|lands|closes?)\\b[^.]{0,40}?(?:\\$|₹|rs\\.? ?\\d|inr|usd|\\d+(?:\\.\\d+)? ?(?:mn|million|crore|cr|bn|billion)\\b))",
+ "maxCandidatesPerRun": 25,
+ "articleChars": 12000,
+ "aliases": {
+  "epifi-fi": [
+   "Epifi",
+   "Fi Money"
+  ],
+  "house-of-rare-rare-rabbit": [
+   "House of Rare",
+   "Rare Rabbit"
+  ],
+  "anthriq-ex-nexstem": [
+   "Anthriq",
+   "Nexstem"
+  ]
+ },
+ "ambiguous": [
+  "1-club",
+  "aeyi",
+  "boson",
+  "broadway",
+  "bytes",
+  "castler",
+  "climes",
+  "cred",
+  "ditto",
+  "done-deals",
+  "drnk",
+  "dusq",
+  "even",
+  "finshots",
+  "fold",
+  "game-theory",
+  "indus",
+  "jodo",
+  "jupiter",
+  "knav",
+  "lwl",
+  "mars",
+  "matel",
+  "o4h",
+  "onco",
+  "prava",
+  "primus",
+  "ptal",
+  "sparkl",
+  "spirit-media",
+  "stoa",
+  "strata",
+  "streak",
+  "the-arc",
+  "the-bridge",
+  "the-financialist",
+  "the-ken",
+  "the-plate",
+  "the-quorum",
+  "urban-animal",
+  "weavings",
+  "yellow"
+ ],
+ "skip": [
+  "ather-energy"
+ ],
+ "noiseWords": "\\b(price target|losing streak|raises (?:concerns|questions|eyebrows|alarm)|term loan|upgrades|downgrades|(?<!pre-)IPO|merger|acquires|acquisition|swap)\\b",
+ "skipPublishers": [
+  "Tracxn",
+  "Crunchbase",
+  "PitchBook",
+  "CB Insights",
+  "TradingView",
+  "MarketScreener",
+  "Multibagg AI",
+  "Dealroom",
+  "Zauba"
+ ]
+}

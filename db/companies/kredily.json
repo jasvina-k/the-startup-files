@@ -1,0 +1,70 @@
+{
+ "founded": 2017,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Devendra Khandegar",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Kredily, from PeopleProsper Technologies, offers free cloud HR and payroll software for unlimited employees, aimed at small and medium businesses. It earns from paid plans that add bank payouts, statutory challans and automation, and earlier from Kredily Bazaar, which offered employees financial products.",
+ "milestones": [
+  {
+   "date": "2017",
+   "text": "Kredily founded by Devendra Khandegar.",
+   "src": "tnm",
+   "label": "reported"
+  },
+  {
+   "date": "2019-06",
+   "text": "Raised a $750,000 seed round led by Fosun RZ Capital.",
+   "src": "tnm",
+   "label": "reported"
+  },
+  {
+   "date": "2026",
+   "text": "Reports 25,000+ companies and 10 lakh+ employees managed on the platform.",
+   "src": "about",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2019-06",
+   "round": "Seed",
+   "amount": "$750,000",
+   "lead": [
+    "Fosun RZ Capital"
+   ],
+   "src": "tnm",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter lists Kredily in its portfolio as a free cloud-based HR and payroll software.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Kredily bets that giving away core HR software wins a large SME base that can later pay for payroll add-ons. The open question is how many free users convert to paid plans.",
+ "sources": {
+  "tnm": {
+   "title": "HR startup Kredily raises seed funding of $750,000 led by Fosun RZ Capital",
+   "publisher": "The News Minute",
+   "url": "https://www.thenewsminute.com/atom/hr-startup-kredily-has-raises-seed-funding-750000-led-fosun-rz-capital-103772",
+   "date": "2019-06-17"
+  },
+  "about": {
+   "title": "About Kredily",
+   "publisher": "Kredily",
+   "url": "https://kredily.com/about-us/",
+   "date": "2026"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio: Other",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/other/",
+   "date": "2026"
+  }
+ }
+}

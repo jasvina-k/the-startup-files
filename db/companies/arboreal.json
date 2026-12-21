@@ -1,0 +1,57 @@
+{
+ "founded": 2018,
+ "hq": "Lucknow",
+ "founders": [
+  {
+   "name": "Swati Pandey",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Manish Chauhan",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Arboreal Bioinnovations makes functional ingredients such as proteins, cocoa-based ingredients, zero-calorie sweeteners and fibres, and sells them to food, beverage and nutraceutical brands. It says it supplies more than 1,100 brands.",
+ "milestones": [
+  {
+   "date": "2018",
+   "text": "Founded in Lucknow by Swati Pandey and Manish Chauhan",
+   "src": "inc42_2026",
+   "label": "reported"
+  },
+  {
+   "date": "2026-07",
+   "text": "Raised ₹230 crore Series A co-led by EAAA Alternatives and Omnivore, with Rainmatter participating",
+   "src": "inc42_2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-07",
+   "round": "Series A",
+   "amount": "₹230 crore",
+   "lead": [
+    "EAAA Alternatives",
+    "Omnivore"
+   ],
+   "src": "inc42_2026",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter, an existing investor, took part in Arboreal's ₹230 crore Series A in July 2026.",
+  "src": "inc42_2026",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Arboreal sells behind the label to more than 1,100 brands, so it benefits from the shift to healthier packaged food without having to build a consumer brand. The open question is pricing power in ingredients, where large global suppliers compete hard on cost.",
+ "sources": {
+  "inc42_2026": {
+   "title": "Arboreal Bioinnovations Raises ₹230 Cr To Supply Nutrition Ingredients To Brands",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/arboreal-bioinnovations-raises-₹230-cr-to-supply-nutrition-ingredients-to-brands/",
+   "date": "2026-07-31"
+  }
+ }
+}

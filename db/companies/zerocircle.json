@@ -1,0 +1,52 @@
+{
+ "founded": 2020,
+ "hq": "Pune",
+ "founders": [
+  {
+   "name": "Neha Jain",
+   "role": "Founder and Managing Director"
+  }
+ ],
+ "summary": "Zerocircle makes seaweed based materials and coatings that replace petrochemical plastics in food packaging such as burger boxes, bakery packs and food trays. It sells to packaging distributors and food brands, and its process runs on existing manufacturing lines.",
+ "milestones": [
+  {
+   "date": "2020",
+   "text": "Founded by Neha Jain.",
+   "src": "ob",
+   "label": "reported"
+  },
+  {
+   "date": "2025-01",
+   "text": "Raises ₹20 crore led by Rainmatter, with 1Crowd, VC Grid, 7th Gen Ventures and Trudie Styler.",
+   "src": "ob",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-01",
+   "round": "Undisclosed",
+   "amount": "₹20 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "ob",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led Zerocircle's ₹20 crore round in January 2025.",
+  "src": "ob",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Zerocircle's materials run on existing factory lines, which lowers the usual barrier for plastic alternatives, and it has won the Tom Ford Plastic Innovation Prize. The open question is whether it can reach its 3,000 tonne a year target by 2028 at a price brands accept.",
+ "sources": {
+  "ob": {
+   "title": "Biotech startup Zerocircle raises ₹20 crore in round led by Nithin Kamath's Rainmatter",
+   "publisher": "Outlook Business",
+   "url": "https://www.outlookbusiness.com/start-up/investors/biotech-startup-zerocircle-raises-rs-20-crore-in-round-led-by-nithin-kamaths-rainmatter",
+   "date": "2025-01-16"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Mudit",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Abhijeet",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "VoltSeal sells modular lithium iron phosphate battery systems with optimisation software to commercial and industrial sites, to replace diesel backup and store solar or cheap open access power. It plans to pool the batteries into virtual power plants that sell grid services.",
+ "milestones": [
+  {
+   "date": "2026-06",
+   "text": "Raises a $1.5 million pre seed round led by Theia Ventures, with Rainmatter, Momentum Capital and Social Alpha.",
+   "src": "mercom",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-06",
+   "round": "Pre seed",
+   "amount": "$1.5 million",
+   "lead": [
+    "Theia Ventures"
+   ],
+   "src": "mercom",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter joined VoltSeal's $1.5 million pre seed in June 2026 and noted the company was pre revenue.",
+  "src": "zc",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "VoltSeal's founders come from energy policy, including the World Bank and NITI Aayog, and are betting on India's open access power market. The open question is whether a pre revenue team can master hardware deployment fast enough.",
+ "sources": {
+  "zc": {
+   "title": "Introducing VoltSeal",
+   "publisher": "Z-Connect by Zerodha (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-voltseal",
+   "date": "2026-06-09"
+  },
+  "mercom": {
+   "title": "Energy Storage Startup VoltSeal Raises $1.5 Million in Pre-Seed Round",
+   "publisher": "Mercom India",
+   "url": "https://mercomindia.com/energy-storage-startup-voltseal-raises-1-5m-pre-seed",
+   "date": "2026-06-04"
+  }
+ }
+}

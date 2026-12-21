@@ -1,0 +1,79 @@
+{
+ "name": "Subko Coffee",
+ "vehicle": "NKSquared",
+ "founded": null,
+ "founded_src": null,
+ "founded_label": null,
+ "hq": "Mumbai",
+ "hq_src": "subko-bs-2024",
+ "hq_label": "reported",
+ "founders": [
+  {
+   "name": "Rahul Reddy",
+   "role": "Founder, CEO and Creative Director"
+  }
+ ],
+ "founders_src": "subko-bs-2024",
+ "founders_label": "reported",
+ "summary": "Subko is a Mumbai specialty coffee roaster, craft bakehouse and bean to bar chocolate maker that sources coffee, cacao and wheat directly from farmers. It earns money selling coffee, baked goods and chocolate through its cafes, pop up stores and shipped products.",
+ "milestones": [
+  {
+   "date": "2023",
+   "text": "Revenue rose 94% to ₹13.57 crore in FY23, with a loss of ₹9.86 crore.",
+   "src": "subko-inc42-2024",
+   "label": "reported"
+  },
+  {
+   "date": "2024-03",
+   "text": "Raised about $10 million in a Series B led by Nikhil Kamath and NKSquared at a reported post money valuation of about $34 million.",
+   "src": "subko-bs-2024",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-03",
+   "round": "Series B",
+   "amount": "₹85.10 crore (about $10 million)",
+   "lead": [
+    "NKSquared (Nikhil Kamath); with Blume Founders Fund",
+    "The Gauri Khan Family Trust",
+    "Priya",
+    "John Abraham",
+    "Sangita Jindal",
+    "Srinivas",
+    "Pallavi Dempo",
+    "others"
+   ],
+   "src": "subko-inc42-2024",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "NKSquared led Subko's March 2024 Series B and was reported to have bought a 25% stake for about ₹70 crore.",
+  "src": "subko-inc42-2024",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY23",
+  "revenue": "₹13.57 crore",
+  "profit": "loss of ₹9.86 crore",
+  "src": "subko-inc42-2024",
+  "label": "reported"
+ },
+ "view": "This is a bet that a small, design led cafe and roastery brand built on Indian origin coffee and cacao can become a premium national, even global, name. The open question is whether a high touch, experience first format can scale profitably, given the losses reported at its last disclosed revenue level.",
+ "sources": {
+  "subko-bs-2024": {
+   "title": "Zerodha's Nikhil Kamath leads $10 mn round in coffee specialty brand Subko",
+   "publisher": "Business Standard",
+   "url": "https://www.business-standard.com/companies/news/zerodha-s-nikhil-kamath-forays-into-coffee-space-leads-10-mn-round-in-subko-124032600341_1.html",
+   "date": "2024-03-26"
+  },
+  "subko-inc42-2024": {
+   "title": "Zerodha Cofounders-Backed NKSquared, Others Write $10 Mn Cheque To Subko Coffee",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/zerodha-cofounders-backed-nksquared-others-write-10-mn-cheque-to-subko-coffee/",
+   "date": "2024-03-26"
+  }
+ }
+}

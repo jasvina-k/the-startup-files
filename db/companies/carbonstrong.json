@@ -1,0 +1,80 @@
+{
+ "founded": 2022,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Harsh Jain",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Vikramaditya Singh",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "CarbonStrong makes low-carbon binders from industrial waste that can replace up to half the cement in concrete. It sells these materials to concrete makers, and is moving from paid pilots to commercial production.",
+ "milestones": [
+  {
+   "date": "2022",
+   "text": "Founded by Harsh Jain and Vikramaditya Singh",
+   "src": "ist",
+   "label": "reported"
+  },
+  {
+   "date": "2023",
+   "text": "Raised ₹3.6 crore pre-seed from Momentum Capital, Spectrum Impact and angels",
+   "src": "ist",
+   "label": "reported"
+  },
+  {
+   "date": "2026-08",
+   "text": "Raised ₹12.5 crore seed round co-led by IAN Angel Fund and Rainmatter",
+   "src": "ist",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023",
+   "round": "Pre-seed",
+   "amount": "₹3.6 crore",
+   "lead": [
+    "Momentum Capital",
+    "Spectrum Impact"
+   ],
+   "src": "ist",
+   "label": "reported"
+  },
+  {
+   "date": "2026-08",
+   "round": "Seed",
+   "amount": "₹12.5 crore",
+   "lead": [
+    "IAN Angel Fund",
+    "Rainmatter"
+   ],
+   "src": "ist",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter co-led CarbonStrong's ₹12.5 crore seed round in August 2026.",
+  "src": "ist",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "CarbonStrong targets one of the hardest emissions problems, cement, with a drop-in product that works in existing plants. The open question is whether builders will switch from a trusted, cheap material at commercial scale.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Climate",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  },
+  "ist": {
+   "title": "CarbonStrong Raises ₹12.5 Crore to Scale Low-Carbon Cement Alternative",
+   "publisher": "Indian Startup Times",
+   "url": "https://indianstartuptimes.com/investment/carbonstrong-raises-rs-12-5-crore-to-scale-low-carbon-cement-alternative",
+   "date": "2026-08-25"
+  }
+ }
+}

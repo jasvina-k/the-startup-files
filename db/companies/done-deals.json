@@ -1,0 +1,72 @@
+{
+ "founded": 2023,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Rohit",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Aneesh",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Ankur",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Done Deal is a platform that connects vetted startups with acquirers and investors, starting with anonymous discovery of companies for acquisition. Its revenue model has not been disclosed.",
+ "milestones": [
+  {
+   "date": "2023",
+   "text": "Launched the platform.",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2023-07",
+   "text": "Facilitated Styched's all-equity acquisition of Flatheads.",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2023-10",
+   "text": "Raised an $800,000 pre-seed round led by Gruhas, with over 500 startups listed.",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023-10",
+   "round": "Pre-seed",
+   "amount": "$800,000",
+   "lead": [
+    "Gruhas"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Gruhas, the fund launched by Nikhil Kamath and Abhijeet Pai, led Done Deal's $800,000 pre-seed round.",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Small startup acquisitions are a real gap in India, where many founders have no clear exit path. The open question is whether deal volume will be high enough to support a business, since small acquisitions are infrequent and often arranged informally.",
+ "sources": {
+  "gruhas": {
+   "title": "Gruhas Portfolio",
+   "publisher": "Gruhas",
+   "url": "https://www.gruhas.com/portfolio",
+   "date": "2026"
+  },
+  "entrackr": {
+   "title": "Done Deal raises $800K in pre-seed round",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/2023/10/done-deal-raises-800k-in-pre-seed-round",
+   "date": "2023-10-17"
+  }
+ }
+}

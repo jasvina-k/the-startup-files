@@ -1,0 +1,57 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Aayush Kumar",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Prakhar",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "BYTES built a vision-based, AI-powered driver assistance system for two-wheelers that detects risk in real time. It was acquired by video telematics company Cautio, and its team joined Cautio's R&D unit.",
+ "milestones": [
+  {
+   "date": "2025-02",
+   "text": "BYTES was named in WTFund's second cohort, with grants of up to ₹20 lakh.",
+   "src": "st",
+   "label": "reported"
+  },
+  {
+   "date": "2025-12",
+   "text": "Acquired by Cautio for an undisclosed amount, with the team joining Cautio's R&D operations.",
+   "src": "isn",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "BYTES was backed by Nikhil Kamath's WTFund, alongside IIT Mandi Catalyst, NSRCEL at IIM Bangalore and Startup Karnataka.",
+  "src": "isn",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "BYTES is an early example of a WTFund grantee being acquired, within a year of joining the cohort. The open question is whether two-wheeler driver assistance can become a mass product under Cautio, given how price-sensitive Indian riders are.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "st": {
+   "title": "Nikhil Kamath Announces the Second Cohort of WTFund: Meet the 22 Trailblazing Entrepreneurs",
+   "publisher": "StartupTalky",
+   "url": "https://startuptalky.com/news/nikhil-kamath-announces-second-cohort-wtfund/",
+   "date": "2025-02-13"
+  },
+  "isn": {
+   "title": "Cautio acquires Nikhil Kamath's WTFund-backed BYTES, founder says the ecosystem needs to come together",
+   "publisher": "Indian Startup News",
+   "url": "https://indianstartupnews.com/news/cautio-acquires-nikhil-kamaths-wtfund-backed-bytes-founder-says-the-ecosystem-needs-to-come-together-10930644",
+   "date": "2025-12-22"
+  }
+ }
+}

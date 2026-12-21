@@ -1,0 +1,64 @@
+{
+ "founded": 2020,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Vineet Saxena",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Ajay Pandey",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Kush Srivastava",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Card91 provides plug-and-play card issuance infrastructure that lets businesses and banks launch co-branded cards and run B2B payments and lending on a card.",
+ "milestones": [
+  {
+   "date": "2020-08",
+   "text": "Founded by Vineet Saxena, Ajay Pandey and Kush Srivastava",
+   "src": "pm2022",
+   "label": "reported"
+  },
+  {
+   "date": "2022-03",
+   "text": "Raised $13 million pre-Series A from Infinity Ventures, Point72 Ventures, Sabre Partners, EMVC and Commerce Ventures",
+   "src": "pm2022",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-03",
+   "round": "Pre-Series A",
+   "amount": "$13 million",
+   "lead": [
+    "Infinity Ventures",
+    "Point72 Ventures",
+    "Sabre Partners",
+    "EMVC",
+    "Commerce Ventures"
+   ],
+   "src": "pm2022",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Capital took part in Card91's seed round, before its $13 million pre-Series A in 2022.",
+  "src": "pm2022",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Card91 bets that closed-group and corporate cards are a large niche that big issuers serve poorly, and its founders have built and sold companies before. The open question is how it holds margins in card issuing, where bank partners and network rules set much of the economics.",
+ "sources": {
+  "pm2022": {
+   "title": "Global payment issuance infrastructure platform CARD91 raises $13 million in Pre-Series A round",
+   "publisher": "People Matters",
+   "url": "https://www.peoplematters.in/news/funding-investment/global-payment-issuance-infrastructure-platform-card91-raises-13-million-in-pre-series-a-round-33407",
+   "date": "2022-03-31"
+  }
+ }
+}

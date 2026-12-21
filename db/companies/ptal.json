@@ -1,0 +1,75 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Aditya Agrawal",
+   "role": "CEO"
+  }
+ ],
+ "summary": "P-TAL is a premium kitchenware brand selling handcrafted copper, brass and bronze products made by artisan families in Jandiala Guru, Amritsar and Jagadhri. It sells through its own website, marketplaces, quick commerce and two stores, with nearly 60% of revenue from abroad.",
+ "milestones": [
+  {
+   "date": "2023",
+   "text": "Raised about $550,000 led by Titan Capital.",
+   "src": "etr",
+   "label": "reported"
+  },
+  {
+   "date": "2024",
+   "text": "Raised ₹1 crore from Shark Tank India judges after appearing on Season 3.",
+   "src": "etr",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "text": "Raised a $3 million Series A led by VC Grid and Rainmatter.",
+   "src": "etr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023",
+   "round": "Seed",
+   "amount": "About $550,000",
+   "lead": [
+    "Titan Capital"
+   ],
+   "src": "etr",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "round": "Series A",
+   "amount": "$3 million",
+   "lead": [
+    "VC Grid",
+    "Rainmatter"
+   ],
+   "src": "etr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter co-led P-TAL's $3 million Series A in September 2025.",
+  "src": "etr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "P-TAL is a bet that traditional Indian metal craft can be a global premium brand, and its export-heavy revenue supports that. The open question is whether artisan production can keep pace as it expands into the US, Europe and the Middle East.",
+ "sources": {
+  "etr": {
+   "title": "Kitchenware brand P-Tal raises $3 Mn led by VC Grid and Rainmatter",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/kitchenware-brand-p-tal-raises-3-mn-led-by-vc-grid-and-rainmatter-10495972",
+   "date": "2025-09-24"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio: Other",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/other/",
+   "date": "2026"
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "founded": 2018,
+ "hq": "Bengaluru",
+ "label": "reported",
+ "founders": [
+  {
+   "name": "Kunal Shah",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "CRED is a members only app that started by rewarding people for paying their credit card bills and has since added UPI payments, lending, insurance and other money tools. It earns most of its revenue from lending and from fees on the financial products and services it sells to its large base of creditworthy users.",
+ "milestones": [
+  {
+   "date": "2018",
+   "text": "Founded by Kunal Shah in Bengaluru.",
+   "src": "cred-inc42-profile"
+  },
+  {
+   "date": "2020-12",
+   "text": "Raised an $80 million Series C at a post money valuation of about $800 million.",
+   "src": "cred-inc42-seriesc"
+  },
+  {
+   "date": "2022-06",
+   "text": "Raised $140 million in its Series F at a $6.4 billion valuation.",
+   "src": "cred-entrackr-2025"
+  },
+  {
+   "date": "2025-06",
+   "text": "Raised $72 million led by GIC's Lathe Investment at a reported $3.64 billion valuation, a down round.",
+   "src": "cred-entrackr-2025"
+  },
+  {
+   "date": "2026-01",
+   "text": "Reported FY25 operating revenue of ₹2,735 crore and an operating loss cut by 51% to ₹298 crore.",
+   "src": "cred-entrackr-fy25"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2020-12",
+   "round": "Series C",
+   "amount": "$80 million",
+   "lead": [
+    "Ribbit Capital",
+    "Sequoia Capital",
+    "Tiger Global"
+   ],
+   "src": "cred-inc42-seriesc",
+   "label": "reported"
+  },
+  {
+   "date": "2021-04",
+   "round": "Series D",
+   "amount": "$215 million",
+   "lead": [
+    "Alpha Wave Global",
+    "others"
+   ],
+   "src": "cred-inc42-profile",
+   "label": "reported"
+  },
+  {
+   "date": "2021-10",
+   "round": "Series E",
+   "amount": "$251 million",
+   "lead": [
+    "Alpha Wave Global",
+    "others"
+   ],
+   "src": "cred-inc42-profile",
+   "label": "reported"
+  },
+  {
+   "date": "2022-06",
+   "round": "Series F",
+   "amount": "$140 million",
+   "lead": [
+    "Alpha Wave Global",
+    "others"
+   ],
+   "src": "cred-inc42-profile",
+   "label": "reported"
+  },
+  {
+   "date": "2025-06",
+   "round": "Series G",
+   "amount": "$72 million (₹617 crore)",
+   "lead": [
+    "Lathe Investment (GIC)",
+    "RTP Global",
+    "Sofina Ventures",
+    "QED Innovation Labs"
+   ],
+   "src": "cred-entrackr-2025",
+   "label": "reported"
+  },
+  {
+   "date": "2026-06",
+   "round": "Series H",
+   "amount": "$900 million",
+   "lead": [
+    "Meta"
+   ],
+   "src": "cred-inc42-profile",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "CRED appears in Rainmatter's published fintech portfolio; the size and timing of the investment are not disclosed there.",
+  "src": "rainmatter-portfolio",
+  "label": "verified"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹2,735 crore (operating)",
+  "profit": "operating loss of ₹298 crore; total loss of ₹1,457 crore",
+  "src": "cred-entrackr-fy25",
+  "label": "reported"
+ },
+ "view": "CRED shows that a narrow, affluent user base can be monetised through lending and financial products rather than ads. The open question is whether it can turn a narrowing operating loss into full net profit while its valuation has swung sharply between rounds.",
+ "sources": {
+  "rainmatter-portfolio": {
+   "title": "Rainmatter by Zerodha portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/portfolio",
+   "date": "2026-12"
+  },
+  "cred-inc42-seriesc": {
+   "title": "CRED Raises $80 Mn In Series C Funding, Valuation Doubles To $800 Mn",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/buzz/cred-raises-80-mn-in-series-c-funding-valuation-doubles-to-800-mn/",
+   "date": "2020-12-01"
+  },
+  "cred-inc42-profile": {
+   "title": "CRED: Funding, Revenue and Investors",
+   "publisher": "Inc42 Datalabs",
+   "url": "https://inc42.com/company/cred/",
+   "date": "2026"
+  },
+  "cred-entrackr-2025": {
+   "title": "CRED raises $72 Mn from Lathe, Kunal Shah's QED and others",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/news/cred-raises-72-mn-from-lathe-kunal-shahs-qed-and-others-9349417",
+   "date": "2025-06-09"
+  },
+  "cred-entrackr-fy25": {
+   "title": "CRED reports ₹2,735 Cr revenue in FY25; operating losses fall 51%",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/news/cred-reports-rs-2735-cr-revenue-in-fy25-operating-losses-fall-51-11058243",
+   "date": "2026-01-30"
+  }
+ },
+ "name": "CRED",
+ "vehicle": "Rainmatter"
+}

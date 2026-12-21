@@ -1,0 +1,47 @@
+{
+ "founded": 2018,
+ "hq": null,
+ "founders": [],
+ "summary": "The Bridge is an Indian digital sports media company covering Olympic sports, unsponsored athletes and disciplines that get less coverage than cricket.",
+ "milestones": [
+  {
+   "date": "2018",
+   "text": "The Bridge founded.",
+   "src": "dr",
+   "label": "reported"
+  },
+  {
+   "date": "2026-08",
+   "text": "Raised an early-stage round from Rainmatter Capital, amount undisclosed.",
+   "src": "dr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-08",
+   "round": "Early stage",
+   "amount": "Undisclosed",
+   "lead": [
+    "Rainmatter Capital"
+   ],
+   "src": "dr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Capital backed The Bridge in an early-stage round announced in August 2026.",
+  "src": "dr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Rainmatter is backing the idea that non-cricket sport in India deserves a dedicated, sustainable newsroom. The open question is revenue, since the founder has spoken of periods of weak revenue, including during COVID-19.",
+ "sources": {
+  "dr": {
+   "title": "The Bridge lands backing from Rainmatter by Zerodha",
+   "publisher": "Dealroom",
+   "url": "https://dealroom.co/news/143693-the-bridge-lands-backing-from-rainmatter-by-zerodha/",
+   "date": "2026-08"
+  }
+ }
+}

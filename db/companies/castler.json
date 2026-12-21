@@ -1,0 +1,52 @@
+{
+ "founded": 2021,
+ "hq": "New Delhi",
+ "founders": [
+  {
+   "name": "Vineet Singh",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Castler runs a digital escrow platform for enterprises and banks, covering domestic and cross-border transactions.",
+ "milestones": [
+  {
+   "date": "2021",
+   "text": "Founded by Vineet Singh; raised a $500,000 pre-seed round from Venture Catalysts, 9Unicorns, LetsVenture, AngelList and angels",
+   "src": "prn2022",
+   "label": "verified"
+  },
+  {
+   "date": "2022-06",
+   "text": "Raised $1 million seed round led by Rainmatter; said it served over 150 enterprises and handled over ₹1,000 crore a month",
+   "src": "prn2022",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-06",
+   "round": "Seed",
+   "amount": "$1 million",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "prn2022",
+   "label": "verified"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led Castler's $1 million seed round in June 2022.",
+  "src": "prn2022",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Escrow is a dull but sticky trust service, and Castler said it was close to break-even within its first year, which is unusual for a seed-stage fintech. The open question is how far a software-led escrow provider can grow when banks remain the regulated custodians of the money.",
+ "sources": {
+  "prn2022": {
+   "title": "Global Escrow Platform Castler raises $1 million in seed funding led by Zerodha's Rainmatter",
+   "publisher": "PR Newswire (Castler press release)",
+   "url": "https://www.prnewswire.com/in/news-releases/global-escrow-platform-castler-raises-1-million-in-seed-funding-led-by-zerodha-s-rainmatter-822458795.html",
+   "date": "2022-06-28"
+  }
+ }
+}

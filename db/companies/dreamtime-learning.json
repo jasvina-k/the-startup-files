@@ -1,0 +1,46 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Lina Ashar",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Dreamtime Learning runs micro-schools, an online school serving learners in over 40 countries, and a programme that supplies its curriculum to other schools.",
+ "milestones": [
+  {
+   "date": "2025-03",
+   "text": "Raised an undisclosed pre-Series A round led by Gruhas to expand micro-schools in metro cities.",
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-03",
+   "round": "Pre-Series A",
+   "amount": "Undisclosed",
+   "lead": [
+    "Gruhas"
+   ],
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Gruhas led Dreamtime Learning's pre-Series A round in March 2025.",
+  "src": "ent",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Dreamtime is a bet that small, tech-supported micro-schools can offer an alternative to large conventional K-12 schools. The open question is whether the model scales while keeping quality and meeting regulatory requirements.",
+ "sources": {
+  "ent": {
+   "title": "Dreamtime Learning Secures Funding from Gruhas to Revolutionise Education",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/dreamtime-learning-secures-funding-from-gruhas-to/488450",
+   "date": "2025-03-13"
+  }
+ }
+}

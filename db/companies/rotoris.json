@@ -1,0 +1,94 @@
+{
+ "founded": null,
+ "hq": "Gurugram",
+ "founders": [
+  {
+   "name": "Aakash Anand",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Prerna Gupta",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Anant Narula",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Kunal Kapania",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Rotoris is an engineering-led Indian luxury watch brand making limited, numbered analog watches with sapphire crystal and stainless steel cases. It sells by invitation through a registry and an appointment-only Rotoris House rather than through normal retail stores.",
+ "milestones": [
+  {
+   "date": "2025-12",
+   "text": "Raised a $3 million seed round with Nikhil Kamath, Vivek Oberoi, Venture Catalysts, 100 Unicorns and Tanmay Bhat.",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2026-01",
+   "text": "Planned commercial launch of its five watch collections.",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2026-10",
+   "text": "Raised a ₹70 crore Series A led by Blume Ventures and announced plans to take Rotoris House to New York.",
+   "src": "st",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-12",
+   "round": "Seed",
+   "amount": "$3 million",
+   "lead": [
+    "Nikhil Kamath",
+    "Venture Catalysts",
+    "100 Unicorns"
+   ],
+   "src": "st",
+   "label": "reported"
+  },
+  {
+   "date": "2026-10",
+   "round": "Series A",
+   "amount": "₹70 crore",
+   "lead": [
+    "Blume Ventures"
+   ],
+   "src": "st",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nikhil Kamath co-led Rotoris's $3 million seed round, and the brand is listed in the Gruhas portfolio.",
+  "src": "st",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Rotoris is trying to build an Indian luxury watch brand from scratch, using scarcity and invitation-only sales instead of retail scale. The open question is whether buyers will pay luxury prices for a new Indian name over Swiss heritage brands.",
+ "sources": {
+  "gruhas": {
+   "title": "Gruhas Portfolio",
+   "publisher": "Gruhas",
+   "url": "https://www.gruhas.com/portfolio",
+   "date": "2026"
+  },
+  "entrackr": {
+   "title": "Rotoris Watches raises $3 Mn from Nikhil Kamath, Vivek Oberoi, others",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/rotoris-watches-raises-3-mn-from-nikhil-kamath-vivek-oberoi-others-10910880",
+   "date": "2025-12-15"
+  },
+  "st": {
+   "title": "Rotoris Raises ₹70 Cr Series A for Indian Luxury Watches",
+   "publisher": "StartupTalky",
+   "url": "https://startuptalky.com/news/rotoris-raises-70-cr-series-a-blume/",
+   "date": "2026-10-27"
+  }
+ }
+}

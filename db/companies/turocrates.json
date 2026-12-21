@@ -1,0 +1,86 @@
+{
+ "founded": 2025,
+ "hq": "Mumbai",
+ "founders": [
+  {
+   "name": "Swapnil Bhat",
+   "role": "Co-founder, CEO"
+  },
+  {
+   "name": "Maulik Shah",
+   "role": "CTO"
+  }
+ ],
+ "summary": "Turocrates.ai builds software for pathology labs, including iLIMS, a lab operating system, PathReed, a digital pathology teaching platform, and a library of AI models for cancer diagnosis. It sells to hospitals, labs and institutions.",
+ "milestones": [
+  {
+   "date": "2025",
+   "text": "Founded in Mumbai by Swapnil Bhat.",
+   "src": "tracxn",
+   "label": "reported"
+  },
+  {
+   "date": "2025-12",
+   "text": "Raised a seed round from T-Hub.",
+   "src": "tracxn",
+   "label": "reported"
+  },
+  {
+   "date": "2026-02",
+   "text": "Swapnil Bhat appeared on the WTFund podcast with Nikhil Kamath.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2026-04",
+   "text": "Released PathClaw, an open research environment for computational pathology.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2026-06",
+   "text": "Presented 9 accepted abstracts at the European Congress of Digital Pathology in Graz.",
+   "src": "site",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-12",
+   "round": "Seed",
+   "amount": "$40.2K",
+   "lead": [
+    "T-Hub"
+   ],
+   "src": "tracxn",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Turocrates lists Nikhil Kamath's WTFund among its backers and was part of the fund's C1/25 cohort.",
+  "src": "site",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Turocrates names partners such as Tata Memorial and AIIMS, which gives an early AI pathology company unusual clinical credibility. The open question is whether hospitals will pay for and fully adopt lab software over their existing workflows.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "site": {
+   "title": "Turocrates.ai: OS for precision diagnostics",
+   "publisher": "Turocrates.ai",
+   "url": "https://turocrates.ai/",
+   "date": "2026"
+  },
+  "tracxn": {
+   "title": "Turocrates 2026 Company Profile",
+   "publisher": "Tracxn",
+   "url": "https://tracxn.com/d/companies/turocrates/__syr499QL-G9lb58OK0r6goY3y00FNElRaM3Dl3GwUwg",
+   "date": "2026"
+  }
+ }
+}

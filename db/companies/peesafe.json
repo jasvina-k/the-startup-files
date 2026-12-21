@@ -1,0 +1,63 @@
+{
+ "founded": 2013,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Vikas Bagaria",
+   "role": "Founder and CEO"
+  },
+  {
+   "name": "Srijana Bagaria",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Pee Safe, owned by Redcliffe Hygiene, sells menstrual hygiene, intimate care and personal hygiene products. It earns from product sales through its website, marketplaces and retail, in India and overseas.",
+ "milestones": [
+  {
+   "date": "2013",
+   "text": "Launched with a single product, a toilet seat sanitiser spray",
+   "src": "bt",
+   "label": "reported"
+  },
+  {
+   "date": "2023-09",
+   "text": "Partially closed Series B, receiving $3 million of a $6 million round led by Natco Pharma and Rainmatter Health",
+   "src": "bt",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023-09",
+   "round": "Series B (partial)",
+   "amount": "$3 million",
+   "lead": [
+    "Natco Pharma",
+    "Rainmatter Health"
+   ],
+   "src": "bt",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Health, backed by Nithin and Nikhil Kamath, co-led Pee Safe's partial Series B in September 2023.",
+  "src": "bt",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Pee Safe has grown from one sanitiser spray into a broad hygiene FMCG brand. The open question is whether it can hold its ground in retail against large consumer goods companies with far bigger distribution.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "bt": {
+   "title": "Kamaths' Rainmatter and Natco Pharma invests in women hygiene brand",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/entrepreneurship/startup-fundraising/story/kamaths-rainmatter-and-natco-pharma-invests-in-women-hygiene-brand-398051-2023-09-12",
+   "date": "2023-09-12"
+  }
+ }
+}

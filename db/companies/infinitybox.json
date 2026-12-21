@@ -1,0 +1,56 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Shashwat Gangwal",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Keshav Godala",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "InfinityBox runs a reusable packaging platform for food delivery and restaurants, replacing single use containers with returnable ones. Businesses pay to use its circular container system.",
+ "milestones": [
+  {
+   "date": "2026-03",
+   "text": "Raises ₹14.1 crore pre Series A led by existing investor Rainmatter, which put in ₹12 crore.",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-03",
+   "round": "Pre Series A",
+   "amount": "₹14.1 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter, an existing investor, put ₹12 crore into InfinityBox's ₹14.1 crore pre Series A in March 2026.",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY25",
+  "revenue": "₹17.81 crore",
+  "profit": "loss of ₹0.63 crore",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "view": "InfinityBox more than tripled revenue in FY25 while cutting its loss sharply, which suggests reuse logistics can work at some scale. The open question is whether return rates and washing costs hold up as it expands across cities.",
+ "sources": {
+  "entrackr": {
+   "title": "Exclusive: Rainmatter leads InfinityBox's pre-Series A round",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/exclusive/exclusive-rainmatter-leads-infinityboxs-pre-series-a-round-11177343",
+   "date": "2026-03-05"
+  }
+ }
+}

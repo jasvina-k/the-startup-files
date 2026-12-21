@@ -1,0 +1,13 @@
+{
+  "name": "tsf-funding-tracker",
+  "private": true,
+  "type": "module",
+  "description": "Finds new funding rounds at the companies The Startup Files follows and proposes them for human approval.",
+  "scripts": {
+    "run": "node run.mjs",
+    "review": "node review.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  }
+}

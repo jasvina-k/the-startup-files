@@ -1,0 +1,64 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Pranay Jivrajka",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Allo Health runs sexual health clinics that combine physical clinics, trained doctors and AI-supported treatment protocols, with over 35 clinics in cities such as Bengaluru, Mumbai, Pune and Hyderabad.",
+ "milestones": [
+  {
+   "date": "2022",
+   "text": "Raised a $4.4 million seed round led by Nexus Venture Partners",
+   "src": "entrackr2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-03",
+   "text": "Raised ₹16 crore pre-Series A led by Rainmatter; said it had treated over 200,000 patients",
+   "src": "entrackr2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-09",
+   "text": "Rainmatter wrote publicly about backing Allo Health and Bold Care in sexual health",
+   "src": "zc2025",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-03",
+   "round": "Pre-Series A",
+   "amount": "₹16 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "entrackr2025",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led Allo Health's ₹16 crore pre-Series A round in March 2025.",
+  "src": "entrackr2025",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Allo treats sexual health as clinical care rather than an embarrassing purchase, and its physical clinics give it a trust advantage over online pill sellers. The open question is unit economics, since clinics are costly to run and the stigma that creates demand also slows people from coming in.",
+ "sources": {
+  "entrackr2025": {
+   "title": "Allo Health raises ₹16 Cr in pre-Series A round",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/allo-health-raises-rs-16-cr-in-pre-series-a-round-8846048",
+   "date": "2025-03-12"
+  },
+  "zc2025": {
+   "title": "Investing in better conversations around sexual health",
+   "publisher": "Zerodha Z-Connect (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/investing-in-better-conversations-around-sexual-health",
+   "date": "2025-09-04"
+  }
+ }
+}

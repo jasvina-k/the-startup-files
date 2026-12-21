@@ -1,0 +1,68 @@
+{
+ "founded": 2024,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Jitendra Kumar Purnmal Saini",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Gouthami T S",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "AquaAirX builds amphibious drones that can fly, land on water and dive, plus a hovering autonomous underwater vehicle for inspection. It sells these systems for defence, maritime security and high-value industrial uses.",
+ "milestones": [
+  {
+   "date": "2024",
+   "text": "Founded in Bengaluru by Jitendra Saini and Gouthami T S",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2026-01",
+   "text": "Raised ₹12.5 crore seed round led by Rainmatter with Prime Venture Partners, Wyser and India Accelerator",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-01",
+   "round": "Seed",
+   "amount": "₹12.5 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led AquaAirX's ₹12.5 crore seed round in January 2026.",
+  "src": "entrackr",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "AquaAirX is a defence deep-tech bet sitting oddly but deliberately in a climate portfolio, with environmental monitoring as one use case. The open question is how fast it can win defence and maritime contracts, which have long buying cycles.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Climate",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  },
+  "zc": {
+   "title": "Introducing AquaAirX Autonomous Systems",
+   "publisher": "Z-Connect by Zerodha",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-aquaairx-autonomous-systems",
+   "date": "2026-03-19"
+  },
+  "entrackr": {
+   "title": "Deep-tech startup AquaAirX raises ₹12.5 Cr in seed round led by Rainmatter",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/deep-tech-startup-aquaairx-raises-rs-125-cr-in-seed-round-led-by-rainmatter-11036677",
+   "date": "2026-01-28"
+  }
+ }
+}

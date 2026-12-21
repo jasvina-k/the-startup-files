@@ -1,0 +1,46 @@
+{
+ "founded": null,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Sanket Nayak",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Digio runs a document e-signing platform built on Aadhaar that lets Indian businesses and consumers sign documents digitally. In 2016 businesses paid a service fee starting at ₹500 a month.",
+ "milestones": [
+  {
+   "date": "2016-08",
+   "text": "Rainmatter invested ₹2.5 crore, among Zerodha's early startup bets",
+   "src": "et2016",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2016-08",
+   "round": "Seed",
+   "amount": "₹2.5 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "et2016",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Zerodha invested ₹2.5 crore in Digio in August 2016 through Rainmatter, its in-house incubator and fund.",
+  "src": "et2016",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Digio is one of Rainmatter's earliest bets and sits in the paperwork layer behind account opening and lending, which grows as more financial onboarding moves online. The open question is how it defends its position as e-sign and KYC tools become commoditised and regulators reshape how Aadhaar can be used.",
+ "sources": {
+  "et2016": {
+   "title": "With ₹2.5 crore funding, Zerodha signs its name in Digio backers' list",
+   "publisher": "The Economic Times",
+   "url": "https://economictimes.indiatimes.com/small-biz/startups/with-rs-2-5-crore-funding-zerodha-signs-its-name-in-digio-backers-list/articleshow/53752420.cms",
+   "date": "2016-08-18"
+  }
+ }
+}

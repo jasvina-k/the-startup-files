@@ -1,0 +1,68 @@
+{
+ "founded": 2014,
+ "hq": "Chennai",
+ "founders": [
+  {
+   "name": "Muthukumar A",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Prabhu R",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Madhusudanan R",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "M2P Fintech provides API infrastructure for payments, lending and banking that companies such as slice, CRED, Ola and Razorpay build on.",
+ "milestones": [
+  {
+   "date": "2014",
+   "text": "Founded in Chennai",
+   "src": "inc42_2024",
+   "label": "reported"
+  },
+  {
+   "date": "2021",
+   "text": "Raised rounds led by Insight Partners and Tiger Global",
+   "src": "inc42_2024",
+   "label": "reported"
+  },
+  {
+   "date": "2024-09",
+   "text": "First close of ₹850 crore Series D led by Helios Investment Partners, valuing it at over ₹6,550 crore",
+   "src": "inc42_2024",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-09",
+   "round": "Series D",
+   "amount": "₹850 crore",
+   "lead": [
+    "Helios Investment Partners"
+   ],
+   "src": "inc42_2024",
+   "label": "reported"
+  }
+ ],
+ "kamath": null,
+ "financials": {
+  "fy": "FY23",
+  "revenue": "₹440.7 crore",
+  "profit": "loss of ₹134.3 crore",
+  "src": "inc42_2024",
+  "label": "reported"
+ },
+ "view": "M2P is the infrastructure layer under many consumer fintech brands and is expanding into Africa, Southeast Asia and the Middle East. The open question is whether its revenue growth can outrun losses that tripled in FY23, and how exposed it is to regulatory shifts in card and lending partnerships.",
+ "sources": {
+  "inc42_2024": {
+   "title": "M2P Fintech Secures INR 850 Cr From Helios Investment Partners, Nearing Unicorn Status",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/?p=478729",
+   "date": "2024-09-24"
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "founded": 2017,
+ "hq": "Delhi NCR",
+ "founders": [
+  {
+   "name": "Pranshu Singhal",
+   "role": "Founder and CEO"
+  }
+ ],
+ "summary": "Karo Sambhav designs and runs extended producer responsibility programmes that collect and recycle e waste, battery, plastic and glass waste for brands such as Apple, Dell, HP and PepsiCo. It operates two recycling facilities and collection channels in more than 50 cities.",
+ "milestones": [
+  {
+   "date": "2017",
+   "text": "Founded by Pranshu Singhal.",
+   "src": "inc42",
+   "label": "reported"
+  },
+  {
+   "date": "2026-06",
+   "text": "Raises ₹56 crore pre Series A from Rainmatter, its first outside capital after bootstrapping, to recover critical minerals from e waste.",
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2026-06",
+   "round": "Pre Series A",
+   "amount": "₹56 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "inc42",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter was the sole named investor in Karo Sambhav's ₹56 crore pre Series A in June 2026.",
+  "src": "inc42",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Karo Sambhav already works with over 30 global brands and has stayed bootstrapped for years, so Rainmatter is buying into a working business. The open question is whether the move into critical mineral recovery, a capital heavy step, pays off.",
+ "sources": {
+  "inc42": {
+   "title": "Karo Sambhav Raises ₹56 Cr To Turn E-Waste Into Critical Raw Materials",
+   "publisher": "Inc42",
+   "url": "https://inc42.com/?p=561739",
+   "date": "2026-06-18"
+  }
+ }
+}

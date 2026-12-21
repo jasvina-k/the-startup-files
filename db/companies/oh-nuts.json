@@ -1,0 +1,42 @@
+{
+ "founded": null,
+ "hq": "New Delhi",
+ "founders": [],
+ "summary": "Oh! Nuts makes chips from real nuts in flavours such as Smoked Barbeque, Masala and Sour Cream and Onion, marketed by A.K. Gourmet House Private Limited. It sells packaged snacks to consumers and was taking pre-bookings on its website.",
+ "milestones": [
+  {
+   "date": "2024-09",
+   "text": "Oh! Nuts was named in WTFund's first cohort, which came with non-equity grants of up to ₹20 lakh.",
+   "src": "mil",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Oh! Nuts was part of the first cohort of Nikhil Kamath's WTFund, which gives non-equity grants of up to ₹20 lakh.",
+  "src": "mil",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Oh! Nuts is betting on Indian shoppers paying more for healthier snacks, a trend that has supported brands such as Happilo. The open question is whether it can win shelf space and keep margins in a crowded packaged snacks market.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "mil": {
+   "title": "Nikhil Kamath unveils the first cohort of innovators under 25",
+   "publisher": "MediaInfoline",
+   "url": "https://www.mediainfoline.com/brand/nikhil-kamath-unveils-the-first-cohort-of-innovators-under-25",
+   "date": "2024-09-06"
+  },
+  "site": {
+   "title": "Oh! Nuts",
+   "publisher": "Oh! Nuts",
+   "url": "https://www.ohnuts.in/",
+   "date": "2023"
+  }
+ }
+}

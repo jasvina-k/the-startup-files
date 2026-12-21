@@ -1,0 +1,69 @@
+{
+ "founded": 2023,
+ "hq": "Ooty",
+ "founders": [
+  {
+   "name": "Suhas Ramegowda",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Sunita Ramegowda",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "The Good Doll sells fabric dolls handcrafted by women artisans in the Nilgiris, with dresses made from pre consumer textile waste. It sells online through its own store, with gift and party favour ranges.",
+ "milestones": [
+  {
+   "date": "2019",
+   "text": "The founders set up the Indian Yards Foundation, the non profit that trains women artisans.",
+   "src": "ob",
+   "label": "reported"
+  },
+  {
+   "date": "2023",
+   "text": "The Good Doll is set up as a for profit company.",
+   "src": "ob",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": null,
+   "round": "Equity",
+   "amount": "₹1 crore",
+   "lead": [
+    "Rainmatter",
+    "Villgro"
+   ],
+   "src": "ob",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter and Villgro backed The Good Doll's ₹1 crore equity raise.",
+  "src": "ob",
+  "label": "reported"
+ },
+ "financials": {
+  "fy": "FY24",
+  "revenue": "₹70 lakh",
+  "profit": null,
+  "src": "ob",
+  "label": "reported"
+ },
+ "view": "The Good Doll is a small consumer brand built around artisan livelihoods, with revenue growing fast from a low base. The open question is whether handmade toys can scale to its ₹3 crore plus targets without losing the craft story.",
+ "sources": {
+  "ob": {
+   "title": "The Good Doll: in the Nilgiris, women are stitching together a livelihood from waste",
+   "publisher": "Outlook Business",
+   "url": "https://www.outlookbusiness.com/amp/story/magazine/the-good-doll-in-the-nilgiris-women-are-stitching-together-a-livelihood-from-waste",
+   "date": "2025-10-31"
+  },
+  "site": {
+   "title": "Who we are",
+   "publisher": "The Good Doll",
+   "url": "https://thegooddoll.in/pages/who-we-are",
+   "date": "2026"
+  }
+ }
+}

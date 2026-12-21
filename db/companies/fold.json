@@ -1,0 +1,43 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Akash",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Nishant",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Utkarsh",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Fold is an app that puts a user's bank accounts, credit cards, loans and investments in one place, built on India's Account Aggregator consent framework, so users can review spending, search past transactions and track recurring costs.",
+ "milestones": [
+  {
+   "date": "2026-08",
+   "text": "Rainmatter announced its backing of Fold",
+   "src": "zc2026",
+   "label": "verified"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "Rainmatter announced in August 2026 that it is backing Fold, without disclosing the amount.",
+  "src": "zc2026",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Fold rides India's Account Aggregator rails, which make consent-based access to financial data possible for small teams, and aims to move from showing users their money to helping them act on it. The open question is how it will make money, since the source does not describe a revenue model and many trackers struggle to get people to pay.",
+ "sources": {
+  "zc2026": {
+   "title": "Introducing Fold",
+   "publisher": "Zerodha Z-Connect (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-fold",
+   "date": "2026-08-25"
+  }
+ }
+}

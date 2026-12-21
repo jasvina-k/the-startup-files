@@ -1,0 +1,86 @@
+{
+ "founded": 2024,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Rishi Pardal",
+   "role": "Founder and CEO"
+  },
+  {
+   "name": "Shiva Subramanian",
+   "role": "Founder and CIO"
+  }
+ ],
+ "summary": "Biopeak runs longevity and health optimisation clinics that combine molecular diagnostics, imaging and specialist programmes to give clients personalised health plans.",
+ "milestones": [
+  {
+   "date": "2024-08",
+   "text": "NKSquared invested $1.43 million",
+   "src": "entrackr2026",
+   "label": "reported"
+  },
+  {
+   "date": "2025-03",
+   "text": "Opened its first clinic in Bengaluru",
+   "src": "ent2025",
+   "label": "reported"
+  },
+  {
+   "date": "2025-06",
+   "text": "Raised $3.5 million seed from Claypond Capital, Prashanth Prakash and NKSquared",
+   "src": "ent2025",
+   "label": "reported"
+  },
+  {
+   "date": "2026-01",
+   "text": "Raised a $2.7 million follow-on led by NKSquared",
+   "src": "entrackr2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-06",
+   "round": "Seed",
+   "amount": "$3.5 million",
+   "lead": [
+    "Claypond Capital",
+    "Prashanth Prakash",
+    "NKSquared"
+   ],
+   "src": "ent2025",
+   "label": "reported"
+  },
+  {
+   "date": "2026-01",
+   "round": "Seed extension",
+   "amount": "$2.7 million",
+   "lead": [
+    "NKSquared"
+   ],
+   "src": "entrackr2026",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Nikhil Kamath's NKSquared has backed Biopeak repeatedly, investing in 2024 and leading a $2.7 million follow-on in January 2026.",
+  "src": "entrackr2026",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Biopeak sells premium preventive health to executives and high earners, a niche that is growing in Indian metros and that Nikhil Kamath has backed more than once. The open question is evidence and scale, since longevity testing is expensive and its long-term health benefits are still debated.",
+ "sources": {
+  "ent2025": {
+   "title": "Biopeak Raises USD 3.5 Million to Expand AI-Driven Health Clinics",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/bengaluru-based-longevity-startup-biopeak-raises-usd-35/492930",
+   "date": "2025-06-07"
+  },
+  "entrackr2026": {
+   "title": "Health-tech startup Biopeak raises $2.7 Mn led by Nikhil Kamath's NKSquared",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/health-tech-startup-biopeak-raises-27-mn-led-by-nikhil-kamaths-nksquared-11039707",
+   "date": "2026-01-29"
+  }
+ }
+}

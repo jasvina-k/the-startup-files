@@ -1,0 +1,70 @@
+{
+ "founded": 2016,
+ "hq": "Mandya",
+ "founders": [
+  {
+   "name": "Madhu Chandan",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Organic Mandya is the marketing arm of a cooperative of about 12,000 organic farmers around Mandya in Karnataka. It sells groceries, A2 dairy and fresh produce through its own stores in Bengaluru, Hyderabad, Mysuru and Channapatna, an app and online subscriptions.",
+ "milestones": [
+  {
+   "date": "2015",
+   "text": "Madhu Chandan starts a one acre model organic farm and a movement to make Mandya chemical free.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2016-02",
+   "text": "Mandya Organic Foods Pvt Ltd is incorporated.",
+   "src": "site",
+   "label": "verified"
+  },
+  {
+   "date": "2024-07",
+   "text": "Rainmatter says it has put about ₹14 crore into Organic Mandya to build a collection, processing and dairy unit.",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2026-11",
+   "text": "Runs 23 stores across four cities, per its website.",
+   "src": "site",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-07",
+   "round": "Undisclosed",
+   "amount": "about ₹14 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "zc",
+   "label": "verified"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter has put about ₹14 crore into Organic Mandya to fund a collection, processing and dairy unit.",
+  "src": "zc",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Organic Mandya ties a farmer cooperative to a city retail brand, so farmers get a direct market and buyers get traceable food. The open question is whether store economics hold up as it grows against quick commerce and larger organic brands.",
+ "sources": {
+  "zc": {
+   "title": "Organic Mandya: an experiment in improving health and livelihoods",
+   "publisher": "Z-Connect by Zerodha (Rainmatter)",
+   "url": "https://zerodha.com/z-connect/rainmatter/organic-mandya-an-experiment-in-improving-health-and-livelihoods",
+   "date": "2024-07-31"
+  },
+  "site": {
+   "title": "Organic Mandya home page",
+   "publisher": "Organic Mandya",
+   "url": "https://www.organicmandya.com/",
+   "date": "2026-11"
+  }
+ }
+}

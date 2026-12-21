@@ -1,0 +1,68 @@
+{
+ "founded": 2020,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Sweta Khandelwal",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Vijay Pandey",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Health On Plants makes plant-based, non-GMO foods such as tofu, tempeh, dairy-free curd and soy milk from organically sourced soybeans. It sells these products directly to consumers with delivery across India.",
+ "milestones": [
+  {
+   "date": "2020",
+   "text": "Founded by Sweta Khandelwal and Vijay Pandey",
+   "src": "zc",
+   "label": "verified"
+  },
+  {
+   "date": "2024-09",
+   "text": "Rainmatter announced its investment",
+   "src": "zc",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-09",
+   "round": "Undisclosed",
+   "amount": null,
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "zc",
+   "label": "verified"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter announced its investment in Health On Plants in September 2024.",
+  "src": "zc",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Health On Plants is a bet that fresh tofu and other soy foods can become everyday protein for Indian households. The open question is whether a fresh, short shelf life product can scale distribution profitably.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "zc": {
+   "title": "Introducing Health on Plants",
+   "publisher": "Z-Connect by Zerodha",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-health-on-plants",
+   "date": "2024-09-16"
+  },
+  "site": {
+   "title": "Health On Plants",
+   "publisher": "Health On Plants",
+   "url": "https://healthonplants.com/",
+   "date": "2026"
+  }
+ }
+}

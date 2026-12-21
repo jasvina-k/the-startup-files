@@ -1,0 +1,81 @@
+{
+ "founded": 2022,
+ "hq": "Bhubaneswar",
+ "founders": [
+  {
+   "name": "Akanksha Priyadarshini",
+   "role": "Co-founder and CEO"
+  }
+ ],
+ "summary": "Aurassure runs a climate intelligence platform that uses IoT sensors and AI to give real-time, hyperlocal data on air quality, weather and climate risks. It sells this data and insights to enterprises and governments.",
+ "milestones": [
+  {
+   "date": "2022",
+   "text": "Founded by Akanksha Priyadarshini",
+   "src": "ent25",
+   "label": "reported"
+  },
+  {
+   "date": "2023-09",
+   "text": "Raised ₹4 crore seed round led by Unicorn India Ventures",
+   "src": "ent23",
+   "label": "reported"
+  },
+  {
+   "date": "2025-12",
+   "text": "Raised ₹25 crore pre-Series A led by Rainmatter and Unicorn India Ventures",
+   "src": "ent25",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023-09",
+   "round": "Seed",
+   "amount": "₹4 crore",
+   "lead": [
+    "Unicorn India Ventures"
+   ],
+   "src": "ent23",
+   "label": "reported"
+  },
+  {
+   "date": "2025-12",
+   "round": "Pre-Series A",
+   "amount": "₹25 crore",
+   "lead": [
+    "Rainmatter",
+    "Unicorn India Ventures"
+   ],
+   "src": "ent25",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter co-led Aurassure's ₹25 crore pre-Series A in December 2025.",
+  "src": "ent25",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Aurassure is betting that companies will pay for street-level climate and pollution data as climate risk becomes a business concern. The open question is whether sensor networks can stay cheap enough to deploy widely while it expands abroad.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Climate",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  },
+  "ent23": {
+   "title": "Aurassure Raises INR 4 Crore In Seed Funding",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/aurassure-raises-inr-4-crore-in-seed-funding/459322",
+   "date": "2023-09-20"
+  },
+  "ent25": {
+   "title": "Rainmatter and UIV Lead INR 25 Cr Funding Round in Climate Tech Startup Aurassure",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/rainmatter-and-uiv-lead-inr-25-cr-funding-round-in-climate/500897",
+   "date": "2025-12-16"
+  }
+ }
+}

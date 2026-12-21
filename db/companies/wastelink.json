@@ -1,0 +1,62 @@
+{
+ "founded": 2018,
+ "hq": "Delhi",
+ "founders": [
+  {
+   "name": "Saket Dave",
+   "role": "Co-founder and CEO"
+  },
+  {
+   "name": "Krishnan Kasturirangan",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Wastelink turns surplus and waste food from manufacturers and retailers into animal feed ingredients, sold as its ECOMIX product to feed companies. It also offers an AI based reverse supply chain tracking system.",
+ "milestones": [
+  {
+   "date": "2018",
+   "text": "Founded to upcycle commercial food waste into animal feed.",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2025-08",
+   "text": "Raises ₹27 crore Series A led by Avaana Capital; it has upcycled over 35,000 tonnes of FMCG surplus.",
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025-08",
+   "round": "Series A",
+   "amount": "₹27 crore",
+   "lead": [
+    "Avaana Capital"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter lists Wastelink in its climate portfolio.",
+  "src": "rm",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Wastelink turns a disposal cost for food companies into feed supply, a neat circular loop. The open question is whether feed buyers keep paying enough for an input whose quality varies with the waste coming in.",
+ "sources": {
+  "entrackr": {
+   "title": "Clean-tech startup Wastelink raises $3 Mn led by Avaana Capital",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/snippets/clean-tech-startup-wastelink-raises-3-mn-led-by-avaana-capital-9734075",
+   "date": "2025-08-25"
+  },
+  "rm": {
+   "title": "Rainmatter climate portfolio",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/climate/",
+   "date": "2026-12"
+  }
+ }
+}

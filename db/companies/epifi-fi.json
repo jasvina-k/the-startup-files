@@ -1,0 +1,81 @@
+{
+ "founded": 2019,
+ "hq": "Bengaluru",
+ "founders": [
+  {
+   "name": "Sujith Narayanan",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Sumit Gwalani",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Fi was an app-based neobank that from 2021 offered digital savings accounts and money management tools for younger users through a partnership with Federal Bank. In March 2026 it ended banking services on its app and said it was refocusing on AI and complex systems for startups and enterprises.",
+ "milestones": [
+  {
+   "date": "2019-05",
+   "text": "Founded by former Google Pay executives Sujith Narayanan and Sumit Gwalani",
+   "src": "rbi2021",
+   "label": "reported"
+  },
+  {
+   "date": "2020-01",
+   "text": "Raised a $13.2 million seed round led by Sequoia India and Ribbit Capital",
+   "src": "rbi2021",
+   "label": "reported"
+  },
+  {
+   "date": "2021-11",
+   "text": "Raised $50 million led by B Capital at a $315 million valuation",
+   "src": "rbi2021",
+   "label": "reported"
+  },
+  {
+   "date": "2026-03",
+   "text": "Wound down banking services on the Fi app after the Federal Bank partnership ended; said it had served over 3.5 million customers",
+   "src": "tc2026",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2020-01",
+   "round": "Seed",
+   "amount": "$13.2 million",
+   "lead": [
+    "Sequoia India",
+    "Ribbit Capital"
+   ],
+   "src": "rbi2021",
+   "label": "reported"
+  },
+  {
+   "date": "2021-11",
+   "round": "Series B",
+   "amount": "$50 million",
+   "lead": [
+    "B Capital"
+   ],
+   "src": "rbi2021",
+   "label": "reported"
+  }
+ ],
+ "kamath": null,
+ "financials": null,
+ "view": "Fi raised about $169 million, per Tracxn as cited by TechCrunch, on the idea that a better app layered on a partner bank could win young savers, and it reached millions of customers. Its 2026 retreat from banking leaves open whether neobanks without their own licence can build a lasting business in India, and what the pivot to AI and enterprise software will become.",
+ "sources": {
+  "rbi2021": {
+   "title": "Neo banking startup Fi rakes in $50m at $315m valuation",
+   "publisher": "Retail Banker International",
+   "url": "https://www.retailbankerinternational.com/news/neo-banking-startup-fi-rakes-in-50m-at-315m-valuation/",
+   "date": "2021-11-01"
+  },
+  "tc2026": {
+   "title": "India neobank Fi winds down banking services on its platform",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/03/11/india-neobank-fi-winds-down-banking-services-on-its-platform",
+   "date": "2026-03-11"
+  }
+ }
+}

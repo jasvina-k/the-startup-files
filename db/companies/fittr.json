@@ -1,0 +1,91 @@
+{
+ "founded": 2016,
+ "hq": "Pune",
+ "founders": [
+  {
+   "name": "Jitendra Chouksey",
+   "role": "Founder"
+  },
+  {
+   "name": "Sonal Singh",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Jyoti Dabas",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Bala Krishna Reddy",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Rohit Chattopadhyay",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Fittr is a community-first fitness and nutrition brand offering personalised workout plans, diet coaching and a fitness tracking ring. It earns from paid online coaching and from selling products such as its HART ring.",
+ "milestones": [
+  {
+   "date": "2016",
+   "text": "Founded in Pune",
+   "src": "bw",
+   "label": "reported"
+  },
+  {
+   "date": "2021-09",
+   "text": "Raised $11.5 million from investors including Dream Capital and Elysian Park Ventures",
+   "src": "bw",
+   "label": "reported"
+  },
+  {
+   "date": "2024-01",
+   "text": "Raised ₹28 crore from Rainmatter",
+   "src": "bw",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2021-09",
+   "round": "Undisclosed",
+   "amount": "$11.5 million",
+   "lead": [
+    "Dream Capital",
+    "Elysian Park Ventures"
+   ],
+   "src": "bw",
+   "label": "reported"
+  },
+  {
+   "date": "2024-01",
+   "round": "Undisclosed",
+   "amount": "₹28 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "bw",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter invested ₹28 crore in Fittr in January 2024 and lists it in its health portfolio.",
+  "src": "bw",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Fittr is a bet that a large online fitness community can be monetised through coaching and devices. The open question is whether it can keep coaching quality consistent and grow paying users in a crowded fitness app market.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "bw": {
+   "title": "Peak XV-backed Fittr Raises $3.5 Mn From Zerodha's Rainmatter",
+   "publisher": "BW Disrupt",
+   "url": "https://www.bwdisrupt.com/article/peak-xv-backed-fittr-raises-35-mn-from-zerodhas-rainmatter-505231",
+   "date": "2024-01-09"
+  }
+ }
+}

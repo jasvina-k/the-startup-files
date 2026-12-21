@@ -1,0 +1,93 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Krishna Veer Singh",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Tarun Gupta",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Lissun is a mental health platform offering self-help tools, chat and calls with therapists through its app, plus offline Sunshine centres for children's therapy and assessments. It earns from therapy sessions and services, and partners with hospitals for high-stress cases such as infertility and oncology.",
+ "milestones": [
+  {
+   "date": "2022-09",
+   "text": "Raised a $1 million pre-seed round",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2023-09",
+   "text": "Raised $1.3 million seed round led by Inflection Point Ventures and Rainmatter",
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2024-09",
+   "text": "Rainmatter announced a follow-on investment as Lissun opened offline Sunshine centres in four cities",
+   "src": "zc",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2022-09",
+   "round": "Pre-seed",
+   "amount": "$1 million",
+   "lead": null,
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2023-09",
+   "round": "Seed",
+   "amount": "$1.3 million",
+   "lead": [
+    "Inflection Point Ventures",
+    "Rainmatter"
+   ],
+   "src": "entrackr",
+   "label": "reported"
+  },
+  {
+   "date": "2024-09",
+   "round": "Follow-on",
+   "amount": null,
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "zc",
+   "label": "verified"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter co-led Lissun's 2023 seed round and made a follow-on investment in September 2024.",
+  "src": "zc",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Lissun blends online therapy with physical centres for children, which gives it services that are harder to copy than an app alone. The open question is whether the offline centres can grow without straining margins.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "zc": {
+   "title": "Introducing Lissun",
+   "publisher": "Z-Connect by Zerodha",
+   "url": "https://zerodha.com/z-connect/rainmatter/introducing-lissun",
+   "date": "2024-09-19"
+  },
+  "entrackr": {
+   "title": "Mental health platform LISSUN raises $1.3 Mn in seed round",
+   "publisher": "Entrackr",
+   "url": "https://entrackr.com/2023/09/mental-health-platform-lissun-raises-1-3-mn-in-seed-round",
+   "date": "2023-09-04"
+  }
+ }
+}

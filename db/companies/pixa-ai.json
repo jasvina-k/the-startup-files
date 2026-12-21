@@ -1,0 +1,73 @@
+{
+ "founded": null,
+ "hq": "Jaipur",
+ "founders": [
+  {
+   "name": "Sparsh Agrawal",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Pixa AI started out building AI-powered plush toys that act as learning companions for children, then launched Luna, a speech-to-speech voice AI model. How it will make money from Luna has not been disclosed.",
+ "milestones": [
+  {
+   "date": "2024-09",
+   "text": "Named in WTFund's first cohort for AI-enhanced plush companion toys.",
+   "src": "mil",
+   "label": "reported"
+  },
+  {
+   "date": "2025-10",
+   "text": "Launched Luna, which it called India's first pure speech-to-speech AI model.",
+   "src": "sp",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2025",
+   "round": "Undisclosed",
+   "amount": null,
+   "lead": [
+    "Kunal Shah",
+    "Shankar Narayana",
+    "Kunal Kapoor",
+    "WTFund"
+   ],
+   "src": "sp",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Pixa AI's founder went through Nikhil Kamath's WTFund programme, and WTFund is listed among its backers.",
+  "src": "sp",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Pixa moved from toys to a foundation voice model, a much bigger and much more competitive market. The open question is whether a small Jaipur team can keep up with well-funded global voice AI labs.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "mil": {
+   "title": "Nikhil Kamath unveils the first cohort of innovators under 25",
+   "publisher": "MediaInfoline",
+   "url": "https://www.mediainfoline.com/brand/nikhil-kamath-unveils-the-first-cohort-of-innovators-under-25",
+   "date": "2024-09-06"
+  },
+  "aim": {
+   "title": "WTF is Nikhil Kamath Doing with Young Entrepreneurs?",
+   "publisher": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/wtf-is-nikhil-kamath-doing-with-young-entrepreneurs/",
+   "date": "2024-11-22"
+  },
+  "sp": {
+   "title": "Jaipur-based Pixa AI launches Luna, India's first pure speech-to-speech AI model",
+   "publisher": "Startuppedia",
+   "url": "https://startuppedia.in/trending/trending/jaipur-based-pixa-ai-launches-luna-indias-first-pure-speech-to-speech-ai-model-10609705",
+   "date": "2025-10-31"
+  }
+ }
+}

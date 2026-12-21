@@ -1,0 +1,62 @@
+{
+ "founded": 2021,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Aabha Bakaya",
+   "role": "Founder and CEO"
+  },
+  {
+   "name": "Aditya Ghosh",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "Ladies Who Lead is a members-only platform for women in leadership, offering mentorship, networking, workshops and upskilling through its Titan and LWL Members clubs. It operates in Delhi NCR, Mumbai and Bengaluru.",
+ "milestones": [
+  {
+   "date": "2021",
+   "text": "Ladies Who Lead founded by former journalist Aabha Bakaya.",
+   "src": "ent",
+   "label": "reported"
+  },
+  {
+   "date": "2024-11",
+   "text": "Raised $1 million pre-Series A led by Rainmatter, with over 1,200 members across 50+ industries.",
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2024-11",
+   "round": "Pre-Series A",
+   "amount": "$1 million",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "ent",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter led Ladies Who Lead's $1 million pre-Series A round in November 2024.",
+  "src": "ent",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "LWL is a bet that a premium, curated network for women professionals can be a business, not just a community. The open question is how far a high-touch membership model scales beyond a few metros.",
+ "sources": {
+  "ent": {
+   "title": "Rainmatter Leads USD 1 Mn Round for Women Leadership Platform Ladies Who Lead",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/?p=102",
+   "date": "2024-11-27"
+  },
+  "rm": {
+   "title": "Rainmatter portfolio: Other",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/other/",
+   "date": "2026"
+  }
+ }
+}

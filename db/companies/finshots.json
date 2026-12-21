@@ -1,0 +1,114 @@
+{
+ "name": "Finshots",
+ "vehicle": "Rainmatter",
+ "founded": 2018,
+ "founded_src": "finshots-ys-2019",
+ "hq": null,
+ "founders": [
+  {
+   "name": "Bhanu Harish Gurram",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Shrehith Karkera",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Pawan Kumar Rai",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Lokesh Gurram",
+   "role": "Co-founder"
+  }
+ ],
+ "founders_src": "finshots-ys-2019",
+ "summary": "Finshots is a free three minute daily newsletter that explains the day's most important business and finance story in plain language, run by Finception. It does not charge readers or sell ads on the newsletter; the company earns by selling insurance through its sister advisory product Ditto to the audience Finshots builds.",
+ "summary_src": [
+  "finshots-tbc-2021",
+  "finshots-home"
+ ],
+ "milestones": [
+  {
+   "date": "2018",
+   "text": "Finception is co-founded by three IIM Ahmedabad graduates and one IIT Delhi graduate, initially writing long-form articles on stocks.",
+   "src": "finshots-ys-2019",
+   "label": "reported"
+  },
+  {
+   "date": "2019-09",
+   "text": "Rainmatter invests ₹4 crore in Finception, which had recently launched the Finshots daily newsletter with over 13,000 subscribers.",
+   "src": "finshots-ys-2019",
+   "label": "reported"
+  },
+  {
+   "date": "2019-10",
+   "text": "Nithin Kamath introduces Finception on Zerodha's Z-Connect blog and says Finshots is how he starts his day.",
+   "src": "finshots-zconnect-2019",
+   "label": "verified"
+  },
+  {
+   "date": "2021-07",
+   "text": "Co-founder describes the model: Finshots stays free and the company earns by selling insurance through Ditto.",
+   "src": "finshots-tbc-2021",
+   "label": "reported"
+  },
+  {
+   "date": "2026-11",
+   "text": "Finshots website invites readers to join 5,00,000+ subscribers.",
+   "src": "finshots-home",
+   "label": "verified"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2019-09",
+   "round": "Seed",
+   "amount": "₹4 crore",
+   "lead": [
+    "Rainmatter"
+   ],
+   "src": "finshots-ys-2019",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter invested ₹4 crore in Finception, the company behind Finshots, in 2019, and Nithin Kamath announced the partnership on Zerodha's blog.",
+  "src": "finshots-ys-2019",
+  "label": "verified"
+ },
+ "financials": null,
+ "view": "Finshots is a rare media bet where the content is deliberately free and acts as a distribution engine for an insurance business, so its value depends on how well reader trust converts into Ditto policies. The open question is whether a newsletter brand can keep its editorial independence while its main job is feeding a sales funnel.",
+ "sources": {
+  "finshots-ys-2019": {
+   "title": "[Funding alert] Zerodha's Rainmatter invests ₹4 Cr in Finception",
+   "publisher": "YourStory",
+   "url": "https://yourstory.com/2019/09/funding-alert-zerodha-rainmatter-fintech-startup-finception",
+   "date": "2019-09"
+  },
+  "finshots-zconnect-2019": {
+   "title": "Introducing Finception",
+   "publisher": "Zerodha Z-Connect",
+   "url": "https://zerodha.com/z-connect/general/introducing-finception",
+   "date": "2019-10-15"
+  },
+  "finshots-tbc-2021": {
+   "title": "Building a Finance Newsletter: Finshots and Ditto Lessons",
+   "publisher": "The Builders Club",
+   "url": "https://thebuildersclub.me/content/podcast/building-finance-newsletter-finshots-ditto-shrerith-karkera-finception/",
+   "date": "2021-07-29"
+  },
+  "finshots-home": {
+   "title": "Finshots | Financial News made simple",
+   "publisher": "Finshots",
+   "url": "https://finshots.in/",
+   "date": "2026-11-29"
+  },
+  "finshots-rm-media": {
+   "title": "Rainmatter portfolio: media",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/media/",
+   "date": "2026-12-02"
+  }
+ }
+}

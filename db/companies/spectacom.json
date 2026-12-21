@@ -1,0 +1,52 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Adnan Adeeb",
+   "role": "Founder"
+  }
+ ],
+ "summary": "Spectacom Global runs India's largest obstacle race, Devils Circuit, and other endurance events, along with the BunkerFit wellness app and a sports ticketing platform. It earns from event registrations and ticketing, backed by its in-house scoring and photo tech.",
+ "milestones": [
+  {
+   "date": "2023-05",
+   "text": "Raised ₹11 crore pre-Series A from Rainmatter Health to grow BunkerFit and Devils Circuit",
+   "src": "prn",
+   "label": "reported"
+  }
+ ],
+ "funding": [
+  {
+   "date": "2023-05",
+   "round": "Pre-Series A",
+   "amount": "₹11 crore",
+   "lead": [
+    "Rainmatter Health"
+   ],
+   "src": "prn",
+   "label": "reported"
+  }
+ ],
+ "kamath": {
+  "text": "Rainmatter Health put ₹11 crore into Spectacom's pre-Series A round in May 2023.",
+  "src": "prn",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Spectacom owns event brands that people pay to take part in, which gives it a direct consumer business in Indian fitness. The open question is whether it can add apps and new event formats without diluting its core races.",
+ "sources": {
+  "rm": {
+   "title": "Rainmatter portfolio: Health and fitness",
+   "publisher": "Rainmatter",
+   "url": "https://rainmatter.com/health_and_fitness/",
+   "date": "2026-12"
+  },
+  "prn": {
+   "title": "Spectacom Global secures Pre-Series A funding from Rainmatter Health",
+   "publisher": "PR Newswire",
+   "url": "https://www.prnewswire.com/in/news-releases/spectacom-global-secures-pre-series-a-funding-from-rainmatter-health-301838632.html",
+   "date": "2023-05-31"
+  }
+ }
+}

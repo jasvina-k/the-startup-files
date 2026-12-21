@@ -1,0 +1,55 @@
+{
+ "founded": null,
+ "hq": null,
+ "founders": [
+  {
+   "name": "Bhavesh Kotwani",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Nikhil Mehta",
+   "role": "Co-founder"
+  },
+  {
+   "name": "Pooja Midha",
+   "role": "Co-founder"
+  }
+ ],
+ "summary": "CallPrep is B2B software that automates pre-meeting preparation for sales teams, pulling in LinkedIn, CRM and buyer intent data. Its pricing was not described in the sources reviewed.",
+ "milestones": [
+  {
+   "date": "2024-09",
+   "text": "CallPrep was named in WTFund's first cohort, which came with non-equity grants of up to ₹20 lakh.",
+   "src": "mil",
+   "label": "reported"
+  }
+ ],
+ "funding": [],
+ "kamath": {
+  "text": "CallPrep was part of the first cohort of Nikhil Kamath's WTFund, which gives non-equity grants of up to ₹20 lakh.",
+  "src": "mil",
+  "label": "reported"
+ },
+ "financials": null,
+ "view": "Automating sales research is a clear time saver, but it is also a feature that CRM vendors and general AI assistants are adding quickly. The open question is whether CallPrep can stay a standalone product.",
+ "sources": {
+  "wtfund": {
+   "title": "The WTFund Portfolio",
+   "publisher": "WTFund",
+   "url": "https://fund.allthingswtf.com/portfolio",
+   "date": "2026"
+  },
+  "mil": {
+   "title": "Nikhil Kamath unveils the first cohort of innovators under 25",
+   "publisher": "MediaInfoline",
+   "url": "https://www.mediainfoline.com/brand/nikhil-kamath-unveils-the-first-cohort-of-innovators-under-25",
+   "date": "2024-09-06"
+  },
+  "aim": {
+   "title": "WTF is Nikhil Kamath Doing with Young Entrepreneurs?",
+   "publisher": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-trends/wtf-is-nikhil-kamath-doing-with-young-entrepreneurs/",
+   "date": "2024-11-22"
+  }
+ }
+}
