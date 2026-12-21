@@ -971,3 +971,20 @@ tbody tr:hover td { background: color-mix(in srgb, var(--primary-soft) 55%, tran
 .wr-d { grid-area: d; color: var(--fg-2); font-size: 0.92rem; max-width: 70ch; }
 .writing a:hover .wr-t { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 @media (max-width: 640px) { .writing a { grid-template-columns: minmax(0, 1fr); grid-template-areas: "date" "t" "d"; gap: 4px; } .wr-date { padding-top: 0; } }
+
+/* ---------- Funding tracker ---------- */
+.tr-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 22px; }
+.tr-stats > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 16px; display: grid; gap: 4px; min-width: 0; }
+.tr-stats b { font-size: 1.5rem; letter-spacing: -0.02em; color: var(--fg); }
+.tr-stats span { font-size: 0.82rem; color: var(--muted); }
+.tr-filters { display: grid; gap: 12px; margin-bottom: 14px; }
+.tr-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.tr-row input { flex: 1 1 240px; min-width: 0; }
+.tr-row input, .tr-row select { font: inherit; font-size: 0.9rem; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); color: var(--fg); }
+.tr-table { min-width: 860px; }
+.tr-table a { text-decoration: none; } .tr-table a:hover b { color: var(--primary-deep); }
+.tr-table .nowrap { white-space: nowrap; }
+.tr-marks .fmark { margin-left: 2px; }
+.tr-new { font-size: 0.66rem; color: var(--primary-deep); border: 1px solid currentColor; border-radius: 999px; padding: 1px 6px; vertical-align: 0.1em; }
+.tr-how { margin: 26px 0; }
+.tr-how p { margin: 0 0 10px; font-size: 0.92rem; max-width: 75ch; } .tr-how p:last-child { margin-bottom: 0; }

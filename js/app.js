@@ -17,7 +17,7 @@
   T.route("/research", m => T.views.research(m));
   T.route("/research/:id", (m, id) => T.views.report(m, id));
   T.route("/newsletter", m => T.views.newsletter(m));
-  T.route("/tracker", m => T.views.soon(m, "tracker"));
+  T.route("/tracker", m => T.views.tracker(m));
   T.route("/jobs", m => T.views.soon(m, "jobs"));
   T.route("/newsletter/:slug", (m, s) => T.views.issue(m, s));
 
