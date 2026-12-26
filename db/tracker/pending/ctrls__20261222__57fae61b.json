@@ -1,0 +1,58 @@
+{
+ "id": "ctrls__20261222__57fae61b",
+ "company": "ctrls",
+ "company_name": "CtrlS",
+ "mode": "rules",
+ "model": "rules",
+ "created": "2026-12-26T03:13:19.014Z",
+ "article": {
+  "title": "India’s CtrlS, Yotta Raise Over $500 Million Data Center Loans - Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1BCY1N4R3E5d0xLcndjdFZwcUhNSWc0NUk4NzlJOHBFOFMzWWE5QWVtV01tRUtlTS14eWdBREw5c2JKdHp5dEJXQjA3LTdYdlM5WEtmZGRfUHExRHZhVTgzTEowNmtFR1VuSS0xM2ZVUUhaQ29EN0xxUXNSUGs2QWpmVHh6T0gtcUxyeFBiVTZxX1IxVENxaWJOS2VSM2FBYzVoa3Yyc0NYSlEteFdldA?oc=5",
+  "publisher": "Bloomberg.com",
+  "date": "2026-12-22",
+  "via": "Google News",
+  "read_full_text": false
+ },
+ "extracted": {
+  "is_new_funding_round": true,
+  "same_company": true,
+  "company_name_in_article": "CtrlS",
+  "round": null,
+  "amount": "$500 Million",
+  "announced_date": "2026-12-22",
+  "lead_investors": [],
+  "other_investors": [],
+  "evidence_quote": "India’s CtrlS, Yotta Raise Over $500 Million Data Center Loans - Bloomberg.com.",
+  "confidence": "low",
+  "reason": "Found by keyword rules without a model. Check the article before approving."
+ },
+ "checks": {
+  "quote_found": true,
+  "amount_found": true,
+  "date_ok": true,
+  "possible_duplicate": null
+ },
+ "apply": {
+  "funding": {
+   "date": "2026-12-22",
+   "round": "Undisclosed",
+   "amount": "$500 Million",
+   "lead": [],
+   "src": "ctrls-bloomberg-com-20261222",
+   "label": "reported"
+  },
+  "milestone": {
+   "date": "2026-12-22",
+   "text": "Raised a $500 Million round.",
+   "src": "ctrls-bloomberg-com-20261222",
+   "label": "reported"
+  },
+  "source": {
+   "key": "ctrls-bloomberg-com-20261222",
+   "title": "India’s CtrlS, Yotta Raise Over $500 Million Data Center Loans - Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1BCY1N4R3E5d0xLcndjdFZwcUhNSWc0NUk4NzlJOHBFOFMzWWE5QWVtV01tRUtlTS14eWdBREw5c2JKdHp5dEJXQjA3LTdYdlM5WEtmZGRfUHExRHZhVTgzTEowNmtFR1VuSS0xM2ZVUUhaQ29EN0xxUXNSUGs2QWpmVHh6T0gtcUxyeFBiVTZxX1IxVENxaWJOS2VSM2FBYzVoa3Yyc0NYSlEteFdldA?oc=5",
+   "date": "2026-12-22"
+  }
+ }
+}
